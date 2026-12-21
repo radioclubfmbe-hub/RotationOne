@@ -14750,23 +14750,19 @@ public partial class MainWindow : Window
     {
         try
         {
-            if (!RemoteClientService1505.IsRemoteSession)
+            if (RemoteClientService1505.IsRemoteSession)
             {
-                var selfUpdateDialog = new SelfUpdateWindow { Owner = this };
-                selfUpdateDialog.ShowDialog();
-                return;
+                var status = await ClientUpdateService1536.CheckNowAsync();
+                if (status?.UpdateAvailable == true)
+                {
+                    var dialog = new UpdateWindow1536(status) { Owner = this };
+                    dialog.ShowDialog();
+                    return;
+                }
             }
 
-            var status = await ClientUpdateService1536.CheckNowAsync();
-            if (status?.UpdateAvailable == true)
-            {
-                var dialog = new UpdateWindow1536(status) { Owner = this };
-                dialog.ShowDialog();
-                return;
-            }
-
-            var version = RemoteClientService1505.ClientVersion1536;
-            MessageBox.Show($"Rotation One {version} is actueel. Er is geen nieuwere clientrelease op de server gepubliceerd.", "Rotation One Update", MessageBoxButton.OK, MessageBoxImage.Information);
+            var selfUpdateDialog = new SelfUpdateWindow { Owner = this };
+            selfUpdateDialog.ShowDialog();
         }
         catch (Exception ex)
         {

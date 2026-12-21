@@ -79,10 +79,8 @@ public partial class App : System.Windows.Application
             // server alle geopende clients onmiddellijk waarschuwen voor een nieuwe release.
             _ = VersuzMusicPlanner.Services.ClientUpdateService1536.StartAsync();
 
-            if (!VersuzMusicPlanner.Services.RemoteClientService1505.IsRemoteSession)
-            {
-                _ = RunStandaloneAutoUpdateAsync(main);
-            }
+            // Altijd ook GitHub/feed auto-update controleren, ook bij actieve serversessie.
+            _ = RunStandaloneAutoUpdateAsync(main);
         }
         catch (Exception ex)
         {
