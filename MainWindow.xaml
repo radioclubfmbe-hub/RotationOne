@@ -1327,6 +1327,56 @@
      </Border>
     </Grid>
    </TabItem>
+   <TabItem x:Name="ServerTab" Header="  SERVER  ">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+     <StackPanel Margin="4" MaxWidth="920">
+      <Border Style="{StaticResource Card}">
+       <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <StackPanel>
+         <TextBlock Text="Ingebouwde Server (zoals mAirList)" Style="{StaticResource SectionTitle}"/>
+         <TextBlock x:Name="IntegratedServerStatusText" Text="● Controleren…" Foreground="{StaticResource Muted}" FontWeight="SemiBold"/>
+         <TextBlock x:Name="IntegratedServerPathText" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0" TextWrapping="Wrap"/>
+        </StackPanel>
+        <WrapPanel Grid.Column="1" VerticalAlignment="Center">
+         <Button x:Name="IntegratedServerStartButton" Content="Server starten" Click="IntegratedServerStart_Click"/>
+         <Button x:Name="IntegratedServerStopButton" Content="Server stoppen" Style="{StaticResource SecondaryButton}" Click="IntegratedServerStop_Click"/>
+         <Button Content="Web-UI openen" Style="{StaticResource SecondaryButton}" Click="IntegratedServerOpenWeb_Click"/>
+        </WrapPanel>
+       </Grid>
+      </Border>
+      <Border Style="{StaticResource Card}">
+       <StackPanel>
+        <TextBlock Text="Basisinstellingen" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,8"/>
+        <Grid>
+         <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+         <StackPanel Grid.Column="0">
+          <TextBlock Text="API-poort (clients)" Foreground="{StaticResource Muted}" FontSize="11"/>
+          <TextBox x:Name="IntegratedServerApiPortBox" Text="5500"/>
+         </StackPanel>
+         <StackPanel Grid.Column="2">
+          <TextBlock Text="Web-poort (browser)" Foreground="{StaticResource Muted}" FontSize="11"/>
+          <TextBox x:Name="IntegratedServerWebPortBox" Text="5501"/>
+         </StackPanel>
+        </Grid>
+        <CheckBox x:Name="IntegratedServerWebEnabledCheck" Content="Web-omgeving (browser) inschakelen" IsChecked="True" Margin="2,8"/>
+        <TextBlock Text="Centraal projectbestand (.vmp)" Foreground="{StaticResource Muted}" FontSize="11" Margin="2,6,0,0"/>
+        <Grid>
+         <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+         <TextBox x:Name="IntegratedServerProjectBox"/>
+         <Button Grid.Column="1" Content="Bladeren…" Style="{StaticResource SecondaryButton}" Click="IntegratedServerBrowseProject_Click"/>
+        </Grid>
+        <TextBlock Text="Data-map (gebruikers &amp; logs)" Foreground="{StaticResource Muted}" FontSize="11" Margin="2,6,0,0"/>
+        <TextBox x:Name="IntegratedServerDataFolderBox"/>
+        <WrapPanel Margin="0,10,0,0">
+         <Button Content="Instellingen opslaan" Click="IntegratedServerSaveConfig_Click"/>
+         <Button Content="Huidig geopend project gebruiken" Style="{StaticResource SecondaryButton}" Click="IntegratedServerUseCurrentProject_Click"/>
+        </WrapPanel>
+       </StackPanel>
+      </Border>
+     </StackPanel>
+    </ScrollViewer>
+   </TabItem>
   </TabControl>
   </Grid>
   <Border Grid.Row="2" Background="#0E1625" BorderBrush="#273650" BorderThickness="0,1,0,0">
