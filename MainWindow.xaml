@@ -1341,7 +1341,10 @@
         <WrapPanel Grid.Column="1" VerticalAlignment="Center">
          <Button x:Name="IntegratedServerStartButton" Content="Server starten" Click="IntegratedServerStart_Click"/>
          <Button x:Name="IntegratedServerStopButton" Content="Server stoppen" Style="{StaticResource SecondaryButton}" Click="IntegratedServerStop_Click"/>
+         <Button Content="Herstarten" Style="{StaticResource SecondaryButton}" Click="IntegratedServerRestart_Click"/>
+         <Button Content="API testen" Style="{StaticResource SecondaryButton}" Click="IntegratedServerTestApi_Click"/>
          <Button Content="Web-UI openen" Style="{StaticResource SecondaryButton}" Click="IntegratedServerOpenWeb_Click"/>
+         <Button Content="Firewall" Style="{StaticResource SecondaryButton}" Click="IntegratedServerFirewall_Click" ToolTip="Opent poorten in Windows Firewall (admin)"/>
         </WrapPanel>
        </Grid>
       </Border>
@@ -1368,10 +1371,67 @@
         </Grid>
         <TextBlock Text="Data-map (gebruikers &amp; logs)" Foreground="{StaticResource Muted}" FontSize="11" Margin="2,6,0,0"/>
         <TextBox x:Name="IntegratedServerDataFolderBox"/>
+        <Expander Header="Geavanceerde Server Console-instellingen (mappen, mAirList DB &amp; mappings)" Foreground="{StaticResource Accent2}" Margin="0,10,0,0">
+         <StackPanel Margin="0,8,0,0">
+          <Grid>
+           <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="10"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+           <StackPanel Grid.Column="0">
+            <TextBlock Text="Backup-map" Foreground="{StaticResource Muted}" FontSize="11"/>
+            <TextBox x:Name="IntegratedServerBackupBox"/>
+            <TextBlock Text="Upload audio-map" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <TextBox x:Name="IntegratedServerUploadBox"/>
+            <TextBlock Text="Traffic / TPI-map" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <TextBox x:Name="IntegratedServerTrafficBox"/>
+           </StackPanel>
+           <StackPanel Grid.Column="2">
+            <TextBlock Text="Export-map" Foreground="{StaticResource Muted}" FontSize="11"/>
+            <TextBox x:Name="IntegratedServerExportBox"/>
+            <TextBlock Text="Playout pad-root" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <TextBox x:Name="IntegratedServerPlayoutRootBox"/>
+            <TextBlock Text="Server mAirList database (.mldb)" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <Grid>
+             <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+             <TextBox x:Name="IntegratedServerMldbBox"/>
+             <Button Grid.Column="1" Content="…" Style="{StaticResource SecondaryButton}" Padding="8,4" Click="IntegratedServerBrowseMldb_Click"/>
+            </Grid>
+           </StackPanel>
+          </Grid>
+          <WrapPanel Margin="0,6">
+           <CheckBox x:Name="IntegratedServerMldbReadOnlyCheck" Content="mAirList DB alleen-lezen" IsChecked="True" Margin="2,4,14,4"/>
+           <CheckBox x:Name="IntegratedServerOriginalPathsCheck" Content="Originele mAirList-paden direct gebruiken" IsChecked="True" Margin="2,4,14,4"/>
+           <CheckBox x:Name="IntegratedServerFileRecoveryCheck" Content="Bestandsnaam-herstel inschakelen" IsChecked="True" Margin="2,4"/>
+          </WrapPanel>
+          <Grid>
+           <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="10"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+           <StackPanel Grid.Column="0">
+            <TextBlock Text="Toegestane audiomappen (1 per regel)" Foreground="{StaticResource Muted}" FontSize="11"/>
+            <TextBox x:Name="IntegratedServerAudioRootsBox" Height="64" AcceptsReturn="True" TextWrapping="NoWrap" VerticalScrollBarVisibility="Auto"/>
+            <TextBlock Text="Bron → Server mappings (Bron => Server)" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <TextBox x:Name="IntegratedServerAudioMappingsBox" Height="64" AcceptsReturn="True" TextWrapping="NoWrap" VerticalScrollBarVisibility="Auto"/>
+           </StackPanel>
+           <StackPanel Grid.Column="2">
+            <TextBlock Text="Toegestane databasemappen (1 per regel)" Foreground="{StaticResource Muted}" FontSize="11"/>
+            <TextBox x:Name="IntegratedServerDbRootsBox" Height="64" AcceptsReturn="True" TextWrapping="NoWrap" VerticalScrollBarVisibility="Auto"/>
+            <TextBlock Text="Server → Playout mappings (Server => Playout)" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,4,0,0"/>
+            <TextBox x:Name="IntegratedServerPlayoutMappingsBox" Height="64" AcceptsReturn="True" TextWrapping="NoWrap" VerticalScrollBarVisibility="Auto"/>
+           </StackPanel>
+          </Grid>
+         </StackPanel>
+        </Expander>
         <WrapPanel Margin="0,10,0,0">
          <Button Content="Instellingen opslaan" Click="IntegratedServerSaveConfig_Click"/>
          <Button Content="Huidig geopend project gebruiken" Style="{StaticResource SecondaryButton}" Click="IntegratedServerUseCurrentProject_Click"/>
         </WrapPanel>
+       </StackPanel>
+      </Border>
+      <Border Style="{StaticResource Card}">
+       <StackPanel>
+        <Grid Margin="0,0,0,6">
+         <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+         <TextBlock Text="Live Server Console" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+         <Button Grid.Column="1" Content="Log wissen" Style="{StaticResource SecondaryButton}" Padding="8,3" Click="IntegratedServerClearLog_Click"/>
+        </Grid>
+        <TextBox x:Name="IntegratedServerConsoleLogBox" Height="150" IsReadOnly="True" AcceptsReturn="True" FontFamily="Consolas, Courier New" FontSize="11.5" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" Background="#060A13"/>
        </StackPanel>
       </Border>
      </StackPanel>
