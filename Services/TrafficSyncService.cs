@@ -17,6 +17,14 @@ public sealed class TrafficSyncResult
 
 public static class TrafficSyncService
 {
+    private static readonly Regex[] DatePatterns =
+    {
+        new(@"(?<!\d)(?<y>20\d{2})(?<m>0[1-9]|1[0-2])(?<d>0[1-9]|[12]\d|3[01])(?!\d)", RegexOptions.Compiled),
+        new(@"(?<!\d)(?<y>20\d{2})[-_.](?<m>0[1-9]|1[0-2])[-_.](?<d>0[1-9]|[12]\d|3[01])(?!\d)", RegexOptions.Compiled),
+        new(@"(?<!\d)(?<d>0[1-9]|[12]\d|3[01])[-_.](?<m>0[1-9]|1[0-2])[-_.](?<y>20\d{2})(?!\d)", RegexOptions.Compiled),
+        new(@"(?<!\d)(?<d>0[1-9]|[12]\d|3[01])(?<m>0[1-9]|1[0-2])(?<y>20\d{2})(?!\d)", RegexOptions.Compiled)
+    };
+
     public static TrafficSyncResult Sync(DateTime date, string advertFolder, string regionalFolder)
         => SyncPeriod(date.Date, date.Date, advertFolder, regionalFolder);
 
@@ -53,12 +61,17 @@ public static class TrafficSyncService
             return;
         }
 
-        var files = Directory.EnumerateFiles(folder, "*.tpi", SearchOption.AllDirectories).ToList();
-        var datedFiles = files.Select(f => (File: f, Date: TryGetDateFromFileName(Path.GetFileNameWithoutExtension(f)))).ToList();
+        var datedFiles = Directory.EnumerateFiles(folder, "*.tpi", SearchOption.AllDirectories)
+            .Select(f => (File: f, Date: TryGetDateFromFileName(Path.GetFileNameWithoutExtension(f)), ModifiedUtc: File.GetLastWriteTimeUtc(f)))
+            .OrderByDescending(x => x.ModifiedUtc)
+            .ToList();
 
         for (var date = startDate; date <= endDate; date = date.AddDays(1))
         {
-            var matches = datedFiles.Where(x => x.Date?.Date == date.Date).Select(x => x.File).ToList();
+            var matches = datedFiles
+                .Where(x => x.Date?.Date == date.Date)
+                .Select(x => x.File)
+                .ToList();
 
             // Een dag-TPI zonder datum in de naam blijft bruikbaar wanneer exact één dag
             // gesynchroniseerd wordt. Voor een periode zijn gedateerde bestanden verplicht.
@@ -71,11 +84,19 @@ public static class TrafficSyncService
                 continue;
             }
 
+            // Deduplicatie op (bloknummer, starttijd, bestandsnaam/titel): als er voor dezelfde dag
+            // meerdere TPI-exports staan (bijv. v1 en een nieuwere v2), wint de nieuwste zonder dubbels.
+            var seenSpots = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
             foreach (var file in matches)
             {
                 result.Files.Add(file);
                 foreach (var item in TpiImporter.Import(file, date, result.Warnings, localPathResolver))
                 {
+                    var dedupeKey = $"{item.TrafficBlockNumber}|{item.Start:yyyyMMddHHmmss}|{(string.IsNullOrWhiteSpace(item.FileName) ? item.Title : Path.GetFileName(item.FileName))}";
+                    if (!seenSpots.Add(dedupeKey))
+                        continue;
+
                     item.Source = source;
                     item.Station = station;
                     item.TrafficSourceFile = file;
@@ -99,21 +120,15 @@ public static class TrafficSyncService
 
     private static DateTime? TryGetDateFromFileName(string name)
     {
-        foreach (var pattern in new[]
+        foreach (var regex in DatePatterns)
         {
-            @"(?<!\d)(?<y>20\d{2})(?<m>0[1-9]|1[0-2])(?<d>0[1-9]|[12]\d|3[01])(?!\d)",
-            @"(?<!\d)(?<y>20\d{2})[-_.](?<m>0[1-9]|1[0-2])[-_.](?<d>0[1-9]|[12]\d|3[01])(?!\d)",
-            @"(?<!\d)(?<d>0[1-9]|[12]\d|3[01])[-_.](?<m>0[1-9]|1[0-2])[-_.](?<y>20\d{2})(?!\d)",
-            @"(?<!\d)(?<d>0[1-9]|[12]\d|3[01])(?<m>0[1-9]|1[0-2])(?<y>20\d{2})(?!\d)"
-        })
-        {
-            var match = Regex.Match(name, pattern);
+            var match = regex.Match(name);
             if (!match.Success) continue;
             if (int.TryParse(match.Groups["y"].Value, out var y)
                 && int.TryParse(match.Groups["m"].Value, out var m)
                 && int.TryParse(match.Groups["d"].Value, out var d))
             {
-                try { return new DateTime(y, m, d); } catch { }
+                try { return new DateTime(y, m, d); } catch (ArgumentOutOfRangeException) { }
             }
         }
         return null;

@@ -168,22 +168,27 @@ public sealed class LastFmLookupService
         return best is null ? null : (best.Value.Artist, best.Value.Title);
     }
 
+    static readonly Regex WhitespaceRegex = new(@"\s+", RegexOptions.Compiled);
+    static readonly Regex FeatSuffixRegex = new(@"\s+(?:feat\.?|ft\.?|featuring)\s+.*$", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    static readonly Regex VideoSuffixRegex = new(@"\s*[\[(](?:official\s*(?:music\s*)?video|official\s*audio|lyrics?|lyric\s*video|visuali[sz]er|radio\s*edit)[^\])]*[\])]\s*$", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    static readonly Regex WordTokenRegex = new(@"[\p{L}\p{N}]+", RegexOptions.Compiled);
+
     static string CleanArtist(string value)
     {
-        var text = Regex.Replace(value ?? "", @"\s+", " ").Trim(' ', '-', '–', '—', '_');
-        return Regex.Replace(text, @"\s+(?:feat\.?|ft\.?|featuring)\s+.*$", "", RegexOptions.IgnoreCase).Trim();
+        var text = WhitespaceRegex.Replace(value ?? "", " ").Trim(' ', '-', '–', '—', '_');
+        return FeatSuffixRegex.Replace(text, "").Trim();
     }
 
     static string CleanTitle(string value)
     {
-        var text = Regex.Replace(value ?? "", @"\s+", " ").Trim(' ', '-', '–', '—', '_');
-        text = Regex.Replace(text, @"\s*[\[(](?:official\s*(?:music\s*)?video|official\s*audio|lyrics?|lyric\s*video|visuali[sz]er|radio\s*edit)[^\])]*[\])]\s*$", "", RegexOptions.IgnoreCase);
+        var text = WhitespaceRegex.Replace(value ?? "", " ").Trim(' ', '-', '–', '—', '_');
+        text = VideoSuffixRegex.Replace(text, "");
         return text.Trim(' ', '-', '–', '—', '_');
     }
 
     static double Similarity(string left, string right)
     {
-        static HashSet<string> Tokens(string input) => Regex.Matches(input.ToLowerInvariant(), @"[\p{L}\p{N}]+")
+        static HashSet<string> Tokens(string input) => WordTokenRegex.Matches(input.ToLowerInvariant())
             .Select(x => x.Value).Where(x => x.Length > 1).ToHashSet(StringComparer.OrdinalIgnoreCase);
         var a = Tokens(left); var b = Tokens(right);
         if (a.Count == 0 || b.Count == 0) return left.Equals(right, StringComparison.OrdinalIgnoreCase) ? 1 : 0;

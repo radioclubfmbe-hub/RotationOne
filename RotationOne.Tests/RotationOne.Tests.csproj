@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
     <PackageReference Include="xunit" Version="2.9.2" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
   </ItemGroup>
@@ -24,6 +25,8 @@
     <Compile Include="..\Services\ArtistIdentityService.cs" Link="Shared\Services\ArtistIdentityService.cs" />
     <Compile Include="..\Services\SchedulingEngine.cs" Link="Shared\Services\SchedulingEngine.cs" />
     <Compile Include="..\Services\SelfUpdateService.cs" Link="Shared\Services\SelfUpdateService.cs" />
+    <Compile Include="..\Services\TpiImporter.cs" Link="Shared\Services\TpiImporter.cs" />
+    <Compile Include="..\Services\TrafficSyncService.cs" Link="Shared\Services\TrafficSyncService.cs" />
     <Compile Include="..\Services\UserStore.cs" Link="Shared\Services\UserStore.cs" />
   </ItemGroup>
 </Project>

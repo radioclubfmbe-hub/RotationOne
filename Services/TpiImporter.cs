@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Text;
 using System.Text.RegularExpressions;
 using NAudio.Wave;
 using VersuzMusicPlanner.Models;
@@ -21,15 +22,20 @@ public static class TpiImporter
         string ItemType,
         string Notes);
 
+    private readonly record struct DurationCacheKey(string Path, long LastWriteUtcTicks, long Length);
+
+    private static readonly Regex ClockTitleRegex = new(
+        @"^(?:Pub\s*)?\d{1,2}u\d{2}$",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
     // Commercials komen vaak tientallen keren terug in een dag-TPI. De lengte één keer
-    // uitlezen is voldoende en voorkomt dat synchroniseren onnodig traag wordt.
-    private static readonly ConcurrentDictionary<string, TimeSpan> DurationCache =
-        new(StringComparer.OrdinalIgnoreCase);
+    // per bestandsversie (pad + tijdstip + grootte) uitlezen voorkomt trage syncs én verouderde cache.
+    private static readonly ConcurrentDictionary<DurationCacheKey, TimeSpan> DurationCache = new();
 
     public static List<PlaylistItem> Import(string path, DateTime date, List<string>? warnings = null, Func<string, string>? localPathResolver = null)
     {
         var rawEntries = new List<RawEntry>();
-        foreach (var raw in File.ReadLines(path))
+        foreach (var raw in ReadLinesWithEncodingFallback(path))
         {
             if (string.IsNullOrWhiteSpace(raw)) continue;
             var p = raw.Split('\t');
@@ -75,6 +81,8 @@ public static class TpiImporter
 
             var originalPath = ResolveFilePath(path, entry.Value);
             var durationPath = originalPath;
+            string? fallbackReason = null;
+
             if (localPathResolver is not null)
             {
                 try
@@ -86,22 +94,28 @@ public static class TpiImporter
                     // 1.5.32: one unreachable server audio file may never abort an entire
                     // advertising period import. Keep the canonical TPI path on the item,
                     // record a warning and use the existing safe 30-second duration fallback.
+                    fallbackReason = $"TPI-audio niet bereikbaar via server ({ex.GetBaseException().Message}); tijdelijk 30 sec gebruikt.";
                     warnings?.Add($"TPI audio kon niet via de server worden gecontroleerd: {originalPath} ({ex.GetBaseException().Message}). Origineel pad behouden; tijdelijk 30 sec gebruikt.");
                     durationPath = "";
                 }
             }
-            var duration = ReadAudioDuration(durationPath, warnings);
+
+            var duration = ReadAudioDuration(durationPath, warnings, out var audioReadError);
             if (duration <= TimeSpan.Zero || duration > TimeSpan.FromMinutes(30))
+            {
                 duration = TimeSpan.FromSeconds(30);
+                fallbackReason ??= audioReadError ?? "Audiobestand ontbreekt of duur onleesbaar; tijdelijk 30 sec gebruikt.";
+            }
 
             var title = NormalizeMetadata(entry.Title);
             // Veel traffic-systemen zetten in de titel alleen "Pub 09u20" of "09u40".
             // Voor Rotation One is de echte spotnaam uit de filename veel bruikbaarder.
-            if (string.IsNullOrWhiteSpace(title)
-                || Regex.IsMatch(title, @"^(?:Pub\s*)?\d{1,2}u\d{2}$", RegexOptions.IgnoreCase))
+            if (string.IsNullOrWhiteSpace(title) || ClockTitleRegex.IsMatch(title))
+            {
                 title = string.IsNullOrWhiteSpace(entry.Value)
                     ? $"Commercial {Math.Max(1, currentBlockNumber)}"
                     : Path.GetFileNameWithoutExtension(entry.Value);
+            }
 
             var artist = NormalizeMetadata(entry.Artist);
 
@@ -120,6 +134,7 @@ public static class TpiImporter
                 TrafficSourceFile = path,
                 Duration = duration,
                 Locked = true,
+                ErrorReason = fallbackReason ?? "",
                 Notes = BuildNotes(entry.Notes, Math.Max(1, currentBlockNumber), currentBlockStart ?? absolute)
             });
 
@@ -127,6 +142,29 @@ public static class TpiImporter
         }
 
         return result.OrderBy(x => x.Start).ToList();
+    }
+
+    private static IEnumerable<string> ReadLinesWithEncodingFallback(string path)
+    {
+        var bytes = File.ReadAllBytes(path);
+        string text;
+        try
+        {
+            var utf8Strict = new UTF8Encoding(encoderShouldEmitUTF8Identifier: false, throwOnInvalidBytes: true);
+            text = utf8Strict.GetString(bytes);
+            if (text.Length > 0 && text[0] == '\uFEFF')
+                text = text[1..];
+        }
+        catch (DecoderFallbackException)
+        {
+            // Oudere Windows traffic-systemen exporteren TPI vaak als ANSI/Latin-1.
+            text = Encoding.Latin1.GetString(bytes);
+        }
+
+        using var reader = new StringReader(text);
+        string? line;
+        while ((line = reader.ReadLine()) is not null)
+            yield return line;
     }
 
     private static string BuildNotes(string notes, int block, DateTime slot)
@@ -147,27 +185,32 @@ public static class TpiImporter
             var folder = Path.GetDirectoryName(tpiPath) ?? "";
             return Path.GetFullPath(Path.Combine(folder, value));
         }
-        catch
+        catch (Exception)
         {
             return value;
         }
     }
 
-    private static TimeSpan ReadAudioDuration(string path, List<string>? warnings)
+    private static TimeSpan ReadAudioDuration(string path, List<string>? warnings, out string? error)
     {
+        error = null;
         if (string.IsNullOrWhiteSpace(path)) return TimeSpan.Zero;
-        if (DurationCache.TryGetValue(path, out var cached)) return cached;
 
-        if (!File.Exists(path))
+        var info = new FileInfo(path);
+        if (!info.Exists)
         {
+            error = $"Audiobestand uit TPI niet gevonden: {Path.GetFileName(path)} (30 sec fallback).";
             warnings?.Add($"Audiobestand uit TPI niet gevonden: {path}. Tijdelijk 30 sec gebruikt.");
             return TimeSpan.Zero;
         }
 
+        var key = new DurationCacheKey(path, info.LastWriteTimeUtc.Ticks, info.Length);
+        if (DurationCache.TryGetValue(key, out var cached)) return cached;
+
         try
         {
             TimeSpan duration;
-            var ext = Path.GetExtension(path).ToLowerInvariant();
+            var ext = info.Extension.ToLowerInvariant();
             if (ext == ".mp3")
             {
                 using var reader = new Mp3FileReader(path);
@@ -186,13 +229,14 @@ public static class TpiImporter
 
             if (duration > TimeSpan.Zero && duration < TimeSpan.FromMinutes(30))
             {
-                DurationCache[path] = duration;
+                DurationCache[key] = duration;
                 return duration;
             }
         }
         catch (Exception ex)
         {
-            warnings?.Add($"Duur kon niet gelezen worden voor {Path.GetFileName(path)}: {ex.Message}. Tijdelijk 30 sec gebruikt.");
+            error = $"Duur onleesbaar voor {info.Name}: {ex.Message} (30 sec fallback).";
+            warnings?.Add($"Duur kon niet gelezen worden voor {info.Name}: {ex.Message}. Tijdelijk 30 sec gebruikt.");
         }
 
         return TimeSpan.Zero;
