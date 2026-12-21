@@ -5,9 +5,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>RotationOne.Server</AssemblyName>
     <RootNamespace>RotationOne.Server</RootNamespace>
-    <Version>1.5.50</Version>
-    <FileVersion>1.5.50</FileVersion>
-    <AssemblyVersion>1.5.50</AssemblyVersion>
+    <Version>1.5.51</Version>
+    <FileVersion>1.5.51</FileVersion>
+    <AssemblyVersion>1.5.51</AssemblyVersion>
   </PropertyGroup>
   <ItemGroup>
     <!-- 1.5.38: online TPI-refresh draait volledig op RotationOne.Server. -->

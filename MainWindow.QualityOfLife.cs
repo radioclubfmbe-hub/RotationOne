@@ -13,6 +13,7 @@ public partial class MainWindow
     private void InitializeQualityOfLife()
     {
         PreviewKeyDown += MainWindow_QualityOfLifePreviewKeyDown;
+        InitializeIntegratedServer();
 
         _autoSaveTimer = new DispatcherTimer
         {

@@ -53,6 +53,7 @@ public partial class MainWindow
             "Settings" => SettingsTab,
             "Users" => UsersTab,
             "Issues" => IssuesTab,
+            "Server" => ServerTab,
             _ => null
         };
         if (target is null || target.Visibility != Visibility.Visible) return;
@@ -81,6 +82,7 @@ public partial class MainWindow
         NavSettings184.IsChecked = ReferenceEquals(selected, SettingsTab);
         NavUsers184.IsChecked = ReferenceEquals(selected, UsersTab);
         NavIssues184.IsChecked = ReferenceEquals(selected, IssuesTab);
+        NavServerIntegrated.IsChecked = ReferenceEquals(selected, ServerTab);
     }
 
     void ApplyMainNavigationPermissions184()

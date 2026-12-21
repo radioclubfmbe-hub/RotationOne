@@ -44,7 +44,9 @@ jobs:
         run: dotnet build RotationOne.Server/RotationOne.Server.csproj --configuration Release
 
       - name: Publish Rotation One (win-x64)
-        run: dotnet publish RotationOne.csproj -c Release -r win-x64 --self-contained false -p:Version=${{ steps.ver.outputs.version }} -p:FileVersion=${{ steps.ver.outputs.version }} -p:AssemblyVersion=${{ steps.ver.outputs.version }} -o ./publish_out
+        run: |
+          dotnet publish RotationOne.csproj -c Release -r win-x64 --self-contained false -p:Version=${{ steps.ver.outputs.version }} -p:FileVersion=${{ steps.ver.outputs.version }} -p:AssemblyVersion=${{ steps.ver.outputs.version }} -o ./publish_out
+          dotnet publish RotationOne.Server/RotationOne.Server.csproj -c Release -r win-x64 --self-contained false -p:Version=${{ steps.ver.outputs.version }} -p:FileVersion=${{ steps.ver.outputs.version }} -p:AssemblyVersion=${{ steps.ver.outputs.version }} -o ./publish_out/Server
 
       - name: Maak zip en latest.json
         shell: pwsh

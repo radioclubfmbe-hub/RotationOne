@@ -1,7 +1,7 @@
 ﻿<Window x:Class="VersuzMusicPlanner.MainWindow"
  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
- Title="Rotation One – Radio Scheduling" Icon="Assets/RotationOne.ico" Height="980" Width="1700" MinHeight="820" MinWidth="1280"
+ Title="Rotation One – Radio Scheduling" Icon="Assets/RotationOne.ico" Height="740" Width="1220" MinHeight="580" MinWidth="960"
  Background="{StaticResource Bg}" Foreground="{StaticResource Text}" WindowStartupLocation="CenterScreen" Closing="MainWindow_Closing">
  <Window.Resources>
   <Style TargetType="{x:Type ScrollViewer}">
@@ -48,31 +48,35 @@
  </Window.Resources>
  <Grid>
   <Grid.RowDefinitions>
-   <RowDefinition Height="74"/>
+   <RowDefinition Height="58"/>
    <RowDefinition Height="*"/>
-   <RowDefinition Height="36"/>
+   <RowDefinition Height="32"/>
   </Grid.RowDefinitions>
   <Border Background="{StaticResource HeaderGradient}" BorderBrush="#2B3A55" BorderThickness="0,0,0,1">
-   <Grid Margin="18,8"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-    <StackPanel Orientation="Horizontal" VerticalAlignment="Center"><Border Background="#091326" CornerRadius="12" Width="48" Height="48" BorderBrush="#7C63F3" BorderThickness="1"><Grid><Image Source="Assets/RotationOneIcon.png" Stretch="Uniform" Margin="3"/><Ellipse Width="8" Height="8" Fill="{StaticResource Success}" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,4,4"/></Grid></Border><StackPanel Margin="14,0"><TextBlock Text="ROTATION ONE" FontSize="22" FontWeight="SemiBold"/><StackPanel Orientation="Horizontal" Margin="0,2,0,0"><TextBlock Text="Professional Radio Scheduling" Foreground="{StaticResource Accent2}" FontWeight="SemiBold"/><TextBlock Text="  •  Schedule  •  Plan  •  Mix  •  Broadcast" Foreground="{StaticResource Muted}"/></StackPanel></StackPanel></StackPanel>
+   <Grid Margin="12,4"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+     <Button x:Name="SidebarToggleButton" Content="☰" Style="{StaticResource SecondaryButton}" Padding="8,4" Margin="0,0,8,0" Click="ToggleSidebar_Click" ToolTip="Zijbalk inklappen / uitklappen voor extra werkruimte"/>
+     <Border Background="#091326" CornerRadius="10" Width="36" Height="36" BorderBrush="#7C63F3" BorderThickness="1"><Grid><Image Source="Assets/RotationOneIcon.png" Stretch="Uniform" Margin="2"/><Ellipse Width="7" Height="7" Fill="{StaticResource Success}" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,3,3"/></Grid></Border>
+     <StackPanel Margin="10,0" VerticalAlignment="Center"><TextBlock Text="ROTATION ONE" FontSize="17" FontWeight="SemiBold"/><TextBlock Text="Radio Scheduling" Foreground="{StaticResource Accent2}" FontSize="11" FontWeight="SemiBold"/></StackPanel>
+    </StackPanel>
     <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
-      <StackPanel Margin="0,0,8,0"><TextBlock Text="STATION" Foreground="{StaticResource Muted}" FontSize="10" Margin="4,0"/><ComboBox x:Name="StationBox" Width="190" SelectionChanged="StationBox_SelectionChanged"/></StackPanel>
-      <StackPanel Margin="0,0,8,0" MinWidth="235"><TextBlock Text="WERKDATUM" Foreground="{StaticResource Muted}" FontSize="10" Margin="4,0"/><StackPanel Orientation="Horizontal"><DatePicker x:Name="PlanningDatePicker" Width="180" SelectedDateFormat="Long" SelectedDateChanged="PlanningDatePicker_SelectedDateChanged" ToolTip="De dag waarvan je de uurtemplates en playlists bekijkt."/><Button Content="Vandaag" Style="{StaticResource SecondaryButton}" Padding="9,6" Click="PlanningToday_Click" ToolTip="Spring naar vandaag."/></StackPanel><TextBlock x:Name="WorkDateDisplay" Foreground="{StaticResource Accent2}" FontWeight="SemiBold" Margin="4,2,0,0" Text="Werkdatum"/></StackPanel>
-      <Button Content="Alles opslaan" ToolTip="Commit alle open editors en sla het volledige Rotation One-project op in hetzelfde .vmp-bestand" Click="SaveProject_Click"/>
-      <Button Content="Openen" ToolTip="Open een bestaand Rotation One-project" Click="LoadProject_Click"/>
+      <StackPanel Margin="0,0,6,0"><TextBlock Text="STATION" Foreground="{StaticResource Muted}" FontSize="9.5" Margin="3,0"/><ComboBox x:Name="StationBox" Width="145" SelectionChanged="StationBox_SelectionChanged"/></StackPanel>
+      <StackPanel Margin="0,0,6,0"><TextBlock Text="WERKDATUM" Foreground="{StaticResource Muted}" FontSize="9.5" Margin="3,0"/><StackPanel Orientation="Horizontal"><DatePicker x:Name="PlanningDatePicker" Width="140" SelectedDateFormat="Short" SelectedDateChanged="PlanningDatePicker_SelectedDateChanged" ToolTip="De dag waarvan je de uurtemplates en playlists bekijkt."/><Button Content="Vandaag" Style="{StaticResource SecondaryButton}" Padding="7,4" Click="PlanningToday_Click" ToolTip="Spring naar vandaag."/></StackPanel><TextBlock x:Name="WorkDateDisplay" Foreground="{StaticResource Accent2}" FontSize="10.5" FontWeight="SemiBold" Margin="3,1,0,0" Text="Werkdatum" Visibility="Collapsed"/></StackPanel>
+      <Button Content="Opslaan" ToolTip="Commit alle open editors en sla het volledige Rotation One-project op in hetzelfde .vmp-bestand (Ctrl+S)" Click="SaveProject_Click"/>
+      <Button Content="Openen" Style="{StaticResource SecondaryButton}" ToolTip="Open een bestaand Rotation One-project (Ctrl+O)" Click="LoadProject_Click"/>
       <Button Content="Updates" Style="{StaticResource SecondaryButton}" ToolTip="Controleer op updates en werk Rotation One met 1 klik bij" Click="CheckForUpdates1536_Click"/>
     </StackPanel>
    </Grid>
   </Border>
   <Grid Grid.Row="1">
    <Grid.ColumnDefinitions>
-    <ColumnDefinition Width="216"/>
+    <ColumnDefinition x:Name="SidebarColumn" Width="178"/>
     <ColumnDefinition Width="*"/>
    </Grid.ColumnDefinitions>
-   <!-- Moderne verticale sidebar-navigatie -->
+   <!-- Compacte verticale sidebar-navigatie -->
    <Border Grid.Column="0" Background="#0A101D" BorderBrush="#23324B" BorderThickness="0,0,1,0">
     <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-     <StackPanel Margin="10,10">
+     <StackPanel Margin="7,6">
       <Border Style="{StaticResource MainNavGroup184}"><StackPanel>
        <TextBlock Text="MUZIEK &amp; PLANNING" Foreground="{StaticResource Muted}" FontSize="10" FontWeight="Bold" Margin="8,0,4,6"/>
        <RadioButton x:Name="NavDatabase184" GroupName="MainNav184" Content="Database" Tag="Database" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}"/>
@@ -101,6 +105,7 @@
        <RadioButton x:Name="NavStations184" GroupName="MainNav184" Content="Stations" Tag="Stations" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}"/>
        <RadioButton x:Name="NavSettings184" GroupName="MainNav184" Content="Settings" Tag="Settings" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}"/>
        <RadioButton x:Name="NavUsers184" GroupName="MainNav184" Content="Gebruikers" Tag="Users" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}"/>
+       <RadioButton x:Name="NavServerIntegrated" GroupName="MainNav184" Content="Server (ingebouwd)" Tag="Server" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}"/>
        <RadioButton x:Name="NavIssues184" GroupName="MainNav184" Content="Fouten &amp; feedback" Tag="Issues" Click="MainNavigation184_Click" Style="{StaticResource MainNavButton184}" ToolTip="Gebruikers kunnen hier fouten en feedback registreren zodat ze later nagekeken en opgevolgd kunnen worden."/>
       </StackPanel></Border>
      </StackPanel>
