@@ -1,0 +1,26 @@
+ROTATION ONE 1.4.86 — STATIC TEST REPORT
+Generated: 2026-08-14T12:44:22
+
+[OK] Versie 1.4.86 in project
+[OK] Alle top-level XAML-bestanden XML-valide — 8 bestanden
+[OK] Alle XAML event-handlers aanwezig — 387 handlers
+[OK] Rulecatalogus zichtbaar — 120/120
+[OK] Rulecatalogus planner/runtime-dekking — 120/120 (bestaand 71 + 1.4.86 aanvulling 49)
+[OK] TOTW sort: jingle vóór song
+[OK] Hitlijstvolgorde: nummerjingle vóór TOTW-jingle
+[OK] Finale TOTW protect na uurplanning
+[OK] TOTW protect na Advertising/TPI
+[OK] Geen oude volledige-hitlijstgroep TOTW-logica meer
+[OK] Protected-pair verwijdert gewone imaging
+[OK] Protected-pair verplaatst bij vaste content
+[OK] Playlist contextmenu geschiedenis
+[OK] Playlist contextmenu regelaudit
+[OK] Niet geplaatste songs-tab
+[OK] Exposure eerstvolgende positie
+[OK] Exposure ondersteunt virtuele plannerbron
+[OK] Exposure Laatste keer gebruikt echte historie, niet toekomstplanning
+[OK] Exposure kandidaat/afwijzing/score/capaciteit/gepland counters
+[OK] VocalProtection in overgang + single/multi sweeper — 3 integratiepunten
+[OK] Structurele brace-check op alle gewijzigde C#-bestanden — 11 gewijzigde C#-bestanden
+[OK] Geen tijdelijke .tmp-bestanden in releasebron
+[INFO] Geen .NET/WPF SDK in deze Linux-omgeving: geen echte Windows WPF compile uitgevoerd; static source/XAML checks zijn wel uitgevoerd.

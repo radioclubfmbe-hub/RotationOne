@@ -1,0 +1,40 @@
+STATIC TEST REPORT 1.5.05
+
+NOTE: deze sandbox bevat geen dotnet SDK; er kon hier dus geen echte MSBuild/Visual Studio compile worden uitgevoerd. Wel zijn structuur-, XML-, JSON-, integratie- en bracketingchecks uitgevoerd.
+
+PASS - RotationOne client project exists
+PASS - RotationOne.Server project exists
+PASS - Remote client service exists
+PASS - Remote MainWindow integration exists
+PASS - XML RotationOne.csproj
+PASS - XML RotationOne.Server/RotationOne.Server.csproj
+PASS - XML LoginWindow.xaml
+PASS - XML MainWindow.xaml
+PASS - serverconfig JSON
+PASS - Solution contains server project
+PASS - Save format 1.5.05
+PASS - Remote upload hooked
+PASS - Remote project open hooked
+PASS - Remote database cache hooked
+PASS - Remote audio audition hooked
+PASS - Server endpoint /api/health
+PASS - Server endpoint /api/auth/login
+PASS - Server endpoint /api/project/download
+PASS - Server endpoint /api/project/upload
+PASS - Server endpoint /api/audio
+PASS - Server endpoint /api/database
+PASS - Server endpoint /api/admin/users
+PASS - Server tool SETUP_ROTATION_ONE_SERVER.cmd
+PASS - Server tool OPEN_FIREWALL_ROTATION_ONE.cmd
+PASS - Server tool START_ROTATION_ONE_SERVER.cmd
+PASS - Server tool TEST_ROTATION_ONE_SERVER.cmd
+PASS - Server tool SHOW_ROTATION_ONE_SERVER_IP.cmd
+PASS - Server tool INSTALL_SERVER_AUTOSTART.cmd
+PASS - Server tool ADD_ROTATION_ONE_USER.cmd
+PASS - Brace balance RotationOne.Server/Program.cs - 133/133
+PASS - Brace balance Services/RemoteClientService1505.cs - 115/115
+PASS - Brace balance MainWindow.Remote1505.cs - 18/18
+PASS - Brace balance LoginWindow.xaml.cs - 16/16
+PASS - Brace balance UserEditorWindow.xaml.cs - 10/10
+
+OVERALL: PASS (static)

@@ -1,0 +1,60 @@
+ROTATION ONE 1.4.55 – R128 LOUDNESS ANALYSIS – TESTCHECK
+
+1. BUILD
+   cd /d C:\RotationOne
+   dotnet clean
+   dotnet restore
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. EEN SONG
+   - DATABASE > selecteer een MP3 of WAV met lokaal bereikbaar audiobestand.
+   - Klik LUFS analyseren.
+   - Controleer dat de UI tijdens de analyse nog reageert.
+   - Na afloop moet de LUFS-kolom een waarde tonen, bv. -14.82.
+   - Metadata > Loudness (LUFS) toont dezelfde waarde.
+
+3. MMD
+   - Klik eventueel MMD / mAirList opslaan om direct te forceren.
+   - Open <audiobestand>.mmd als tekst.
+   - Controleer op een structuur in het PlaylistItem zoals:
+       <Levels>
+         <Peak>...</Peak>   (dBFS, bv. -2.557)
+         <Loudness>...</Loudness>
+       </Levels>
+   - Als de bestaande MMD al <TruePeak> bevatte, moet dit veld behouden zijn.
+
+4. ROTATION ONE-ONLY SONG
+   - Voeg een lokale song toe die niet in mAirListDB bestaat.
+   - Analyseer LUFS.
+   - Controleer dat in de gedeelde export\songs-map audio + audio.ext.mmd staan.
+
+5. BULK
+   - Selecteer 5-20 songs in DATABASE (Ctrl/Shift).
+   - Klik LUFS analyseren.
+   - Controleer voortgang in statusbalk en dat alle bruikbare files een LUFS krijgen.
+   - Ontbrekende audiopaden mogen de hele batch niet afbreken.
+
+6. AUTOMATISCHE NIEUWE IMPORT
+   - SETTINGS > Performance-engine > Waveformcache & AutoCue.
+   - Zet 'LUFS analyseren bij nieuwe songs' AAN en pas performance-instellingen toe.
+   - DATABASE > Meerdere songs toevoegen.
+   - Controleer dat nieuw geïmporteerde songs meteen een LUFS-waarde krijgen.
+
+7. PROJECTSAVE
+   - Alles opslaan.
+   - Rotation One sluiten en project opnieuw openen.
+   - De LUFS-waarden moeten behouden zijn.
+
+8. MAIRLIST DATABASE HERLADEN
+   - Noteer een LUFS-waarde van een song met positief mAirList-ID.
+   - Klik bewust Database herladen.
+   - De Rotation One LUFS-waarde moet behouden blijven.
+
+9. MLP EXPORT
+   - Plan/exporteer een uur met een geanalyseerde song.
+   - De MLP moet bij die song het <Levels>-blok met Loudness bevatten.
+
+10. VEILIGHEID / VERWACHTING
+   - De bron-audio mag niet worden herschreven of genormaliseerd.
+   - Alleen metadata/MMD wordt bijgewerkt.
+   - Een mAirList R128-normalisatie/doelniveau moet in mAirList zelf passend zijn ingesteld als je de playoutgain op basis van LUFS wilt laten corrigeren.

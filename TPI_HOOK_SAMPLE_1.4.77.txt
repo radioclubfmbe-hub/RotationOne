@@ -1,0 +1,5 @@
+		R	Rotation One hook import: ImportTasks=MDD,Duration; AutoCue/Normalize/DatabaseLookup uit
+		R	Companion MMD: C:\RotationOne\export\hooks\ALOK - Dive Into Me__30097_HOOK.mp3.mmd | bestaat=True
+		O	ImportTasks	MDD,Duration
+14:08:49	N	F	C:\RotationOne\export\hooks\ALOK - Dive Into Me__30097_HOOK.mp3	Hook #34 • Dive Into Me	ALOK	Jingle
+		O	ImportTasks	*

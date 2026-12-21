@@ -1,0 +1,27 @@
+STATIC INTEGRATION VALIDATION — 2026-08-23T20:54:30.590667+00:00
+Rotation One 1.5.29 + Playout One 0.11.4
+
+[PASS] Rotation XML/XAML well-formed
+[PASS] Playout XML/XAML well-formed
+[PASS] Rotation JSON valid
+[PASS] Playout JSON valid
+[PASS] Rotation fast playlist endpoint
+[PASS] Rotation schedule revision endpoint
+[PASS] Rotation server planner immediate notify
+[PASS] Rotation overlay in schedule API
+[PASS] Rotation global dirty autosync
+[PASS] Rotation playlist debounce
+[PASS] Rotation durable save debounce
+[PASS] Playout 2-second revision poll
+[PASS] Playout forced atomic rewrite
+[PASS] Playout SignalR SchedulePublished
+[PASS] Playout SignalR fast lane
+[PASS] Playout WPF force sync
+[PASS] Playout Web force sync
+[PASS] Playout startup HOLD preserved
+[PASS] Playout MixEngine unchanged from 0.11.3
+[PASS] RotationOne_UPDATE_1.5.28_TO_1.5.29.zip integrity
+[PASS] PlayoutOne_UPDATE_0.11.3_TO_0.11.4.zip integrity
+
+Passed: 21/21
+NOTE: .NET SDK is not installed in this container; this is structural/source validation, not a Windows dotnet build.

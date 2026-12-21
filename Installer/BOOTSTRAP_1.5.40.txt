@@ -1,0 +1,24 @@
+ROTATION ONE 1.5.40 – INSTALLATIE / UPDATE
+==========================================
+
+Deze release voegt de VLACORA / RadioHub Integration API toe aan RotationOne.Server.
+
+Bestaande data blijven behouden:
+- .vmp-projecten;
+- muziek en mAirList databasepaden;
+- serverconfig en API-keys;
+- backups, export, presets, stationdata en gebruikers.
+
+Nieuwe Integration API functies:
+- muziekfolders en songs lezen;
+- hitlijsten en edities lezen;
+- optioneel hitlijstedities terugschrijven;
+- gecombineerde revisions voor zuinige synchronisatie.
+
+Na installatie:
+1. start Rotation One Server Console;
+2. open Integration API-sleutels;
+3. maak liefst een aparte sleutel 'VLACORA HUB';
+4. laat WriteCharts UIT tijdens de eerste leestest;
+5. herstart RotationOne.Server;
+6. test /api/v1/health, /api/v1/stations en daarna de nieuwe routes.

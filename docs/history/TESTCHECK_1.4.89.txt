@@ -1,0 +1,32 @@
+ROTATION ONE v1.4.89 - WINDOWS TESTCHECK
+=======================================
+
+1. Build
+   dotnet publish -c Release -r win-x64 --self-contained true
+   Expected: 0 errors. Existing non-fatal warnings may remain.
+
+2. Planner candidate retry
+   - Plan an hour where candidate #1 is blocked by a hard rule.
+   - Verify a later valid candidate is selected automatically.
+   - Verify no FOUT item is created while at least one candidate is truly valid.
+
+3. Candidate analysis
+   - Select a FOUT position from an old v1.4.88 playlist.
+   - Harry Styles / ON2NIGHT / ANOTR (or any shown alternative) may show GELDIG only if PassesHardRules also accepts them.
+   - If itemplanning blocks a song, the reason must be visible.
+
+4. Rule editor
+   - Open an existing rule.
+   - Change Regeltype in the dropdown.
+   - Verify the input fields immediately change to those of the new type.
+   - Save, close, reopen, verify the new type and values persisted.
+
+5. Niet ingevulde muziekposities
+   - Analyze 7-10 days.
+   - UI must stay responsive.
+   - Progress bar and x/y percentage must update.
+   - Annuleren must stop safely.
+
+6. TOTW regression
+   - Verify sequence is: optional number jingle -> TOTW jingle -> TOTW song.
+   - Verify no Advertising, normal jingle, TOTH, command or other item is between TOTW jingle and song.

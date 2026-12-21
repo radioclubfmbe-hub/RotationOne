@@ -1,0 +1,32 @@
+STATIC TEST REPORT — Rotation One 1.5.04
+27/27 PASS
+
+LET OP: in deze Linux-container is geen .NET SDK/MSBuild aanwezig; dit is dus geen vervanging voor een echte Windows dotnet build.
+
+01. PASS — MainWindow.xaml well-formed — XML parse ok
+02. PASS — Alle 31 externe UI-controls aanwezig — 31/31
+03. PASS — Externe XAML-events gekoppeld — 13/13
+04. PASS — C# globale brace/string statische scan — 108 bestanden
+05. PASS — Versie 1.5.04
+06. PASS — x64 target behouden
+07. PASS — Project bewaart externe profielen/DJs
+08. PASS — Template bewaart stabiele ExternalProfileId
+09. PASS — Playlist bewaart Playout One metadata
+10. PASS — Nieuwe uurtemplate-elementtypes
+11. PASS — Legacy Nieuws blijft behouden
+12. PASS — Nieuws freshness + toekomstige resolve
+13. PASS — Show week/DJ rotatie
+14. PASS — Showdag/startuur stuurt planner
+15. PASS — Hard nieuws minuut 0 ondersteund
+16. PASS — Readiness 7 dagen
+17. PASS — TPI ROEXTERNAL1 contract
+18. PASS — .roexternal.json manifest
+19. PASS — Globale project-save commit extern
+20. PASS — Planning commit extern voor genereren
+21. PASS — Station rename werkt externe profielen bij
+22. PASS — Bron testknop + fallback
+23. PASS — Changelog 1.5.04 aanwezig
+24. PASS — Playout One contractdocument aanwezig
+25. PASS — BASS x64 DLLs behouden — bass.dll=166872, bassmix.dll=35264, bass_fx.dll=88064
+26. PASS — SaveFormat 1.5.04
+27. PASS — Geen bekende C# format escape-regressie — geen single \: in interpolated format specs

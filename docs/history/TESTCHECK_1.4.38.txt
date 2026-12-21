@@ -1,0 +1,11 @@
+Rotation One 1.4.38 – snelle test
+
+1. Open SETTINGS en controleer de nieuwe sectie "Planningsstandaarden per itemtype".
+2. Laat bij Jingles/Sweepers de veilige standaard staan: artiestafstand UIT, titel/track-rust UIT, metadata/flow UIT, muziekrotatie UIT.
+3. Laat "Station/dag/uur van item respecteren" AAN.
+4. Kies in een uurtemplate "Random uit map" en selecteer een map met meerdere Sweepers/Jingles die allemaal dezelfde artiest hebben.
+5. Plan het uur. Er moeten geldige imaging-items uit de map gekozen worden zonder 2/4/8-uurs artiestblokkade.
+6. Controleer dat de playlistkolom Type het echte type toont (bv. Sweeper/Jingle) en niet Muziek.
+7. Zet Imaging > Artiestafstand tijdelijk AAN en plan opnieuw om te controleren dat expliciet ingeschakelde artist rules weer kunnen meetellen.
+8. Test ook een gewone muziekmap: songs moeten nog steeds de normale muziekregels respecteren.
+9. Sla het project op, heropen het en controleer dat de instellingen bewaard zijn.

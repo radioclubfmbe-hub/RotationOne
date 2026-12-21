@@ -1,0 +1,21 @@
+Rotation One v1.5.22 static release validation
+Date: 2026-08-21
+
+Basis: Rotation One v1.5.21 full source.
+
+PASS: online hour-template GET/PUT API
+PASS: online music-block GET/PUT API
+PASS: structured template editor with add/delete/reorder
+PASS: advanced full-JSON editor preserves additional fields
+PASS: online full-day / date-time-range playlist deletion
+PASS: deletion broadcasts ForceFullSync to linked station
+PASS: force-sync endpoint per station
+PASS: force-sync endpoint for all connected Playout One stations
+PASS: template save broadcasts StationConfigurationChanged
+PASS: embedded Web UI JavaScript syntax (node --check)
+PASS: C# lexical/string/delimiter sanity scan
+PASS: JSON/XAML/project XML parsing
+PASS: solution/project reference targets exist
+
+NOTE: The Linux validation environment does not contain the .NET SDK/Windows WPF runtime,
+so a real dotnet build/publish must still be run on the target Windows development machine.

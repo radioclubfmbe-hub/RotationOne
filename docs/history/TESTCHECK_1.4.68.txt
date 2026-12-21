@@ -1,0 +1,66 @@
+ROTATION ONE 1.4.68 – TESTCHECK
+================================
+
+BUILD
+-----
+cd /d C:\RotationOne
+dotnet restore
+dotnet build -c Release
+dotnet publish -c Release -r win-x64 --self-contained true
+
+Verwacht:
+Build succeeded.
+0 Error(s)
+
+TEST 1 – BESTAANDE HOOK MET ACCENT
+----------------------------------
+1. Zorg dat een bestaande hook bijvoorbeeld 'Luísa' in het opgeslagen pad/metadata heeft.
+2. Open het bestaande Rotation One-project.
+3. Kijk in C:\RotationOne\export\hooks.
+4. Verwacht: fysieke hooknaam is ASCII, bv. 'Luisa ..._HOOK.mp3'.
+5. Companion '<hook>.mp3.mmd' staat ernaast en verwijst intern naar hetzelfde ASCII-pad.
+
+TEST 2 – OUDE REEDS GEPLANDE PLAYLIST
+-------------------------------------
+1. Gebruik een playlist die vóór 1.4.68 is gepland en nog een oud Unicode-hookpad bevat.
+2. Exporteer opnieuw naar TPI.
+3. Open de .tpi als tekst.
+4. Verwacht bij de F-regel een bestaand ASCII-pad zonder accenten.
+5. Importeer/generate in mAirList en speel de hook af.
+6. Verwacht: geen 'Cannot open file / system cannot find the file specified'.
+
+TEST 3 – NIEUWE ROTATION ONE-IMPORT
+-----------------------------------
+1. Importeer een audiobestand met accent in de naam, bv. 'Beyoncé - Test.mp3'.
+2. Verwacht in export\songs: 'Beyonce - Test.mp3'.
+3. Plan dit item en exporteer TPI.
+4. Verwacht: de F-regel verwijst naar exact die ASCII-file.
+5. mAirList moet het item rechtstreeks kunnen afspelen.
+
+TEST 4 – METADATA BLIJFT CORRECT
+--------------------------------
+1. Controleer dezelfde geïmporteerde song in Rotation One/mAirList.
+2. Verwacht: artiest/titel mogen nog gewoon 'Beyoncé', 'Luísa', enz. bevatten.
+3. Alleen de fysieke filename/path is ASCII gemaakt.
+
+TEST 5 – HOOK MMD / START NEXT
+------------------------------
+1. Maak een hook met Hook In, Hook Fade en Hook Out.
+2. Klik MP3 + MMD maken.
+3. Open <hook>.mp3.mmd of laad de hook in mAirList.
+4. Verwacht relatief aan de korte hookclip:
+   Cue In = 0
+   Hook In = 0
+   Hook Fade = begin fysieke fade
+   Fade Out = exact dezelfde positie
+   Start Next = exact dezelfde positie
+   Fade End = einde clip
+   Hook Out = einde clip
+   Cue Out = einde clip
+5. In mAirList moet het volgende item dus vanaf het begin van de hookfade kunnen starten.
+
+TEST 6 – GEEN REGRESSIE
+-----------------------
+1. Plan een Top 50-uur met nummerjingles, Tune of the Week en Hookoverzicht.
+2. Controleer nummerjingle -> hook -> effect en nummerjingle direct vóór de bijhorende volledige song.
+3. Controleer dat hooks nog uit cache komen en de planner niet vastloopt.

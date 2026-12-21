@@ -1,0 +1,16 @@
+Rotation One 1.4.91 - STATIC TEST REPORT
+=========================================
+
+Known Windows compiler error from 1.4.90:
+  CS0103 WpfMessageBox in MainWindow.AutoRepair190.cs lines 266/287
+
+Fix:
+  Both calls now use System.Windows.MessageBox.Show explicitly.
+
+XAML files parsed: 8
+Unique XAML handlers checked: 393
+Static issues found: 0
+
+PASS: no issues found by the available static checks.
+
+NOTE: This Linux environment has no .NET SDK, so a real WPF dotnet build/publish cannot be executed here.

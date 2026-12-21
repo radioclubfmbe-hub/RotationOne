@@ -1,0 +1,11 @@
+Rotation One 1.4.83 – STATIC TEST REPORT
+
+PASS  CS1503 source fixed: StringBuilder.Append(double, int) removed.
+PASS  Season intensity now formats as (value * 100).ToString("0").
+PASS  No other occurrences of the erroneous Append(..., 0) pattern found in C# sources.
+PASS  Project Version/FileVersion/AssemblyVersion set to 1.4.83.
+PASS  Main window title set to 1.4.83 – Seizoensplanning Build Fix.
+PASS  Save format / advanced planning / MMD RotationOneVersion current-version markers updated to 1.4.83.
+PASS  No functional changes made to the season-planning algorithm beyond the build fix.
+
+NOTE: A real WPF compile cannot be executed in this Linux container because the .NET SDK is not installed here. Build must be verified on Windows with dotnet build -c Release.

@@ -1,0 +1,30 @@
+ROTATION ONE 1.4.53 – TESTCHECK
+
+TEST 1 – ONGEKOPPELDE TOP 500
+1. Open LIJSTEN en kies/importeer een grote lijst waarvan enkele posities nog niet gekoppeld zijn.
+2. Open 'Lijst plannen over periode'.
+3. Laat 'Ook nog niet gekoppelde posities plannen als tijdelijke placeholder' AAN.
+4. Kies periode, start/einduur en max. lijstposities per uur.
+5. Klik 'Plan lijst over periode'.
+VERWACHT: ook ontbrekende songs staan in de playlist als zichtbare Lijstpositie [nog niet gekoppeld].
+
+TEST 2 – LATER KOPPELEN
+1. Koppel in LIJSTEN één van de ontbrekende posities aan een echte bibliotheeksong.
+2. Klik 'Ververs geplande lijst'.
+VERWACHT: de placeholder wordt de echte song; de positie blijft in hetzelfde geplande uur. Andere vaste playlistitems blijven staan.
+
+TEST 3 – AUTOMATISCHE RECLAME
+1. Zet 'Automatische reclameblokken voor deze lijst' AAN.
+2. Vul 20,30,40 in.
+3. Plan de lijst.
+VERWACHT: per lijstuur maximaal drie Advertising-placeholders B1/B2/B3, op een songgrens rond :20/:30/:40. Geen song wordt afgebroken en er is geen speciaal uurtemplate nodig.
+
+TEST 4 – DUUR VERANDERT NA KOPPELEN
+1. Plan een uur waarin minstens één placeholder vóór :20/:30/:40 staat.
+2. Koppel die placeholder aan een song met een duidelijk andere echte duur.
+3. Klik 'Ververs geplande lijst'.
+VERWACHT: de song krijgt zijn echte duur en de automatische reclame wordt opnieuw rond het doelmoment gelegd.
+
+TEST 5 – VASTE ITEMS
+Plan een lijstuur waarin TOTH/Tune/Regional/NEXT HOUR aanwezig is.
+VERWACHT: deze locked items blijven behouden; lijsttracks worden er niet overheen gepland.

@@ -1,0 +1,31 @@
+Rotation One v1.4.92 — STATIC TEST REPORT
+==========================================
+
+Scope: Partial Day Replanning + regressiecontrole bestaande v1.4.91 UI.
+
+PASS  MainWindow.xaml is geldige XML/XAML-structuur.
+PASS  App.xaml is geldige XML/XAML-structuur.
+PASS  539 x:Name-elementen gecontroleerd; geen dubbele x:Name gevonden.
+PASS  400 unieke XAML-eventhandlers gecontroleerd; 0 ontbrekende handlers.
+PASS  DeleteSelectedHourRange192_Click aanwezig en gekoppeld.
+PASS  PlanSelectedHourRange192_Click aanwezig en gekoppeld.
+PASS  Nieuwe code gebruikt expliciet System.Windows.MessageBox; geen file-local WpfMessageBox-alias nodig.
+PASS  Versie in csproj = 1.4.92.
+PASS  Hoofdvenster toont Rotation One 1.4.92.
+PASS  SaveFormatVersion = 1.4.92.
+PASS  Deelverwijdering wist uitsluitend geselecteerde HourBlock.Items en schrijft daarna de volledige dagcache terug.
+PASS  Deelplanning plant uitsluitend HourBlocks binnen de inclusieve selectie.
+PASS  Uren buiten de selectie worden tijdens variantplanning niet leeggemaakt.
+PASS  Geselecteerde uurtemplate-/muziektemplatekoppelingen worden vóór herplanning ververst uit het actuele rooster.
+PASS  AutoRepairPlanningErrorsInHour190 wordt na ieder gepland geselecteerd uur en op de gekozen eindvariant uitgevoerd.
+PASS  Coming-up hooks worden voor geselecteerde uren opnieuw voorbereid/gefinaliseerd.
+PASS  Annulering herstelt laatste volledige variant of oorspronkelijke selectie.
+PASS  Protected TOTW-code uit v1.4.91 blijft aanwezig en wordt via PlanHour uitgevoerd.
+
+NIET UITGEVOERD IN DEZE OMGEVING
+--------------------------------
+Een echte Windows WPF `dotnet build` / `dotnet publish` kon hier niet worden uitgevoerd omdat de .NET SDK niet in deze container beschikbaar is. Voer op Windows uit:
+
+  dotnet restore
+  dotnet build -c Release
+  dotnet publish -c Release -r win-x64 --self-contained true

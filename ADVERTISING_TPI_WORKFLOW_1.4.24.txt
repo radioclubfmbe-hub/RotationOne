@@ -1,0 +1,30 @@
+Rotation One 1.4.24 - Advertising TPI workflow
+
+1. Kies in Rotation One het juiste station.
+2. Ga naar ADVERTISING.
+3. Stel voor dat station zijn eigen 'Advert TPI-map' in.
+4. Kies Vanaf / Tot en met en klik 'Advertenties inlezen + playlists bijwerken'.
+
+Strikte blokmapping:
+- TPI B 1 -> alleen Rotation One Advertising blok 1
+- TPI B 2 -> alleen Rotation One Advertising blok 2
+- TPI B 3 -> alleen Rotation One Advertising blok 3
+- enzovoort
+Er is geen fallback naar 'het volgende vrije blok'. Als het exacte B-nummer ontbreekt, blijft het bestaande/lege blok staan en toont Rotation One een waarschuwing.
+
+De TPI-kloktijd bepaalt bij welk datum/uur het reclameblok hoort. De positie in de uiteindelijke Rotation One-playlist wordt bepaald door het Advertising-element in het uurtemplate.
+
+Bij herimport van een gewijzigde advertentie-TPI:
+- alleen Advertising-items worden vervangen;
+- muziek en jingles worden niet opnieuw gepland;
+- handmatige muziekvolgorde blijft behouden;
+- latere starttijden schuiven mee met het verschil in reclameduur.
+
+Duur:
+Rotation One leest de echte duur uit de MP3/WAV-bestanden uit de advertentie-TPI. Indien de TPI naar een ander pad verwijst, gebruik Rotation One Path Mappings zodat het audiobestand lokaal bereikbaar is.
+
+Opslag:
+De advertentie-TPI-map wordt per station opgeslagen. De ingelezen traffic-items en de bijgewerkte playlists worden mee in het .vmp-project opgeslagen. Na een import wordt een bestaand project meteen opnieuw opgeslagen.
+
+Export naar mAirList:
+De echte reclame-audiobestanden worden op dezelfde positie in de uur-TPI geëxporteerd met Item Type Advertising. Alleen een nog leeg Advertising-placeholderblok gebruikt de fallback-placeholder.

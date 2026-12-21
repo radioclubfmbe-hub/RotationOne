@@ -1,0 +1,40 @@
+ROTATION ONE 1.4.70 – STATISCHE REGRESSIETEST
+==================================================================
+
+PASS  Alle 6 XAML-bestanden zijn XML-geldig
+PASS  Geen dubbele x:Name in MainWindow (446 controls)
+PASS  Alle 358 gevonden XAML-eventkoppelingen verwijzen naar bestaande handlers
+PASS  Lexicale haakjes/string/comment-balans voor alle 73 C#-bestanden
+PASS  Alle nieuwe station/uur/audit-controls aanwezig
+PASS  SchedulerRule bewaart echte StationId
+PASS  RuleTreeItem bewaart StationId + dagen + Van/Tot
+PASS  Rules engine filtert eerst op StationId-koppeling
+PASS  Stationspecificiteit wordt meegenomen bij gelijkwaardige regels
+PASS  Nieuwe regels erven station + dagen + uren van hun groep
+PASS  Nieuwe stations krijgen automatisch een echte rule-root
+PASS  Nieuw station kan regels van geselecteerd bestaand station kopiëren
+PASS  Station dupliceren kopieert regels en uurblokken onafhankelijk
+PASS  Station verwijderen behandelt gekoppelde regels (verwijderen/globaal/annuleren)
+PASS  Station hernoemen synchroniseert regelweergavenaam; koppeling blijft StationId
+PASS  Regelgroep kan onafhankelijk naar een ander station gekopieerd worden
+PASS  Effectieve-regels diagnose aanwezig
+PASS  Audit van geplande dag aanwezig
+PASS  Afwijsredenen tonen bronstation en regelgroeppad
+PASS  Oude naam-gebaseerde regels worden naar StationId gemigreerd
+PASS  Regelgroep station/uurcontext wordt opgeslagen en geladen
+PASS  Klik op station-root in 'Alle regels' stuurt nieuwe groep/uurblok naar dat station
+PASS  Nieuwe lokale stations krijgen unieke voorlopige namen
+PASS  Projectversie, saveformat, exportmanifest en venstertitel = 1.4.70
+
+Gerichte statische controles: 112/112 geslaagd.
+
+BELANGRIJK:
+Deze Linux-container heeft geen .NET SDK en geen Windows WPF-runtime. Daarom kon hier
+geen echte dotnet build/publish of interactieve WPF-runtime-test worden uitgevoerd.
+Voer op Windows nog uit:
+  cd /d C:\RotationOne
+  dotnet restore
+  dotnet build -c Release
+  dotnet publish -c Release -r win-x64 --self-contained true
+
+De concrete handmatige runtime-scenario's staan in TESTCHECK_1.4.70.txt.

@@ -1,0 +1,86 @@
+﻿ROTATION ONE 1.5.47 STATIC SOURCE VALIDATION
+PASS 82 / FAIL 0
+NOTE: static/source validation only. No Windows .NET/WPF build was run in this environment.
+
+[PASS] required RotationOne.csproj
+[PASS] required RotationOne.Server/RotationOne.Server.csproj
+[PASS] required RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+[PASS] required RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] required MainWindow.ServerCheckpoint1542.cs
+[PASS] required MainWindow.ServerPlanning1516.cs
+[PASS] required MainWindow.Hooks161.cs
+[PASS] required Services/HookAudioService.cs
+[PASS] required Services/HookSharedCache1547.cs
+[PASS] required CHANGELOG_1.5.47.md
+[PASS] required SOURCE_UPDATE_README_1.5.47.txt
+[PASS] required UPDATE_INSTRUCTIONS_1.5.47.txt
+[PASS] xml RotationOne.csproj
+[PASS] xml RotationOne.Server/RotationOne.Server.csproj
+[PASS] xml RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+[PASS] xml MainWindow.xaml
+[PASS] xml VoiceTrack/VoiceTrackRecorderWindow1538.xaml
+[PASS] json serverconfig
+[PASS] version RotationOne.csproj
+[PASS] version RotationOne.Server/RotationOne.Server.csproj
+[PASS] version RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+[PASS] installer version Installer/RotationOne.Full.iss
+[PASS] installer version Installer/RotationOne.ServerUpdate.iss
+[PASS] installer version Installer/RotationOne.ClientUpdate.iss
+[PASS] balanced braces MainWindow.Hooks161.cs
+[PASS] balanced parens MainWindow.Hooks161.cs
+[PASS] balanced brackets MainWindow.Hooks161.cs
+[PASS] balanced braces Services/HookAudioService.cs
+[PASS] balanced parens Services/HookAudioService.cs
+[PASS] balanced brackets Services/HookAudioService.cs
+[PASS] balanced braces Services/HookSharedCache1547.cs
+[PASS] balanced parens Services/HookSharedCache1547.cs
+[PASS] balanced brackets Services/HookSharedCache1547.cs
+[PASS] balanced braces RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] balanced parens RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] balanced brackets RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] balanced braces MainWindow.ServerCheckpoint1542.cs
+[PASS] balanced parens MainWindow.ServerCheckpoint1542.cs
+[PASS] balanced brackets MainWindow.ServerCheckpoint1542.cs
+[PASS] balanced braces MainWindow.ServerPlanning1516.cs
+[PASS] balanced parens MainWindow.ServerPlanning1516.cs
+[PASS] balanced brackets MainWindow.ServerPlanning1516.cs
+[PASS] balanced braces Models/ServerPlanningModels1516.cs
+[PASS] balanced parens Models/ServerPlanningModels1516.cs
+[PASS] balanced brackets Models/ServerPlanningModels1516.cs
+[PASS] MainWindow.xaml.cs delimiter delta unchanged braces
+[PASS] MainWindow.xaml.cs delimiter delta unchanged parens
+[PASS] MainWindow.xaml.cs delimiter delta unchanged brackets
+[PASS] parallel station coordinator
+[PASS] parallel station checkpoint merge
+[PASS] memory guard
+[PASS] cpu shard override
+[PASS] project MaxCpuCores never raised by shard
+[PASS] parallel config default
+[PASS] hours stay chronological
+[PASS] defer coming up until winning variant
+[PASS] hour checkpoints retained
+[PASS] progress writes batched
+[PASS] planner respects MaxCpuCores
+[PASS] retry preserves station shard checkpoints
+[PASS] child checkpoint identity stable
+[PASS] shared hook sidecar
+[PASS] exclusive cross-process hook lock
+[PASS] shared cache recheck after lock
+[PASS] source hook markers preserved
+[PASS] manual marker invalidates all hook variants
+[PASS] custom hook lengths have unique files
+[PASS] 10 second legacy hook filename retained
+[PASS] cache validates current markers
+[PASS] shared cache schema current
+[PASS] hook lock key includes max duration
+[PASS] hook lock key includes audio payload identity
+[PASS] hook output path delegated to duration aware path
+[PASS] shared metadata atomically replaced
+[PASS] parallel shard process isolated
+[PASS] station worker uses period full days
+[PASS] parallel worker count clamped 1 to 4
+[PASS] parallel completion validates expected checkpoint hours
+[PASS] update instructions preserve server config
+[PASS] update instructions preserve projects
+[PASS] source contains no bin obj vs directories
+[PASS] source contains no project database music license payload

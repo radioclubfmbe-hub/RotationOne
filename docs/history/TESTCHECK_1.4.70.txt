@@ -1,0 +1,92 @@
+ROTATION ONE 1.4.70 – TESTCHECK
+================================
+
+1. BUILD
+- dotnet restore
+- dotnet build -c Release
+- dotnet publish -c Release -r win-x64 --self-contained true
+- Verwacht: 0 errors.
+
+2. BESTAAND PROJECT OPENEN
+- Open een bestaand 1.4.69-project.
+- Controleer dat oude globale regels nog onder 'Globaal / alle stations' staan.
+- Controleer dat oude groepen met een stationsnaam naar het juiste echte station migreren.
+- Sla project op, sluit Rotation One, open opnieuw en controleer dat station + dagen + uren behouden zijn.
+
+3. STATIONFILTER
+- RULES & SEPARATION > Toon regels voor > kies een station.
+- Verwacht: globale regels + regels van dat station.
+- Kies een ander station.
+- Verwacht: stationregels wisselen, globale regels blijven zichtbaar.
+
+4. UURBLOK
+- Kies een station.
+- Klik Uurblok.
+- Geef naam 'Ochtend', dagen Ma,Di,Wo,Do,Vr, Van 6, Tot 10.
+- Voeg een regel toe en klik Context toepassen.
+- Verwacht: DataGrid toont het station en 6–10 op de regel.
+- Test Effectieve regels om 08:00: regel actief.
+- Test om 11:00: regel niet actief.
+- Test zaterdag 08:00: regel niet actief.
+
+5. STATION-ID / HERNOEMEN
+- Maak station 'Test A'.
+- Maak stationregel aan.
+- Hernoem station naar 'Test B'.
+- Verwacht: dezelfde regel staat onder Test B en blijft actief; geen handmatige herlink nodig.
+
+6. NIEUW STATION
+- Selecteer een station met regels en klik Nieuw station.
+- Kies Ja op vraag om regels te kopiëren.
+- Verwacht: nieuwe station-ID, onafhankelijke regelgroepen met dezelfde instellingen.
+- Wijzig een regel in het nieuwe station.
+- Verwacht: bronstation blijft ongewijzigd.
+
+7. STATION DUPLICEREN
+- Dupliceer een station met meerdere uurblokken.
+- Verwacht: uurblokken en regels worden mee gekopieerd naar de nieuwe Station.Id.
+
+8. KOPIEER REGELGROEP
+- Selecteer een regelgroep > Kopieer → station.
+- Kies ander station.
+- Verwacht: onafhankelijke kopie onder dat station.
+
+9. EFFECTIEVE REGELS
+- Selecteer een databasesong.
+- Kies station/datum/tijd.
+- Klik Effectieve regels.
+- Verwacht: actieve regels + regelgroeppad + station + tijdvenster.
+- Bij conflict: harde blokkering wordt met reden getoond.
+
+10. AUDIT GEPLANDE DAG
+- Plan een dag voor een station.
+- RULES > kies station en datum > Audit geplande dag.
+- Verwacht: per uur aantal songs en aantal harde overtredingen.
+
+11. STATION VERWIJDEREN
+- Verwijder een lokaal station met regels.
+- Verwacht extra dialoog:
+  JA = regels mee verwijderen
+  NEE = regels globaal maken
+  ANNULEREN = niets verwijderen.
+
+12. REGRESSIE
+- Maak playlist met bestaande muziekblokken.
+- Controleer hooks/hook-MMD/export.
+- Controleer virtuele Genre/Jaar/Top 50 week-folders.
+- Controleer bestaande globale separationregels.
+
+13. STATIONSECTIE IN VOLLEDIGE BOOM
+- Zet 'Toon regels voor' op 'Alle regels'.
+- Klik rechtstreeks op de wortel '📻 <station>'.
+- Klik 'Groep toevoegen'.
+- Verwacht: nieuwe groep staat onder dat station, niet onder Globaal.
+- Herhaal met 'Uurblok'.
+
+14. TWEE NIEUWE STATIONS ACHTER ELKAAR
+- Klik tweemaal 'Nieuw station' zonder het eerste station eerst te hernoemen.
+- Verwacht: unieke voorlopige namen, bv. 'Nieuw station' en 'Nieuw station 2'.
+
+15. ALLES OPSLAAN NA STATION HERNOEMEN
+- Wijzig een stationsnaam en gebruik bovenaan 'Alles opslaan' in plaats van alleen 'Station opslaan'.
+- Verwacht: regelboom en kolom Station tonen meteen de nieuwe naam; Station.Id blijft identiek.

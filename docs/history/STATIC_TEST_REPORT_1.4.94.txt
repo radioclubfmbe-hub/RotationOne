@@ -1,0 +1,44 @@
+Rotation One 1.4.94 – static release check
+==========================================
+
+Scope
+-----
+Weekly hitlijst editions now support an inclusive date range (Geldig vanaf / Geldig tot en met), including a range that crosses an ISO-week boundary.
+
+Checks performed
+----------------
+[OK] MainWindow.xaml parses as valid XML.
+[OK] 541 x:Name declarations; no duplicates found.
+[OK] 407 unique XAML event-handler references; all handler names found in C# source.
+[OK] New ChartBroadcastEndDatePicker handler is present.
+[OK] RankedList contains BroadcastEndDate.
+[OK] RankedListSave contains BroadcastEndDate.
+[OK] Save mapping persists BroadcastEndDate.
+[OK] Load mapping restores BroadcastEndDate.
+[OK] Project/assembly/file version updated to 1.4.94.
+[OK] SaveFormatVersion updated to 1.4.94.
+[OK] ResolveListEdition first checks explicit inclusive date ranges.
+[OK] Explicit ranges may cross into the next ISO week.
+[OK] Legacy weekly charts without BroadcastEndDate retain the former ISO-week lookup.
+[OK] RefreshActiveChartPlannedWeek now refreshes the exact active date range.
+[OK] Context-menu week refresh remains available and delegates to the date-range refresh core.
+[OK] 'Hitlijst plannen op werkdatum' plans the selected WERKDATUM when it falls inside the active range.
+[OK] Planning a Wednesday repeat does not overwrite BroadcastDate / the edition start date.
+[OK] New/next weekly editions preserve the configured range length.
+[OK] Generic ranking-period date pickers are synchronized with the chart validity range.
+[OK] Bracket scan on C# sources found no unmatched {}, (), or [] outside comments/strings.
+
+Functional example covered by the new resolver
+----------------------------------------------
+Top 50 week 33/2026
+Geldig vanaf: 15/08/2026 (Saturday)
+Geldig t/m:   19/08/2026 (Wednesday)
+
+Expected:
+- 15/08: week-33 edition resolves.
+- 19/08: SAME week-33 edition resolves, although 19/08 is in the next ISO week.
+- A next edition starting 22/08 does not replace the previous edition before 22/08.
+
+Build limitation
+----------------
+The current Linux artifact environment has no .NET SDK installed, so a real Windows/WPF dotnet build could not be executed here. Run dotnet build -c Release on Windows as final compiler verification.

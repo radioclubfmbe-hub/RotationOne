@@ -1,0 +1,30 @@
+ROTATION ONE 1.4.19 - ECHTE MAIRLIST ADVERTISING CONTAINERS
+============================================================
+
+Rotation One maakt per station automatisch:
+
+  export\<station>\advertising\yyyymmddhh.tpi
+
+Voorbeeld:
+  C:\RotationOne\export\hits\advertising\2026080714.tpi
+
+Eenmalig instellen in mAirListDB:
+
+1. Administration -> Advertising Setup.
+2. Maak/gebruik Advertising block 1, block 2, ...
+3. Zet bij elk blok "Always create a container" aan.
+4. Kies als Source een Import Source (bv. Import Source 1).
+5. Configureer die Import Source:
+   - Format: TPI Text Playlist Import
+   - File style: One file per hour
+   - Source folder: C:\RotationOne\export\<station>\advertising
+   - Filename: %Y%M%D%h.tpi
+6. Geef ieder Advertising block de juiste Block number alias (1, 2, 3, ...).
+7. In het mAirList Hour Template moet op de gewenste posities het echte item "Advertising" staan, gekoppeld aan block 1, block 2, ...
+8. Genereer het uur opnieuw.
+
+Resultaat:
+De Rotation One-regel "Advertising block 1" wordt in de gegenereerde mAirList-playlist een echte Advertising Container (AdContainer), geen Dummy.
+
+De gewone Rotation One muziek-TPI blijft in de bestaande map staan:
+  C:\RotationOne\export\<station>\yyyymmddhh.tpi

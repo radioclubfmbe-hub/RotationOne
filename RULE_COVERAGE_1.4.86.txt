@@ -1,0 +1,60 @@
+ROTATION ONE 1.4.86 — RULE COVERAGE
+
+RuleKind enum: 120
+Visible in rule selector: 120
+Baseline 1.4.85 evaluator set: 71
+1.4.86 runtime/structural extension set: 49
+Union supported: 120
+Missing selector: []
+Missing execution route: []
+
+1.4.86 runtime/structural additions:
+ - AlbumSeparation
+ - AlternateCategoryFallback
+ - ArtistKeywordSeparation
+ - AvoidRecentlySkipped
+ - BacktimeToNextAnchor
+ - CategoryExposureTarget
+ - CategoryRotationTarget
+ - CrossStationSeparation
+ - DayOffsetWindow
+ - DayRotationBalance
+ - EndDateRestriction
+ - EnergyFlow
+ - EraBalance
+ - ExcludeAttribute
+ - ExcludeFolder
+ - GenderBalance
+ - GenreBalance
+ - HourBoundary
+ - HourPositionKick
+ - HourRotationBalance
+ - LibraryQueryFilter
+ - MaximumSongRest
+ - MinimumCategorySeparation
+ - MoodFlow
+ - OptimumHourExposure
+ - OptimumQuarterHourExposure
+ - OptimumRadialSpread
+ - OptimumRulePerformance
+ - OptimumShiftExposure
+ - OptimumSpinConsistency
+ - PacketSeparation
+ - PlayOffsetWindow
+ - PreferTargetTurnover
+ - PreventAdjacentVersions
+ - ProtectFixedTime
+ - QuarterHourExposure
+ - RadialSpread
+ - RequireAttribute
+ - RequireFolder
+ - ShiftExposure
+ - ShiftRotation
+ - SongRotationTarget
+ - SoundCodeSegueProtection
+ - StartDateRestriction
+ - TempoFlow
+ - TitleKeywordSeparation
+ - VocalProtection
+ - WeekdayRestriction
+ - WeekdayRotationBalance

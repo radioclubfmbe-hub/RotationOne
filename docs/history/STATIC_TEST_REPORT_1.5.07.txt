@@ -1,0 +1,77 @@
+ROTATION ONE 1.5.07 - STATIC TEST REPORT
+====================================================
+Total checks: 63
+PASS: 63
+FAIL: 0
+
+PASS XAML parse MainWindow.xaml
+PASS XAML parse ServerMediaStorageWindow1506.xaml
+PASS XAML parse LoginWindow.xaml
+PASS XAML event handlers found
+PASS Brace balance RotationOne.Server/Program.cs - 273/273
+PASS Brace balance Services/RemoteClientService1505.cs - 164/164
+PASS Brace balance MainWindow.RemoteOperations1507.cs - 68/68
+PASS Brace balance MainWindow.AdvancedPlanning.cs - 321/321
+PASS Brace balance MainWindow.xaml.cs - 3460/3460
+PASS Brace balance MainWindow.HourRange192.cs - 72/72
+PASS Brace balance MainWindow.MultiStation156.cs - 56/56
+PASS Server route /api/storage/info
+PASS Server route /api/upload/audio
+PASS Server route /api/media/sidecar
+PASS Server route /api/traffic/upload
+PASS Server route /api/traffic/list
+PASS Server route /api/traffic/file
+PASS Server route /api/export/upload
+PASS Server route /api/export/list
+PASS Server route /api/admin/users/import-hashes
+PASS Server config UploadAudioRoot
+PASS Server config TrafficRoot
+PASS Server config ExportRoot
+PASS Server config MaxUploadBytes
+PASS Server config EnsureStorageDefaults
+PASS Client remote method UploadAudioFileAsync
+PASS Client remote method UploadTrafficFileAsync
+PASS Client remote method DownloadTrafficFolderAsync
+PASS Client remote method PublishExportTreeAsync
+PASS Client remote method ImportHashedUsersAsync
+PASS Client remote method RefreshStorageInfoAsync
+PASS Remote operation UploadAdvertTpiToServer1507_Click
+PASS Remote operation UploadRegionalTpiToServer1507_Click
+PASS Remote operation ResolveRemoteServerMediaPath1507
+PASS Remote operation AutoCommitRemotePlanning1507
+PASS Bulk add uses server upload
+PASS Traffic import uses server audio resolver
+PASS Traffic upload buttons in XAML
+PASS Server user refresh button in XAML
+PASS Automatic user migration hook
+PASS Server import preserves hashes
+PASS Remote export publishes tree
+PASS Advertising export resolves server path
+PASS Autosave uurplanning
+PASS Autosave dagplanning
+PASS Autosave periodeplanning
+PASS Autosave uurselectie
+PASS Autosave multi-station
+PASS Setup UploadAudioRoot
+PASS Setup TrafficRoot
+PASS Setup ExportRoot
+PASS Setup MaxUploadBytes
+PASS Setup Add-Member -NotePropertyName UploadAudioRoot
+PASS Setup netsh advfirewall firewall add rule
+PASS serverconfig.json UploadAudioRoot
+PASS serverconfig.json TrafficRoot
+PASS serverconfig.json ExportRoot
+PASS serverconfig.json MaxUploadBytes
+PASS Version 1.5.07 RotationOne.csproj
+PASS Version 1.5.07 RotationOne.Server/RotationOne.Server.csproj
+PASS Build script publishes client/server
+PASS 1.5.07 guide exists
+PASS 1.5.07 changelog exists
+
+LIMITATION: deze container heeft geen .NET SDK; dit rapport is een statische broncontrole, geen echte dotnet build.
+Voer BUILD_AND_PUBLISH_ALL.cmd uit op Windows/Visual Studio; het script stopt bij restore/build/publish-fouten.
+FINAL INTEGRITY ROUND:
+PASS MainWindow XAML re-parse after final version label update.
+PASS No missing XAML event handlers after final changes.
+PASS Current client/server project versions are 1.5.07.
+PASS Setup script includes upgrade-safe Add-Member for 1.5.07 storage fields.

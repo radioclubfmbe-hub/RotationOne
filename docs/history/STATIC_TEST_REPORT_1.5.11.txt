@@ -1,0 +1,45 @@
+﻿Rotation One 1.5.11 - STATIC BUILD FIX REPORT
+
+Total checks: 36
+PASS: 36
+FAIL: 0
+
+PASS - serverconfig JSON valid
+PASS - API port 5500
+PASS - Web port 5501
+PASS - ProjectPath preserved
+PASS - client version 1.5.11
+PASS - server version 1.5.11
+PASS - console version 1.5.11
+PASS - client excludes server sources
+PASS - client excludes console sources
+PASS - serverconfig uses Content Update
+PASS - CreateBackup before first type
+PASS - Web dashboard helper before first type
+PASS - ProjectRevisionCache after top-level helpers
+PASS - ServerConfig after ProjectRevisionCache
+PASS - No top-level helper after ProjectRevisionCache
+PASS - rough brace balance RotationOne.Server/Program.cs :: {=336 }=336
+PASS - rough brace balance RotationOne.ServerConsole/MainWindow.xaml.cs :: {=57 }=57
+PASS - XAML parses MainWindow.xaml
+PASS - XAML parses RotationOne.ServerConsole/MainWindow.xaml
+PASS - XAML parses RotationOne.ServerConsole/App.xaml
+PASS - Console XAML handlers implemented
+PASS - MAAK_ALLE builds client
+PASS - MAAK_ALLE builds server
+PASS - MAAK_ALLE builds console
+PASS - MAAK_ALLE verifies client exe
+PASS - MAAK_ALLE verifies server exe
+PASS - MAAK_ALLE verifies console exe
+PASS - MAAK_ALLE cleans console obj
+PASS - exists RotationOne.sln
+PASS - exists MAAK_ALLE_EXE.cmd
+PASS - exists MAAK_CLIENT_EXE.cmd
+PASS - exists MAAK_SERVER_EXE.cmd
+PASS - exists MAAK_SERVER_CONSOLE_EXE.cmd
+PASS - exists RotationOne.Server/serverconfig.json
+PASS - exists HANDLEIDING_SERVER_CLIENT_1.5.11.md
+PASS - exists CHANGELOG_1.5.11.md
+
+NOTE: Deze omgeving bevat geen .NET SDK/WPF toolchain, dus een echte dotnet publish kon hier niet uitgevoerd worden.
+De concrete CS8803-structuurfout uit de Windows-build is wel rechtstreeks in Program.cs gecorrigeerd.

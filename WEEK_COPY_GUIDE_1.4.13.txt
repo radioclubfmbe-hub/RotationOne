@@ -1,0 +1,20 @@
+Rotation One 1.4.13 - apart kopiëren van uur- en muziektemplates
+
+Templates > Toewijzingsrooster
+
+Rechtsklik op een uur. Je krijgt twee aparte acties:
+1. Uurtemplate kopiëren naar andere uren...
+   - kopieert alleen de kolom Uurtemplate
+2. Muziektemplate kopiëren naar andere uren...
+   - kopieert alleen de kolom Standaard muziekblok
+
+Daarna verschijnt dezelfde 7x24-weekmatrix.
+Je kunt individuele uren, hele dagen, hetzelfde uur doorheen de week, werkdagen of weekend selecteren.
+
+Niet gewijzigd door beide kopieacties:
+- Overgang
+- Einde
+- Forceer
+- bestaande playlists
+
+De planner gebruikt de gewijzigde toewijzingen meteen; Rotation One hoeft niet opnieuw gestart te worden.

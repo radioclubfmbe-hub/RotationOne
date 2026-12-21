@@ -1,0 +1,19 @@
+Rotation One 1.4.88 - static release check
+==========================================
+
+Resultaten:
+- MainWindow.xaml is geldige XML/XAML-structuur: OK
+- Nieuwe tab NIET INGEVULDE MUZIEKPOSITIES aanwezig: OK
+- Filter 'Alleen mislukt door regels' aanwezig en standaard actief: OK
+- Alle nieuwe XAML event handlers aanwezig: OK
+- Alle 391 unieke MainWindow XAML event-handler bindings hebben een methode: OK
+- Geen dubbele x:Name waarden in MainWindow.xaml: OK
+- Rechtermuisknop: kandidaatanalyse / open in playlist / fout opnieuw plannen: OK
+- Rapport gebruikt bestaande plannerfuncties CandidateSongs, ExplainHardRuleBlocks, PassesHardRules en AlternateCategoryFallback-bronnen: OK
+- Protected TOTW-code uit 1.4.86/1.4.87 behouden: OK
+- HasFolderId compilefix uit 1.4.87 behouden: OK
+- Project/File/AssemblyVersion: 1.4.88: OK
+
+Beperking van deze controle:
+Deze omgeving bevat geen dotnet SDK/MSBuild voor net8.0-windows/WPF. Daardoor kon hier geen echte Windows dotnet publish worden uitgevoerd. De projectstructuur en XAML/eventkoppelingen zijn statisch gecontroleerd; voer op Windows nog uit:
+  dotnet publish -c Release -r win-x64 --self-contained true

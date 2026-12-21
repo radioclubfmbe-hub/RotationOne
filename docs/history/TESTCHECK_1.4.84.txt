@@ -1,0 +1,52 @@
+Rotation One 1.4.84 – testcheck UI Cleanup + Fouten & Feedback
+
+1. Build
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Hoofdmenu
+   - Controleer dat de oude losse/wrappende tabnamen niet meer zichtbaar zijn.
+   - Boven de werkruimte moeten vier duidelijke groepen staan:
+     Muziek & Planning / Productie & Controle / Uitzending / Beheer & Support.
+   - Klik elke knop één keer en controleer dat het juiste bestaande scherm opent.
+   - Database staat niet meer dubbel als paarse knop rechtsboven; rechtsboven blijven Opslaan en Openen.
+
+3. DatePicker / Calendar dark theme
+   - Open SEIZOENEN en klik op Vanaf, Tot en met en previewdatum.
+   - Het datumveld mag niet meer wit-op-wit zijn.
+   - De kalenderpopup moet donker zijn met leesbare maand, dagen en navigatie.
+   - Test ook een DatePicker in Templates/Planning/Advertising om te bevestigen dat de fix globaal geldt.
+
+4. Seizoensplanning layout
+   - Geen onnodige horizontale scrollbar op een normaal 1920x1080-scherm.
+   - Linkerlijst, profielbewerking en preview moeten tegelijk leesbaar zijn.
+   - Maak een seizoen en controleer opslaan + opnieuw openen.
+
+5. Fouten & feedback
+   - Open Beheer & Support > Fouten & feedback.
+   - Klik Nieuwe melding.
+   - Vul titel, beschrijving, station, onderdeel en ernst in.
+   - Voeg optioneel een screenshot of logbestand toe.
+   - Klik Melding opslaan.
+   - De melding moet links verschijnen en de teller moet worden bijgewerkt.
+
+6. Opvolging
+   - Markeer de melding als Bekeken, In behandeling en Opgelost.
+   - Test zoeken en statusfilter.
+   - Test Details kopiëren en plak het resultaat in Kladblok.
+
+7. Persistentie
+   - Sla het .vmp-project op en sluit Rotation One.
+   - Open hetzelfde project opnieuw.
+   - De foutmelding, status en opvolgnotitie moeten terug aanwezig zijn.
+
+8. Gebruikersrechten
+   - Meld aan als een gewone niet-admin gebruiker.
+   - Niet-toegestane modules mogen niet in het nieuwe menu staan.
+   - Fouten & feedback moet wel beschikbaar blijven zodat iedere gebruiker een probleem kan melden.
+
+9. Regressie
+   - Open Database, Templates, Rules, Playlists, Mix Editor, Lijsten, Seizoenen, TOTH, Jingle Planning, Tune of Week, Advertising, Stations en Settings.
+   - Controleer dat de inhoud zelf onveranderd opent en werkt.

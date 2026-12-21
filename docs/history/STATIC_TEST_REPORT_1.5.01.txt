@@ -1,0 +1,25 @@
+Rotation One 1.5.01 – STATIC TEST REPORT
+
+[PASS] Project version 1.5.01
+[PASS] Hook stability partial present
+[PASS] Hook runtime diagnostics present
+[PASS] Checkpoint changelog present
+[PASS] bass.dll present — 166872 bytes
+[PASS] bassmix.dll present — 35264 bytes
+[PASS] bass_fx.dll present — 88064 bytes
+[PASS] Per-item hook checkpoint
+[PASS] Resume prompt after project load
+[PASS] Automatic backup pauses during hook job
+[PASS] Global GC uses Interactive
+[PASS] Hook batch uses Batch GC
+[PASS] Hook jobs serialized
+[PASS] Memory pressure protection
+[PASS] Crash log includes hook diagnostics
+[PASS] Project commit at finished hook batch
+[PASS] No SustainedLowLatency assignment
+[PASS] C# bracket balance
+[PASS] No suspicious escape sequence in touched C#
+
+19/19 checks passed.
+
+Opmerking: .NET SDK is niet aanwezig in deze buildomgeving; een echte dotnet build moet daarom op de Windows/Visual Studio-pc worden uitgevoerd.

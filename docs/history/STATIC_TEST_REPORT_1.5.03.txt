@@ -1,0 +1,27 @@
+ROTATION ONE 1.5.03 - STATIC TEST REPORT
+
+21/21 checks geslaagd.
+
+01. [OK] MainWindow.xaml is geldige XML
+02. [OK] Alle nieuwe XAML handlers bestaan
+03. [OK] Geen dubbele x:Name velden — []
+04. [OK] Settings bevat Project & opslag
+05. [OK] ProjectId wordt opgeslagen
+06. [OK] Voorkeursprojectmap instelbaar
+07. [OK] Rolling backupmap instelbaar
+08. [OK] Automatische backupmap gesynchroniseerd
+09. [OK] Hook recovery map instelbaar
+10. [OK] Project verplaatsen schrijft eerst nieuwe save
+11. [OK] Project verplaatsen actualiseert hook-identiteit
+12. [OK] Hook resume gebruikt ProjectId
+13. [OK] Legacy hook checkpoint wordt geüpgraded
+14. [OK] Opslagwijziging geblokkeerd tijdens hookjob
+15. [OK] Bestaande backups/checkpoints migreren
+16. [OK] Nieuwe projecten gebruiken voorkeurmap
+17. [OK] Rolling backup gebruikt gekozen resolver
+18. [OK] SaveFormatVersion 1.5.03
+19. [OK] Assemblyversie 1.5.03
+20. [OK] BASS x64 bestanden aanwezig
+21. [OK] Accolades gewijzigd C# in balans
+
+Opmerking: in deze container is geen .NET SDK geïnstalleerd; een echte dotnet build moet op de Windows/Visual Studio-pc worden uitgevoerd.

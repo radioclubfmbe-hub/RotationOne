@@ -1,0 +1,28 @@
+ROTATION ONE 1.5.36 – VERSIONING
+================================
+
+Deze bron is aangepast zodat versie 1.5.36 overal correct wordt verwerkt.
+
+1. Projectversies
+- RotationOne.csproj: Version/FileVersion/AssemblyVersion = 1.5.36
+- RotationOne.Server.csproj: Version/FileVersion/AssemblyVersion = 1.5.36
+- RotationOne.ServerConsole.csproj: Version/FileVersion/AssemblyVersion = 1.5.36
+
+2. Inno Setup
+De drie .iss-bestanden gebruiken nu 1.5.36 als veilige standaardversie.
+Dus ook wanneer je een .iss rechtstreeks opent in Inno Setup en Compile kiest, worden gemaakt:
+- RotationOne_Setup_1.5.36.exe
+- RotationOne_Update_1.5.36.exe
+- RotationOne_Server_Update_1.5.36.exe
+
+De Windows Setup-bestanden krijgen daarnaast 1.5.36 als VersionInfoProductVersion/VersionInfoVersion.
+
+3. Releasebuilder
+MAAK_RELEASE_SETUP.cmd gebruikt standaard 1.5.36.
+Je kunt later ook bijvoorbeeld uitvoeren:
+  MAAK_RELEASE_SETUP.cmd 1.5.37
+Dan overschrijft de builder de Inno-standaard via /DAppVersion=1.5.37.
+
+LET OP
+Voor een volgende echte bronrelease moeten ook de project-/appversies naar die nieuwe versie worden gezet.
+De installerparameter alleen verandert niet automatisch hard-coded versie-tekst in de applicatiebron.

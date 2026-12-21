@@ -1,0 +1,17 @@
+Rotation One 1.4.85 – TESTCHECK
+
+[OK] MainWindow.xaml XML geldig
+[OK] Nieuwe Rules-grid verbergt technische Value/SecondaryValue/Qualifier-kolommen
+[OK] Menselijke SettingDisplay aanwezig op SchedulerRule
+[OK] Regel bewerken + dubbelklik handlers aanwezig
+[OK] Test geselecteerde regel handler aanwezig
+[OK] Effectieve regels toont conditionele folder/category/song-regels ook zonder geselecteerde song
+[OK] Auditstatus onderscheidt actief / conditioneel / overschreven / niet geïmplementeerd
+[OK] Dag-audit gebruikt ExplainHardRuleBlocks per gepland item
+[OK] Future-history bug: titleHistory filtert x.When < when
+[OK] PassesHardRules gebruikt activeRulesSnapshot indien meegegeven
+[OK] Subgroep-knop verduidelijkt met uitleg
+[OK] Versievelden bijgewerkt naar 1.4.85
+
+Opmerking: deze Linux-container bevat geen Windows/.NET WPF SDK. Een echte WPF build moet op Windows worden uitgevoerd met `dotnet build -c Release`.
+[OK] Glijdend dag-offsetvenster heeft nu een echte hard + soft plannerimplementatie

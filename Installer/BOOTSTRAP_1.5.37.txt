@@ -1,0 +1,11 @@
+ROTATION ONE 1.5.37 – EERSTE SETUP
+
+Deze versie introduceert de nieuwe professionele Setup- en updatearchitectuur.
+
+BESTAANDE ROTATION ONE-INSTALLATIE?
+Kies tijdens deze eerste Setup als installatiemap de bestaande hoofdmap waarin de mappen "Client" en/of "Server" al staan. De installer overschrijft een bestaande Server\serverconfig.json niet.
+
+NIEUWE PC?
+Gebruik gewoon de voorgestelde installatiemap.
+
+Vanaf de volgende release kunnen clientupdates centraal via Rotation One Web > Updates worden gepubliceerd en ontvangen de ingelogde clients automatisch een melding.

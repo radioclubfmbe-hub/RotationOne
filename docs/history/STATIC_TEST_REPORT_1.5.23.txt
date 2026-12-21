@@ -1,0 +1,22 @@
+ROTATION ONE 1.5.23 STATIC HOTFIX CHECK
+==============================================
+PASS - Hardcoded 256 MB uploadgrens verwijderd
+PASS - Server gebruikt MaxUploadBytes
+PASS - Server geeft HTTP 413 bij overschrijding
+PASS - Server valideert rechtstreeks vanaf FileStream
+PASS - Client controleert ServerMaxUploadBytes
+PASS - Client heeft veilige enkele retry
+PASS - Iedere retry opent nieuwe FileStream
+PASS - Expect 100-continue actief
+PASS - Client save serialiseert rechtstreeks naar disk
+PASS - Remote dubbele ReadAllText-verificatie verwijderd
+PASS - Lokale round-trip gebruikt FileStream
+PASS - SaveFormatVersion 1.5.23
+PASS - C# lexical sanity (130 files)
+PASS - XAML/csproj XML
+PASS - JSON-configbestanden
+PASS - RotationOne.csproj = 1.5.23
+PASS - RotationOne.Server/RotationOne.Server.csproj = 1.5.23
+PASS - RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.23
+
+Result: 18/18 PASS

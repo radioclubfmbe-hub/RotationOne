@@ -1,0 +1,51 @@
+Rotation One 1.4.79 static test report
+Passed: 48/48
+
+[PASS] XAML XML BulkSongEditorWindow.xaml
+[PASS] XAML XML App.xaml
+[PASS] XAML XML SongPlaysWindow.xaml
+[PASS] XAML XML UserEditorWindow.xaml
+[PASS] XAML XML LoginWindow.xaml
+[PASS] XAML XML MainWindow.xaml
+[PASS] Version 1.4.79
+[PASS] FileVersion 1.4.79
+[PASS] AssemblyVersion 1.4.79
+[PASS] Window title 1.4.79
+[PASS] SaveFormatVersion 1.4.79
+[PASS] Publish manifest 1.4.79
+[PASS] All local files can force MDD,Duration
+[PASS] MMD publication sync for local files
+[PASS] ID3 publication sync
+[PASS] MMD snapshot reader exists
+[PASS] MLP reads MMD snapshot
+[PASS] MLP MMD amplification master
+[PASS] MLP MMD loudness master
+[PASS] MLP MMD marker master
+[PASS] Existing MMD StartNext preserved
+[PASS] Existing MMD FadeOut preserved
+[PASS] TPI comments say MLP optional
+[PASS] C# delimiter balance MainWindow.MmdSync142.cs
+[PASS] C# delimiter balance BulkSongEditorWindow.xaml.cs
+[PASS] C# delimiter balance MainWindow.HookSettings174.cs
+[PASS] C# delimiter balance MainWindow.HookLibrary167.cs
+[PASS] C# delimiter balance MainWindow.Loudness155.cs
+[PASS] C# delimiter balance MainWindow.MultiStation156.cs
+[PASS] C# delimiter balance App.xaml.cs
+[PASS] C# delimiter balance MainWindow.ExportPaths168.cs
+[PASS] C# delimiter balance MainWindow.RuleStations170.cs
+[PASS] C# delimiter balance MainWindow.RankingLibrary1433.cs
+[PASS] C# delimiter balance UserEditorWindow.xaml.cs
+[PASS] C# delimiter balance MainWindow.WeeklyChartHistory157.cs
+[PASS] C# delimiter balance MainWindow.Hooks161.cs
+[PASS] C# delimiter balance LoginWindow.xaml.cs
+[PASS] C# delimiter balance MainWindow.JingleFolderBrowser1458.cs
+[PASS] C# delimiter balance MainWindow.Settings175.cs
+[PASS] C# delimiter balance SongPlaysWindow.xaml.cs
+[PASS] C# delimiter balance MainWindow.VirtualLibrary169.cs
+[PASS] C# delimiter balance MainWindow.Workspaces175.cs
+[PASS] C# delimiter balance GlobalUsings.cs
+[PASS] C# delimiter balance MainWindow.ComingUpHooks171.cs
+[PASS] C# delimiter balance MainWindow.ChartNumberJingles1437.cs
+[PASS] C# delimiter balance MainWindow.xaml.cs
+[PASS] C# delimiter balance MainWindow.RealtimeCue143.cs
+[PASS] C# delimiter balance MainWindow.AdvancedPlanning.cs

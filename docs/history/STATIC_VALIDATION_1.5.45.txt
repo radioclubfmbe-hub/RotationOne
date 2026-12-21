@@ -1,0 +1,191 @@
+ROTATION ONE 1.5.45 STATIC SOURCE VALIDATION
+Generated UTC: 2026-09-03T10:52:58.989588+00:00
+PASS: 183
+FAIL: 0
+
+IMPORTANT: This is structural/source validation only.
+No Windows .NET/WPF/Inno Setup build was available in this Linux environment.
+
+[PASS] C# delimiters: App.xaml.cs
+[PASS] C# delimiters: AppVersion1544.cs
+[PASS] C# delimiters: AuditTextWindow.xaml.cs
+[PASS] C# delimiters: BulkSongEditorWindow.xaml.cs
+[PASS] C# delimiters: DatabaseFolderWindow195.cs
+[PASS] C# delimiters: GlobalUsings.cs
+[PASS] C# delimiters: HistoryAuditWindow.xaml.cs
+[PASS] C# delimiters: LocalProfileWindow1510.xaml.cs
+[PASS] C# delimiters: LoginWindow.xaml.cs
+[PASS] C# delimiters: MainWindow.AdvancedPlanning.cs
+[PASS] C# delimiters: MainWindow.Audit186.cs
+[PASS] C# delimiters: MainWindow.AutoRepair190.cs
+[PASS] C# delimiters: MainWindow.BassDiagnostics198.cs
+[PASS] C# delimiters: MainWindow.ChartNumberJingles1437.cs
+[PASS] C# delimiters: MainWindow.ComingUpHooks171.cs
+[PASS] C# delimiters: MainWindow.DatabaseWindows195.cs
+[PASS] C# delimiters: MainWindow.ExportPaths168.cs
+[PASS] C# delimiters: MainWindow.ExternalItems1504.cs
+[PASS] C# delimiters: MainWindow.FastSession1515.cs
+[PASS] C# delimiters: MainWindow.HookLibrary167.cs
+[PASS] C# delimiters: MainWindow.HookSettings174.cs
+[PASS] C# delimiters: MainWindow.HookStability1501.cs
+[PASS] C# delimiters: MainWindow.Hooks161.cs
+[PASS] C# delimiters: MainWindow.HourRange192.cs
+[PASS] C# delimiters: MainWindow.JingleFolderBrowser1458.cs
+[PASS] C# delimiters: MainWindow.LocalProfile1510.cs
+[PASS] C# delimiters: MainWindow.Loudness155.cs
+[PASS] C# delimiters: MainWindow.MixDirectAudio1544.cs
+[PASS] C# delimiters: MainWindow.MmdSync142.cs
+[PASS] C# delimiters: MainWindow.MultiStation156.cs
+[PASS] C# delimiters: MainWindow.Performance193.cs
+[PASS] C# delimiters: MainWindow.PlannerFallback189.cs
+[PASS] C# delimiters: MainWindow.PlaylistCoverage196.cs
+[PASS] C# delimiters: MainWindow.RankingLibrary1433.cs
+[PASS] C# delimiters: MainWindow.RealtimeCue143.cs
+[PASS] C# delimiters: MainWindow.Remote1505.cs
+[PASS] C# delimiters: MainWindow.RemoteFastSync1529.cs
+[PASS] C# delimiters: MainWindow.RemoteOperations1507.cs
+[PASS] C# delimiters: MainWindow.RuleRuntime186.cs
+[PASS] C# delimiters: MainWindow.RuleStations170.cs
+[PASS] C# delimiters: MainWindow.RuleUx185.cs
+[PASS] C# delimiters: MainWindow.SeasonPlanning182.cs
+[PASS] C# delimiters: MainWindow.ServerCheckpoint1542.cs
+[PASS] C# delimiters: MainWindow.ServerClientConcurrency1533.cs
+[PASS] C# delimiters: MainWindow.ServerMedia1506.cs
+[PASS] C# delimiters: MainWindow.ServerPlanning1516.cs
+[PASS] C# delimiters: MainWindow.ServerQueue1516.cs
+[PASS] C# delimiters: MainWindow.Settings175.cs
+[PASS] C# delimiters: MainWindow.SongExport1543.cs
+[PASS] C# delimiters: MainWindow.StorageSettings1503.cs
+[PASS] C# delimiters: MainWindow.Ui184.cs
+[PASS] C# delimiters: MainWindow.UnfilledPositions188.cs
+[PASS] C# delimiters: MainWindow.VirtualLibrary169.cs
+[PASS] C# delimiters: MainWindow.VoiceTrack1538.cs
+[PASS] C# delimiters: MainWindow.WeeklyChartHistory157.cs
+[PASS] C# delimiters: MainWindow.Workspaces175.cs
+[PASS] C# delimiters: MainWindow.xaml.cs
+[PASS] C# delimiters: Models/AdvancedPlanningModels.cs
+[PASS] C# delimiters: Models/ClockTemplate.cs
+[PASS] C# delimiters: Models/CueMarker.cs
+[PASS] C# delimiters: Models/ExternalItemProfile1504.cs
+[PASS] C# delimiters: Models/FolderInfo.cs
+[PASS] C# delimiters: Models/HourBlock.cs
+[PASS] C# delimiters: Models/HourTemplateModel.cs
+[PASS] C# delimiters: Models/JinglePlanningProfile.cs
+[PASS] C# delimiters: Models/MixMarkerRow.cs
+[PASS] C# delimiters: Models/MixSnapshot.cs
+[PASS] C# delimiters: Models/MusicBlockTemplate.cs
+[PASS] C# delimiters: Models/PathMapping.cs
+[PASS] C# delimiters: Models/PlanningIssue.cs
+[PASS] C# delimiters: Models/PlayOccurrence.cs
+[PASS] C# delimiters: Models/PlaylistItem.cs
+[PASS] C# delimiters: Models/ProjectSettings.cs
+[PASS] C# delimiters: Models/RankedList.cs
+[PASS] C# delimiters: Models/RankedListEntry.cs
+[PASS] C# delimiters: Models/ReportMetric.cs
+[PASS] C# delimiters: Models/RuleKindChoice.cs
+[PASS] C# delimiters: Models/RuleTreeItem.cs
+[PASS] C# delimiters: Models/SchedulerProject.cs
+[PASS] C# delimiters: Models/SchedulerRule.cs
+[PASS] C# delimiters: Models/SeasonPlanningProfile.cs
+[PASS] C# delimiters: Models/ServerMediaModels1506.cs
+[PASS] C# delimiters: Models/ServerPlanningModels1516.cs
+[PASS] C# delimiters: Models/Song.cs
+[PASS] C# delimiters: Models/SpotifyTrackInfo.cs
+[PASS] C# delimiters: Models/Station.cs
+[PASS] C# delimiters: Models/StationProfileRow.cs
+[PASS] C# delimiters: Models/StationSongProfile.cs
+[PASS] C# delimiters: Models/TemplateAssignment.cs
+[PASS] C# delimiters: Models/TemplateDefinition.cs
+[PASS] C# delimiters: Models/TemplateReferenceChoice.cs
+[PASS] C# delimiters: Models/TothProfile.cs
+[PASS] C# delimiters: Models/TuneOfWeekProfile.cs
+[PASS] C# delimiters: Models/UserAccount.cs
+[PASS] C# delimiters: Models/UserIssueReport.cs
+[PASS] C# delimiters: Models/VisualTemplateAssignment.cs
+[PASS] C# delimiters: RotationOne.Server/FastPlaylistOverlay1529.cs
+[PASS] C# delimiters: RotationOne.Server/HubCatalogApi1540.cs
+[PASS] C# delimiters: RotationOne.Server/PlayoutIntegration1520.cs
+[PASS] C# delimiters: RotationOne.Server/Program.cs
+[PASS] C# delimiters: RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] C# delimiters: RotationOne.Server/UpdateDistribution1536.cs
+[PASS] C# delimiters: RotationOne.Server/WebPlaylistStore1516.cs
+[PASS] C# delimiters: RotationOne.ServerConsole/App.xaml.cs
+[PASS] C# delimiters: RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml.cs
+[PASS] C# delimiters: RotationOne.ServerConsole/MainWindow.xaml.cs
+[PASS] C# delimiters: RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml.cs
+[PASS] C# delimiters: RotationOne.ServerConsole/UserManagementWindow.xaml.cs
+[PASS] C# delimiters: ServerMediaStorageWindow1506.xaml.cs
+[PASS] C# delimiters: Services/ArtistIdentityService.cs
+[PASS] C# delimiters: Services/AudioPayloadFingerprintService.cs
+[PASS] C# delimiters: Services/BassAudioPlayer197.cs
+[PASS] C# delimiters: Services/BassBeatAnalysisService197.cs
+[PASS] C# delimiters: Services/BassMultitrackPreviewEngine197.cs
+[PASS] C# delimiters: Services/BassNative197.cs
+[PASS] C# delimiters: Services/ClientUpdateService1536.cs
+[PASS] C# delimiters: Services/DemoDataService.cs
+[PASS] C# delimiters: Services/DiscogsLookupService.cs
+[PASS] C# delimiters: Services/EbuR128LoudnessService.cs
+[PASS] C# delimiters: Services/ExportFileNameService.cs
+[PASS] C# delimiters: Services/HookAudioService.cs
+[PASS] C# delimiters: Services/HookIsolationWorker1502.cs
+[PASS] C# delimiters: Services/HookJobRuntime1501.cs
+[PASS] C# delimiters: Services/LastFmLookupService.cs
+[PASS] C# delimiters: Services/LocalProfileService1510.cs
+[PASS] C# delimiters: Services/MairListMmdService.cs
+[PASS] C# delimiters: Services/MediaTagSyncService.cs
+[PASS] C# delimiters: Services/MldbInspector.cs
+[PASS] C# delimiters: Services/MultitrackPreviewEngine.cs
+[PASS] C# delimiters: Services/MultitrackPreviewEngine197.cs
+[PASS] C# delimiters: Services/MusicBrainzLookupService.cs
+[PASS] C# delimiters: Services/ProjectStore.cs
+[PASS] C# delimiters: Services/RankingExcelImporter.cs
+[PASS] C# delimiters: Services/RemoteClientService1505.cs
+[PASS] C# delimiters: Services/RemoteFastSync1529.cs
+[PASS] C# delimiters: Services/SchedulingEngine.cs
+[PASS] C# delimiters: Services/ServerClientMode1516.cs
+[PASS] C# delimiters: Services/SpotifyLookupService.cs
+[PASS] C# delimiters: Services/TpiImporter.cs
+[PASS] C# delimiters: Services/TrafficSyncService.cs
+[PASS] C# delimiters: Services/UserStore.cs
+[PASS] C# delimiters: SongPlaysWindow.xaml.cs
+[PASS] C# delimiters: UpdateWindow1536.xaml.cs
+[PASS] C# delimiters: UserEditorWindow.xaml.cs
+[PASS] C# delimiters: VoiceTrack/VoiceTrackRecorderWindow1538.xaml.cs
+[PASS] XML parse: App.xaml
+[PASS] XML parse: AuditTextWindow.xaml
+[PASS] XML parse: BulkSongEditorWindow.xaml
+[PASS] XML parse: HistoryAuditWindow.xaml
+[PASS] XML parse: LocalProfileWindow1510.xaml
+[PASS] XML parse: LoginWindow.xaml
+[PASS] XML parse: MainWindow.xaml
+[PASS] XML parse: RotationOne.Server/RotationOne.Server.csproj
+[PASS] XML parse: RotationOne.ServerConsole/App.xaml
+[PASS] XML parse: RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml
+[PASS] XML parse: RotationOne.ServerConsole/MainWindow.xaml
+[PASS] XML parse: RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+[PASS] XML parse: RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+[PASS] XML parse: RotationOne.ServerConsole/UserManagementWindow.xaml
+[PASS] XML parse: RotationOne.csproj
+[PASS] XML parse: ServerMediaStorageWindow1506.xaml
+[PASS] XML parse: SongPlaysWindow.xaml
+[PASS] XML parse: UpdateWindow1536.xaml
+[PASS] XML parse: UserEditorWindow.xaml
+[PASS] XML parse: VoiceTrack/VoiceTrackRecorderWindow1538.xaml
+[PASS] JSON parse: RotationOne.Server/serverconfig.json
+[PASS] JSON parse: SERVERCONFIG_1.5.10_EXAMPLE.json
+[PASS] JSON parse: release-manifest.json
+[PASS] Client version 1.5.45
+[PASS] Server version 1.5.45
+[PASS] Server Console version 1.5.45
+[PASS] External late-binding endpoint exists
+[PASS] External resolver implementation exists
+[PASS] External resolver uses exact source hour
+[PASS] External newest/exact source resolver retained
+[PASS] Asset ID immutable length check
+[PASS] Asset ID immutable mtime check
+[PASS] Fallback mode exposed in schedule
+[PASS] Fallback file exposed in schedule
+[PASS] Expected duration exposed in schedule
+[PASS] Planning priority retained
+[PASS] Hourly checkpoint source retained
+[PASS] VoiceTrack Studio retained

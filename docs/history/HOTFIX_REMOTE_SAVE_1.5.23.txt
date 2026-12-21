@@ -1,0 +1,40 @@
+ROTATION ONE 1.5.23 - REMOTE SAVE HOTFIX
+=========================================
+
+Probleem opgelost
+-----------------
+Remote clients konden bij een groot .vmp-project een SocketException 10054 krijgen tijdens
+UploadProjectAsync. RotationOne.Server 1.5.22 had in /api/project/upload nog een verborgen
+256 MB-limiet terwijl serverconfig.json standaard MaxUploadBytes=2147483648 (2 GiB) bevatte.
+De client bouwde bovendien grote JSON-kopieen in RAM tijdens opslaan/verificatie.
+
+Wat 1.5.23 verandert
+--------------------
+1. Projectupload gebruikt nu MaxUploadBytes uit serverconfig.json.
+2. Grote projectbody wordt naar disk gestreamd en begrensd.
+3. Server valideert JSON vanaf FileStream i.p.v. eerst ReadAllTextAsync.
+4. Client serialiseert SaveModel rechtstreeks naar .tmp op disk.
+5. Remote client doet geen tweede volledige JSON-parse in RAM.
+6. Client controleert vooraf ServerMaxUploadBytes.
+7. Een echte netwerkreset krijgt eenmalig een nieuwe uploadpoging met een verse FileStream.
+8. Bij definitief falen blijft de lokale cache bewaard.
+
+DEPLOYMENT
+----------
+BELANGRIJK: update CLIENT EN SERVER naar 1.5.23.
+
+Server:
+- bouw/publiceer RotationOne.Server 1.5.23;
+- vervang de oude RotationOne.Server bestanden;
+- controleer serverconfig.json:
+    "MaxUploadBytes": 2147483648
+- herstart RotationOne.Server.
+
+Client:
+- bouw RotationOne 1.5.23;
+- vervang/start de nieuwe client;
+- login opnieuw op de centrale server;
+- druk Opslaan.
+
+De server maakt pas na een volledig ontvangen en geldig JSON-project de canonieke projectfile
+actueel. De bestaande centrale projectversie wordt dus niet vervangen door een halve upload.

@@ -1,0 +1,33 @@
+﻿ROTATION ONE 1.4.86 - TESTCHECK
+
+1. TOTW protected pair
+- Plan een uur waarin de Tune of the Week aan beurt is.
+- Verwacht: Tune-jingle staat direct vóór de Tune-song.
+- Voeg gewone jingleplanning toe: niets mag tussen Tune-jingle en Tune-song komen.
+- Synchroniseer Advertising/TPI: reclame mag de keten niet uit elkaar trekken.
+- Bij hitlijst-Tune: volgorde moet nummerjingle -> TOTW-jingle -> Tune-song zijn.
+
+2. Playlist contextmenu
+- Rechtsklik muzieksong.
+- Test song/artiest/categoriehistorie.
+- Test Waarom gekozen, Effectieve regels en Afgewezen alternatieven.
+
+3. Niet geplaatste songs
+- Analyse & Workflow -> Niet geplaatste songs.
+- Kies station/periode/bron en Analyse uitvoeren.
+- Controleer 0x sortering, kandidaat/afwijzing/gepland en concrete redenen.
+- Test eerstvolgende positie en handmatig plannen.
+
+4. XAML/static
+- MainWindow.xaml, HistoryAuditWindow.xaml en AuditTextWindow.xaml zijn XML-valide.
+- Alle nieuwe XAML event-handlers zijn aanwezig in de C# bron.
+
+5. Rules-engine dekking
+- RuleKind enum: 120 types.
+- Regelkeuzelijst: 120/120 zichtbaar.
+- Plannerondersteuning: 120/120 via bestaande evaluator + 1.4.86 runtime/structurele laag.
+- Test AlternateCategoryFallback: primaire geldige bron moet altijd voorrang houden.
+- Test VocalProtection: sweeper/imaging mag niet over de ingestelde vocal-marge komen.
+
+LET OP
+In deze Linux-buildomgeving is de .NET 8 Windows/WPF SDK niet geïnstalleerd, dus een echte dotnet build kan hier niet worden uitgevoerd. Open RotationOne.sln in Visual Studio op Windows en voer Build Solution uit voor de definitieve binary-buildcontrole.

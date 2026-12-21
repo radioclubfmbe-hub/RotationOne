@@ -1,0 +1,17 @@
+Rotation One 1.4.39 – weekplanning snelle test
+
+1. Open hetzelfde project waarmee 1.4.38 traag/vast leek te lopen.
+2. Ga naar PLAYLISTS en kies een periode van 7 dagen.
+3. Laat Playlistversies eerst op dezelfde waarde staan als voordien (bv. 5).
+4. Klik Plan periode.
+5. Meteen moet de progressbar zichtbaar zijn met tekst zoals:
+   Voorbereiden • 7 dagen × 5 varianten × 24 uur
+6. Daarna moet vóór ieder zwaar uur zichtbaar worden welke dag, variant en welk uur gestart wordt.
+7. Controleer dat Annuleren tussen uren reageert.
+8. Controleer templates met Random uit map, zowel voor Muziek als Jingle/Sweeper.
+9. Controleer dat artiest-/titel-/metadata-/rotatieregels voor songs exact hetzelfde blijven werken.
+10. Controleer dat imaging de 1.4.38 itemtype-instellingen blijft respecteren.
+11. Controleer na de weekplanning meerdere dagen/uren op FOUT-items en playlistduur.
+12. Als één specifiek uur nog >10 s duurt, noteer de statusregel met dag + variant + uur; daarmee kunnen we exact die template/map verder profileren.
+
+Opmerking: 7 dagen × 5 varianten × 24 uren = 840 volledige uurplanningen. 1.4.39 verwijdert onnodige database-scans en UI-logupdates, maar 5 varianten blijft bewust veel rekenwerk omdat alle regels en alternatieven behouden blijven.

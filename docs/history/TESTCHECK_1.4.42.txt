@@ -1,0 +1,44 @@
+ROTATION ONE 1.4.42 – MMD SYNC TESTCHECK
+=========================================
+
+TEST 1 – Nieuwe Rotation One-song
+1. Voeg een nieuw audiobestand rechtstreeks in Rotation One toe.
+2. Stel Cue In, Ramp 1, Start Next, Fade Out en Cue Out in.
+3. Wacht ongeveer 1 seconde of klik 'MMD opslaan'.
+4. Controleer naast het audiobestand/export\\songs-bestand:
+      song.mp3
+      song.mp3.mmd
+5. Open de .mmd in Kladblok en controleer Artist/Title/CueData.
+
+TEST 2 – Bestaand mAirListDB-item
+1. Kies een song met positieve mAirList database-ID.
+2. Verplaats bijvoorbeeld Ramp 1 en Start Next in Rotation One.
+3. Wacht ongeveer 1 seconde of klik 'MMD opslaan'.
+4. Controleer dat <originele audio>.mmd naast het bereikbare bronbestand is bijgewerkt.
+5. In mAirListDB: selecteer het item en gebruik Mass Edit / Re-read MMD als je wilt dat ook de database-record zelf de nieuwe punten overneemt.
+
+TEST 3 – Metadata
+1. Wijzig artiest, titel, genre, taal, jaar, BPM of gain in DATABASE.
+2. Wacht 1 seconde.
+3. Controleer de MMD.
+
+TEST 4 – Mix Editor
+1. Open een song in de Mix Editor.
+2. Wijzig Start Next/Fade Out/Cue Out.
+3. Laat de muis los.
+4. Controleer na ongeveer 1 seconde de MMD.
+
+TEST 5 – Export
+1. Verander een cuepunt.
+2. Start direct daarna mAirList-export (dus binnen 700 ms).
+3. Controleer dat de MMD toch de nieuwste marker bevat.
+4. Voor een Rotation One-only item moet de gedeelde export\\songs-audio een bijbehorende .mmd hebben.
+
+TEST 6 – Bestaande MMD behouden
+1. Neem een audiofile met een bestaande mAirList MMD die extra metadata bevat.
+2. Pas één cuepunt in Rotation One aan.
+3. Controleer dat onbekende/extra MMD-velden niet allemaal verdwenen zijn.
+
+LET OP
+- Als de audiomap read-only is of Rotation One geen schrijfrechten heeft, kan de MMD daar niet worden bijgewerkt. Gebruik 'MMD opslaan' om de fout zichtbaar te krijgen.
+- Voor een bestaand mAirListDB-item verandert Rotation One de .mmd sidecar, niet rechtstreeks de .mldb database-record.

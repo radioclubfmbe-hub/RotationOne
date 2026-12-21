@@ -1,0 +1,34 @@
+Rotation One 1.5.09 STATIC BUILD-FIX CHECK
+
+27/27 checks PASS
+
+PASS Server csproj is valid XML
+PASS Client csproj is valid XML
+PASS serverconfig uses Content Update
+PASS serverconfig is not explicitly Content Include
+PASS serverconfig keeps CopyToOutputDirectory
+PASS serverconfig keeps CopyToPublishDirectory
+PASS Server target remains net8.0
+PASS Server Web SDK remains enabled
+PASS Client excludes nested server source
+PASS Client excludes server default items
+PASS MAAK_CLIENT_EXE.cmd exists
+PASS MAAK_CLIENT_EXE.cmd cleans obj
+PASS MAAK_CLIENT_EXE.cmd uses 1.5.09
+PASS MAAK_SERVER_EXE.cmd exists
+PASS MAAK_SERVER_EXE.cmd cleans obj
+PASS MAAK_SERVER_EXE.cmd uses 1.5.09
+PASS MAAK_BEIDE_EXE.cmd exists
+PASS MAAK_BEIDE_EXE.cmd cleans obj
+PASS MAAK_BEIDE_EXE.cmd uses 1.5.09
+PASS Combined builder publishes server project directly
+PASS Server builder verifies EXE
+PASS 1.5.09 server/client guide exists
+PASS 1.5.09 EXE guide exists
+PASS 1.5.09 changelog exists
+PASS Server config template exists
+PASS Server setup tool exists
+PASS Solution exists
+
+NOTE: A real Windows WPF/.NET publish cannot be executed in this container because dotnet is not installed.
+The user-side MAAK_BEIDE_EXE.cmd remains the definitive compile/publish check.

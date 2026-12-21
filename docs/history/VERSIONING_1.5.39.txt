@@ -1,0 +1,18 @@
+ROTATION ONE 1.5.39 – VERSIONING
+================================
+
+Projectversies:
+- RotationOne.csproj = 1.5.39
+- RotationOne.Server/RotationOne.Server.csproj = 1.5.39
+- RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.39
+
+Releasekarakter:
+- installer/update/migratie-release bovenop 1.5.38;
+- Voice Track Recorder uit 1.5.38 blijft behouden;
+- API-keybeheer uit 1.5.37 blijft behouden;
+- geen nieuw projectformaat.
+
+Nieuwe installerfunctie:
+- vrije installatiemap in FULL Setup;
+- vrije, gevalideerde doelmap in Client Update en Server Update;
+- optionele veilige import van oude settings/data via Installer/Tools/IMPORT_OLD_SETTINGS.ps1.

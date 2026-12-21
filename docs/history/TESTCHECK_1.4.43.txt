@@ -1,0 +1,12 @@
+Rotation One 1.4.43 – snelle cue-editor test
+
+1. Open DATABASE > Afgemix / cuepunten.
+2. Controleer dat `MMD / mAirList opslaan` zichtbaar is onder de cuepointknoppen.
+3. Selecteer een song en wacht tot de waveform geladen is.
+4. Sleep de rode cursor 10-20 seconden heen en weer. De lijn moet direct volgen; de waveform zelf mag niet knipperen/hertekenen.
+5. Dubbelklik op een positie: audio moet daar starten.
+6. Laat audio lopen: playhead moet vloeiend op schermrefresh bewegen, niet in sprongen van 150 ms.
+7. Zet Cue In/Ramp/Start Next/Cue Out. Alleen marker-overlay mag wijzigen; geen zichtbare freeze.
+8. Wacht >700 ms na een markerwijziging. De automatische MMD-write mag geen UI-hapering veroorzaken.
+9. Klik `MMD / mAirList opslaan`: melding moet het geschreven companion .mmd-pad tonen.
+10. Zoom sterk in/uit en sleep opnieuw; interactie moet vlot blijven.

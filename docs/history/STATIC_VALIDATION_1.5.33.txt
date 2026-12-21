@@ -1,0 +1,23 @@
+Rotation One 1.5.33 static validation
+=====================================
+
+[PASS] RotationOne.csproj version is 1.5.33
+[PASS] RotationOne.Server version is 1.5.33
+[PASS] RotationOne.ServerConsole version is 1.5.33
+[PASS] Stale Server Client write guard exists
+[PASS] Server Client baseline captured on project load
+[PASS] Stale write checked before project save
+[PASS] Close autosave is conditional on unsaved changes
+[PASS] Native /api/v1/media/resolve endpoint exists
+[PASS] AllowedAudioRoots relative resolver exists
+[PASS] RootRelative resolution status exists
+[PASS] SuffixRecovered resolution status exists
+[PASS] ExtensionRecovered resolution status exists
+[PASS] Media configuration revision invalidates schedule cache
+[PASS] Media resolver exposes asset id to Playout
+[PASS] Changed project files parse as XML
+[PASS] Lexical delimiter/string balance for all 5 changed Rotation C# files
+[PASS] All 3 JSON source/config files parse
+
+RESULT: 17/17 checks passed.
+NOTE: dotnet/Windows WPF SDK is not installed in this artifact container. Final Windows compile/runtime validation remains required with CONTROLEER_BUILD_EERST.cmd / MAAK_ALLE_EXE.cmd.

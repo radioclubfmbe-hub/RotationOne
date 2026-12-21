@@ -1,0 +1,1 @@
+using System.Windows; namespace RotationOne.ServerConsole; public partial class App : Application { }

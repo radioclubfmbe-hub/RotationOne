@@ -1,0 +1,78 @@
+ROTATION ONE 1.4.69 – TESTCHECK
+================================
+
+1. BUILD
+--------
+cd /d C:\RotationOne
+dotnet restore
+dotnet build -c Release
+dotnet publish -c Release -r win-x64 --self-contained true
+
+Verwacht: 0 errors.
+
+2. DATABASE > ATTRIBUTEN
+------------------------
+- Open Database.
+- Links moeten staan: Alle songs, HOOKS, ATTRIBUTEN, LIJSTEN, daarna de echte bibliotheekmappen.
+- Klap ATTRIBUTEN > Genre open.
+- Kies House (of een ander aanwezig genre).
+- Alleen songs met die genrewaarde moeten in de grid staan.
+- Herhaal voor Jaar, Taal, Energie, BPM en Key.
+
+3. LAZY GROEPEN
+---------------
+- Klap ATTRIBUTEN > Artiest open.
+- De waarden worden pas op dat moment opgebouwd.
+- Selecteer een artiest en controleer de songs.
+
+4. METADATA ONTBREEKT
+---------------------
+- ATTRIBUTEN > Ontbrekende metadata.
+- Controleer Genre ontbreekt / Jaar ontbreekt / Taal ontbreekt / Hook ontbreekt.
+
+5. LIJSTEN > TOP 50 WEEK
+------------------------
+- Klap LIJSTEN open.
+- Klap Top 50 open.
+- Kies bijvoorbeeld week 33/2026.
+- De databasegrid toont de gekoppelde songs van die editie.
+- De kolom 'Lijst #' toont de hitlijstpositie.
+- De titel toont hoeveel regels gekoppeld zijn van het totaal.
+
+6. NIEUWE HITLIJSTWEEK
+----------------------
+- Maak of clone een nieuwe Top 50-week in LIJSTEN.
+- Ga terug naar Database.
+- De nieuwe week moet zonder herstart in LIJSTEN > Top 50 staan.
+
+7. UITGEBREID ZOEKEN
+--------------------
+- Zoek in Database op 'house', een jaartal, een Camelot key of een label.
+- De zoekbalk moet die metadata meenemen.
+
+8. PLANNER
+----------
+- Ga naar Templates > Uurtemplates.
+- Voeg 'Random uit map' toe.
+- Zoek bij de referentie naar 'Virtueel House'.
+- Kies 'Virtueel • Genre = House'.
+- Plan een uur.
+- De gekozen kandidaat moet uit de actuele House-selectie komen en daarna alle gewone Rotation One-regels volgen.
+
+9. VIRTUELE HITLIJST ALS BRON
+-----------------------------
+- Kies bij Random uit map een 'Virtuele lijst • Top 50 week ...'.
+- Plan het uur.
+- Alleen gekoppelde songs uit die specifieke weekeditie mogen kandidaat zijn.
+
+10. DRAG/DROP VEILIGHEID
+------------------------
+- Sleep een database-song naar ATTRIBUTEN of LIJSTEN.
+- De cursor mag geen geldige drop aangeven en er mag niets wijzigen.
+- Sleep dezelfde song naar een echte map: bestaande mapworkflow moet wel blijven werken.
+
+11. REGRESSIE 1.4.68
+--------------------
+- Test een hook met accent in artiestnaam: fysiek ASCII-safe pad.
+- Test hook-MMD: Start Next = Hook Fade / Fade Out.
+- Test een lokaal in Rotation One geïmporteerde song als specifiek item.

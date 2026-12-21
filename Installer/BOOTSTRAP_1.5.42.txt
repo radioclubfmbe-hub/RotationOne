@@ -1,0 +1,30 @@
+ROTATION ONE 1.5.42 – INSTALLATIE / UPDATE
+==========================================
+
+Deze release maakt serverplanning veel robuuster bij grote projecten.
+
+NIEUW
+- ieder gepland uur krijgt een veilig checkpoint;
+- retries hervatten geldige uren bij dezelfde projectsnapshot;
+- planningregels/historie blijven over uur- en daggrenzen doorlopen;
+- SameHour/anti-klokcyclus blijft actief (dus niet elke dag dezelfde song rond hetzelfde uur);
+- 97%-publish gebruikt kleine BEST-uurfragmenten in plaats van twee volledige project-DOM's tegelijk;
+- extra memory recovery bij OutOfMemory/guard-page/stack pressure;
+- checkpointstatus en exacte foutfase zichtbaar in de planningqueue.
+
+BESTAANDE DATA BLIJVEN BEHOUDEN
+- .vmp-projecten;
+- muziek en mAirList databasepaden;
+- serverconfig en API-keys;
+- backups, exports, presets, stationdata, regels, templates en gebruikers.
+
+AANBEVOLEN COMBINATIE
+- Rotation One 1.5.42
+- Playout One 0.11.21 of nieuwer
+
+Na installatie:
+1. start RotationOne.Server;
+2. controleer /api/v1/health;
+3. plan eerst één dag;
+4. volg in de web Planningqueue de checkpointvoortgang;
+5. logs staan in DataFolder\Logs\planner-YYYYMMDD.log en per job in PlanningJobs\*.checkpoint.log.

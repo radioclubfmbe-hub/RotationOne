@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RotationOne.Server</AssemblyName>
+    <RootNamespace>RotationOne.Server</RootNamespace>
+    <Version>1.5.47</Version>
+    <FileVersion>1.5.47</FileVersion>
+    <AssemblyVersion>1.5.47</AssemblyVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 1.5.38: online TPI-refresh draait volledig op RotationOne.Server. -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <Compile Include="..\Models\PlaylistItem.cs" Link="Shared\PlaylistItem.cs" />
+    <Compile Include="..\Services\TpiImporter.cs" Link="Shared\TpiImporter.cs" />
+    <Compile Include="..\Services\TrafficSyncService.cs" Link="Shared\TrafficSyncService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- serverconfig.json is already a default Content item in Microsoft.NET.Sdk.Web.
+         Update its metadata instead of including it a second time (prevents NETSDK1022). -->
+    <Content Update="serverconfig.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="wwwroot\**" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Tools\*.cmd" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

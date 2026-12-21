@@ -1,0 +1,18 @@
+Rotation One 1.4.98 - BASS Runtime Diagnose static check
+
+PASS - Project version 1.4.98 / x64
+PASS - bass.dll included and copied to output/publish
+PASS - bassmix.dll included and copied to output/publish
+PASS - bass_fx.dll included and copied to output/publish
+PASS - database audition attempts BassAudioPlayer197 before WPF MediaPlayer fallback
+PASS - Mix Editor attempts BassMultitrackPreviewEngine197 before NAudio fallback
+PASS - Auto Hook attempts BASS_FX beat refinement after existing hook analysis
+PASS - bottom status bar contains clickable BASS runtime diagnostic
+PASS - runtime diagnostic calls BASS_Init and reads BASS/BASSmix/BASS_FX versions
+PASS - database fallback now exposes BASS failure reason
+PASS - detached database fallback now exposes BASS failure reason
+PASS - Mix Editor now exposes actual backend and BASS fallback reason
+PASS - MainWindow.xaml is well-formed XML
+PASS - changed C# files have balanced braces
+
+NOTE: A real .NET build/runtime test could not be executed in this container because the .NET SDK is not installed. The diagnostic in this build is intended to expose the actual runtime result on the user's Windows PC.

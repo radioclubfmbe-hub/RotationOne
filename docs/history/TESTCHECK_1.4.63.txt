@@ -1,0 +1,50 @@
+ROTATION ONE 1.4.63 – TESTCHECK HOOKOVERZICHT
+
+1. UURTEMPLATE
+- Open TEMPLATES > Uurtemplates.
+- Voeg Hookoverzicht toe.
+- Verwacht direct: lijst Top 50, Overzicht vóór #10, Lock aan.
+- De regel in de tabel toont bij Blok: #10 en bij referentie: Top 50 • overzicht vóór #10.
+
+2. LIJSTKEUZE
+- Selecteer Hookoverzicht.
+- Rechts moet de lijst/hitlijst-keuzelijst gevuld zijn met bestaande lijstfamilies.
+- Kies een andere lijst en klik Keuze toepassen.
+- De tabelregel moet de gekozen lijstnaam tonen.
+
+3. HOOKOPTIES IN ELEMENTEIGENSCHAPPEN
+- Muziekbron mag niet zichtbaar zijn bij Hookoverzicht.
+- Zichtbaar moeten zijn: automatische triggerposities, aantal hooks, richting, max. duur, nummerjingle, nummerjinglemap, effectstatus, volgordevoorbeeld en gebruikte editie.
+- Wijzig waarden en klik Opslaan voor deze lijsteditie.
+- Ga daarna naar LIJSTEN: dezelfde waarden moeten daar staan.
+- Klik Hook-MP3's maken: gekoppelde tracks moeten Hook In/Out krijgen en losse hook-MP3's laten renderen met de gekozen maxduur.
+
+4. VOLLEDIGE LIJSTINSTELLINGEN
+- Klik Open volledige lijstinstellingen.
+- Verwacht: LIJSTEN wordt geopend, juiste editie geselecteerd, expander Automatische hooks / overzicht open.
+
+5. EXPLICIETE TEMPLATE-TRIGGER
+- Zet automatische triggerposities bijvoorbeeld op 40,30,20.
+- Laat het uurtemplate-element op #10 staan.
+- Plan een uur met dat template.
+- Omdat het element zelf expliciet #10 kiest, moet het hookoverzicht vóór #10 worden gebouwd zolang Hookoverzichten voor deze lijst gebruiken aan staat.
+
+6. DIRECTE LIJSTPLANNER
+- Plan dezelfde lijst met de directe lijstplanner.
+- Alleen de automatische triggerposities uit de lijstinstellingen (bv. 40,30,20) mogen daar automatisch een hookoverzicht genereren.
+
+7. VOLGORDE
+- Met Afgelopen + 10 hooks vóór #10 verwacht:
+  Nummer 20 -> Hook #20 -> effect
+  Nummer 19 -> Hook #19 -> effect
+  ...
+  Nummer 11 -> Hook #11
+- Daarna volgt de normale nummerjingle van #10 en de volledige song #10.
+
+8. BUILD
+cd /d C:\RotationOne
+dotnet restore
+dotnet build -c Release
+dotnet publish -c Release -r win-x64 --self-contained true
+
+Verwacht: 0 errors.

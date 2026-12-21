@@ -1,0 +1,18 @@
+ROTATION ONE 1.5.40 – VERSIONING
+================================
+
+Projectversies:
+- RotationOne.csproj = 1.5.40
+- RotationOne.Server/RotationOne.Server.csproj = 1.5.40
+- RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.40
+
+Releasekarakter:
+- API/integratierelease bovenop 1.5.39;
+- bestaand projectformaat blijft geldig;
+- bestaande muziek, playlists, hitlijsten, configuratie en API-keys blijven behouden;
+- nieuwe VLACORA/RadioHub routes lezen rechtstreeks uit het centrale project.
+
+Belangrijk:
+- Music API is read-only.
+- Chart API is read + optionele write via aparte WriteCharts-permissie.
+- Schrijven maakt altijd eerst een backup en gebruikt een atomische project-save.

@@ -1,0 +1,23 @@
+Rotation One 1.4.93 – STATIC TEST REPORT
+
+PASS  MainWindow.xaml is geldige XML/XAML.
+PASS  XAML event handlers: 392 uniek, ontbrekend: 0.
+PASS  x:Name audit: 540 elementen, dubbele namen: 0.
+PASS  TurboPlanning setting
+PASS  TurboPlanning UI
+PASS  Performance cache partial
+PASS  Rule cache
+PASS  Candidate source cache
+PASS  Deferred Coming Up
+PASS  Smart PLINQ threshold
+PASS  Period performance timing
+PASS  Version csproj
+PASS  Version window
+PASS  Save format
+PASS  Protected TOTW still present
+PASS  Auto repair still present
+PASS  Partial day replanning still present
+PASS  AutoRepair gebruikt geen ongedefinieerde WpfMessageBox-alias.
+
+Niet uitgevoerd: echte Windows/.NET 8 WPF compiler- en runtime-test; dotnet SDK is niet aanwezig in deze container.
+Test op Windows: dotnet restore && dotnet build -c Release && dotnet publish -c Release -r win-x64 --self-contained true

@@ -1,0 +1,18 @@
+ROTATION ONE 1.5.39 – INSTALLATIE / UPDATE
+
+INSTALLATIEMAP
+Deze Setup toont altijd de Rotation One-hoofdmap. Je kunt dus zelf kiezen waar Rotation One wordt geïnstalleerd of welke bestaande map moet worden bijgewerkt.
+
+BESTAANDE INSTALLATIE OP DEZE PC?
+Kies de bestaande hoofdmap waarin Client en/of Server staat. Bestaande serverconfig, projecten, databases, muziek en stationdata worden niet blind vervangen.
+
+OUDE INSTELLINGEN IMPORTEREN?
+De FULL Setup kan optioneel een andere/oude Rotation One-map lezen en selectief instellingen overnemen:
+- serverconfig.json (ook API-/integratie-instellingen);
+- ServerData;
+- optioneel Data / Projects / Templates / Presets / Traffic.
+
+Bestaande bestanden in de nieuwe doelmap worden niet stilzwijgend overschreven. De oude bronmap wordt nooit aangepast. Een log komt in MigrationLogs.
+
+LOKALE CLIENTINSTELLINGEN
+Op dezelfde Windows-pc blijven profielen onder %LOCALAPPDATA%\VersuzMusicPlanner automatisch behouden; daarvoor hoef je niets te importeren.

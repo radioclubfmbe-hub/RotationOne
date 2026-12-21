@@ -1,0 +1,39 @@
+Rotation One 1.4.81 – testcheck
+
+1. Build
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Settings
+   - Ga naar Settings -> Automatische MMD + ID3 synchronisatie.
+   - Laat 'MMD automatisch bij elke wijziging' AAN.
+   - Laat 'Ook originele mAirList-bronbestanden bijwerken' AAN.
+   - Zet 'mAirListDB-songs via F + MMD exporteren (geen handmatige Re-read)' AAN.
+
+3. mAirList template
+   - Read MMD file: AAN.
+   - Perform Auto Cue: UIT.
+   - Perform R128 loudness analysis: UIT.
+   - Perform normalization: UIT.
+   - Look up file in databases: UIT.
+
+4. Test bestaande mAirListDB-song
+   - Verander in Rotation One Cue In / Start Next / Cue Out van één bestaande DB-song.
+   - Exporteer alleen hetzelfde uur opnieuw.
+   - Open de TPI in Kladblok.
+   - De gewijzigde song moet als F-regel staan, voorafgegaan door een remark met de oorspronkelijke DB-ID.
+   - Bovenaan de TPI moet exact één O-regel staan: ImportTasks  MDD,Duration.
+   - Er mag nergens ImportTasks * staan.
+   - Genereer het uur opnieuw in mAirList en controleer de cuepoints ZONDER Re-read MMD.
+
+5. Test hook
+   - Controleer dat de hook ook als F in TPI staat.
+   - Companion .mp3.mmd moet bestaan naast de hook.
+   - Start Next / Hook Fade / Cue Out moeten direct aanwezig zijn na generatie.
+
+6. Fallback
+   - Als het originele mAirList-audiopad op de Rotation One-pc niet bereikbaar is, moet de song als I-regel worden geëxporteerd en een waarschuwing in het exportreport krijgen.
+
+Opmerking: deze container heeft geen Windows/.NET WPF SDK; voer de echte compile op de Windows-pc uit.

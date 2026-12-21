@@ -1,0 +1,33 @@
+Rotation One 1.4.81 – Static Test Report
+
+PASS  XAML parse BulkSongEditorWindow.xaml
+PASS  XAML parse App.xaml
+PASS  XAML parse SongPlaysWindow.xaml
+PASS  XAML parse UserEditorWindow.xaml
+PASS  XAML parse LoginWindow.xaml
+PASS  XAML parse MainWindow.xaml
+PASS  No duplicate x:Name BulkSongEditorWindow.xaml
+PASS  No duplicate x:Name App.xaml
+PASS  No duplicate x:Name SongPlaysWindow.xaml
+PASS  No duplicate x:Name UserEditorWindow.xaml
+PASS  No duplicate x:Name LoginWindow.xaml
+PASS  No duplicate x:Name MainWindow.xaml
+PASS  Version 1.4.81
+PASS  FileVersion 1.4.81
+PASS  AssemblyVersion 1.4.81
+PASS  Window title 1.4.81
+PASS  Force DB MMD setting
+PASS  Setting load/save wired
+PASS  Setting checkbox in XAML
+PASS  Global MDD Duration
+PASS  No ImportTasks wildcard reset
+PASS  DB F+MMD route
+PASS  Fallback I route
+PASS  No MLP export
+PASS  MMD RotationOne marker
+PASS  Brace count MainWindow.AdvancedPlanning.cs — 296/296
+PASS  Brace count MainWindow.Settings175.cs — 22/22
+PASS  Brace count MairListMmdService.cs — 56/56
+PASS  Brace count ProjectSettings.cs — 86/86
+
+Resultaat: 29/29 checks geslaagd.

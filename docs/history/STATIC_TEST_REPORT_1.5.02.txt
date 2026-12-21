@@ -1,0 +1,28 @@
+Rotation One 1.5.02 – STATIC TEST REPORT
+=========================================
+
+PASS  Project Version/FileVersion/AssemblyVersion = 1.5.02.
+PASS  SaveFormatVersion = 1.5.02.
+PASS  MainWindow toont 1.5.02.
+PASS  HookIsolationWorker1502 aanwezig.
+PASS  App startup heeft afzonderlijke --hook-worker-1502 route vóór login/MainWindow.
+PASS  Worker opent geen normale hoofdapp.
+PASS  Automatische WPF SplashScreen build-action verwijderd voor onzichtbare workerstarts; normale app toont splash handmatig.
+PASS  Hook worker gebruikt ROTATIONONE_BASS_NOSOUND en BassAudioRuntime kiest device 0.
+PASS  Bulk Auto Hook + MP3 gebruikt geïsoleerde worker.
+PASS  Dubbele in-process Auto Hook analyse vóór bulk-render verwijderd.
+PASS  Worker heeft timeout + kill-pad.
+PASS  Hoofdproces behandelt worker zonder resultbestand als gewone itemfout.
+PASS  Request/result tempbestanden worden in finally verwijderd.
+PASS  Bestaande hook wordt pas na succesvolle nieuwe render verwijderd.
+PASS  Checkpoint/resume uit 1.5.01 blijft aanwezig.
+PASS  XAML-bestanden XML-parsebaar.
+PASS  C# delimiter scan vond geen ongebalanceerde (), [] of {} buiten comments/strings.
+
+NIET UITGEVOERD
+---------------
+Geen Windows/.NET 8 SDK in deze container. Daarom is een echte WPF dotnet build/publish
+niet uitgevoerd. Eindcontrole op Windows:
+  dotnet restore
+  dotnet build -c Release
+  dotnet publish -c Release -r win-x64 --self-contained true

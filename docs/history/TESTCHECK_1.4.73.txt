@@ -1,0 +1,18 @@
+ROTATION ONE 1.4.73 – TESTCHECK
+
+1. Build/publish
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Maak/open een hook van ±10 seconden.
+3. Controleer naast de hook-MP3 de .mmd:
+   - StartNext staat vóór HookFade
+   - FadeOut = HookFade
+   - FadeEnd = HookOut/CueOut
+4. Exporteer een uur met hitlijst-hooks via TPI en open vers in mAirList.
+5. Open Mix Editor: de volgende nummerjingle/effect/hook moet vóór het volledig stille einde starten.
+6. Test ook een Coming Up-hook vóór een reclameblok.
+7. Test een bestaande gecachte hook: MP3 hoeft niet opnieuw gemaakt te worden; MMD wordt wel vernieuwd.
+8. Controleer dat normale songs/jingles niet door deze hook-specifieke wijziging geraakt worden.

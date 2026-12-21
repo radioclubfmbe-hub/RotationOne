@@ -1,0 +1,48 @@
+ROTATION ONE 1.4.72 – TESTCHECK
+================================
+
+A. BUILD
+1. cd /d C:\RotationOne
+2. dotnet restore
+3. dotnet build -c Release
+4. Controleer dat er 0 Error(s) staat.
+5. dotnet publish -c Release -r win-x64 --self-contained true
+
+B. SPECIFIEKE 1.4.71 BUILDFIX
+1. Controleer dat de compiler GEEN CS0103 meer geeft voor HookAudioService in MainWindow.ComingUpHooks171.cs.
+2. De regels rond ReadHookRange en ResolveFadeStartSeconds moeten compileren via VersuzMusicPlanner.Services.HookAudioService.
+
+C. COMING UP HOOK
+1. Open Templates > Uurtemplates.
+2. Voeg 'Coming up hook' toe vóór Advertising.
+3. Kies 'Eerste song na volgende reclame'.
+4. Plan het uur.
+5. Controleer dat de teaser de eerste echte muzieksong na het reclameblok gebruikt.
+6. Controleer dat de volledige doelsong later gewoon blijft staan.
+
+D. START NEXT / MMD
+1. Genereer of gebruik een hook.
+2. Open de hook in mAirList > Cue Editor.
+3. Controleer dat Start Next op het begin van de korte fysieke fade staat.
+4. Start Next moet vóór Hook Out / Cue Out liggen.
+
+E. VOLUME
+1. Gebruik een bronsong met R128/LUFS-normalisatie of handmatige GainDb.
+2. Controleer dat de hook dezelfde playoutcorrectie meekrijgt.
+
+F. TPI
+1. Exporteer een uur met Coming Up hook.
+2. Controleer dat de hook als extern F-bestand naar de _HOOK.mp3 wordt geëxporteerd.
+3. Hij mag niet via de positieve mAirList database-ID de volledige bronsong laden.
+
+G. REGRESSIE
+Controleer kort:
+- Database / virtuele folders
+- Rules & Separation
+- Templates
+- Lijsten / Top 50
+- Hookoverzicht
+- Jingle Planning
+- Tune of the Week
+- TPI-export
+- lokale/Rotation One songs

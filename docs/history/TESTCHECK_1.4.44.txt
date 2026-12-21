@@ -1,0 +1,16 @@
+ROTATION ONE 1.4.44 - COMPILE FIX TESTCHECK
+
+1. Voer uit:
+   dotnet clean
+   dotnet restore
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Controleer dat de vier CS0104-fouten uit MainWindow.RealtimeCue143.cs niet meer verschijnen.
+
+3. Open DATABASE > Afgemix / cuepunten.
+   - waveform moet zichtbaar zijn;
+   - cursor moet realtime bewegen;
+   - cuepoint slepen moet vlot blijven;
+   - MMD / mAirList opslaan moet zichtbaar en bruikbaar zijn.
+
+Opmerking: bestaande nullable/unused-field warnings kunnen nog verschijnen; die blokkeren de build niet.

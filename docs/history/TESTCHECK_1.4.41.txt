@@ -1,0 +1,37 @@
+Rotation One 1.4.41 – snelle test Uurtemplate/Muziekblok live save
+
+TEST 1 – actieve cel opslaan
+1. Open TEMPLATES > Uurtemplates.
+2. Kies een gebruikt uurtemplate.
+3. Wijzig in de tabel bv. Minuut of Timing en klik DIRECT op 'Uurtemplate opslaan'.
+4. Sluit Rotation One en open hetzelfde .vmp-project opnieuw.
+5. Controle: de laatste zichtbare celwaarde moet behouden zijn.
+
+TEST 2 – meteen gebruiken zonder eerst project-save
+1. Wijzig een uurtemplate, bv. voeg 'Random uit map' of een Lijstpositie toe.
+2. Ga direct naar PLAYLISTS zonder eerst de paarse Opslaan-knop te gebruiken.
+3. Klik Plan uur of Plan dag.
+4. Controle: de nieuw gewijzigde structuur moet gebruikt worden.
+
+TEST 3 – toewijzingsrooster live zichtbaar
+1. Verander in TEMPLATES > Toewijzingsrooster het uurtemplate van bv. woensdag 14:00.
+2. Ga naar PLAYLISTS en kies die datum.
+3. Klik eventueel 'Bouw dag'.
+4. Controle: kolom Template / uursamenvatting toont de nieuwe toewijzing en Plan uur gebruikt die template.
+
+TEST 4 – hernoemen uurtemplate
+1. Hernoem een uurtemplate dat al in het rooster gebruikt wordt.
+2. Controleer Toewijzingsrooster: de nieuwe naam moet daar blijven gekoppeld.
+3. Controleer PLAYLISTS: bestaande uurblokken tonen de nieuwe naam.
+4. Plan opnieuw: er mag geen 'uurtemplate niet gevonden'-fallback ontstaan.
+
+TEST 5 – muziekblok
+1. Wijzig een map of energiegrens in een muziekblok.
+2. Klik direct Test genereren: de nieuwe waarde moet al gebruikt worden.
+3. Ga naar PLAYLISTS > Plan uur/dag: de nieuwe muziekblokinstelling moet gebruikt worden.
+4. Klik Muziekblok opslaan, herstart, en controleer dat de wijziging behouden bleef.
+
+BELANGRIJK
+- Bestaande reeds gegenereerde playlistitems worden niet stilzwijgend herschreven wanneer alleen een template wordt aangepast.
+- De uur-/muziektemplatekoppeling wordt wel meteen bijgewerkt.
+- Klik Plan uur / Plan dag / Plan periode om bestaande uren bewust opnieuw te genereren met de nieuwe template-inhoud.

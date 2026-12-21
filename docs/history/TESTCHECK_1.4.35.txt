@@ -1,0 +1,18 @@
+﻿Rotation One 1.4.35 – Random Folder Item
+
+SNELTEST
+1. Open TEMPLATES > Uurtemplates.
+2. Kies een uurtemplate en klik op "Random uit map".
+3. Kies rechts bij de referentie een map, bv. DANCE / Muziek / #01 VERSUZHITA, en klik "Keuze toepassen".
+4. Plan hetzelfde uur enkele keren opnieuw. De positie moet telkens een geldige song uit exact die map kiezen.
+5. Controleer dat harde separation-/rotatieregels nooit worden doorbroken. Zachte regels mogen de kans/score beïnvloeden.
+6. Zet vlak na de positie een hard tijdanker: de gekozen song moet nog vóór dat anker passen.
+7. Test een map zonder geldige songs: niet-optioneel geeft een rood FOUT-item; optioneel wordt overgeslagen.
+8. Rechtsklik een rood FOUT-item en kies opnieuw plannen: ook Random uit map moet opnieuw een kandidaat zoeken.
+9. Controleer dat songs die alleen in Rotation One bestaan, maar in de geselecteerde map staan, eveneens kandidaat kunnen zijn.
+
+Build vanuit CMD:
+cd /d C:\RotationOne
+dotnet clean
+dotnet restore
+dotnet publish -c Release -r win-x64 --self-contained true

@@ -1,0 +1,39 @@
+ROTATION ONE 1.4.28 – ITEM PLANNING & RULE-BASED JINGLES
+=========================================================
+
+1. PER ITEM
+Database > selecteer item > Planningregels.
+
+Uurvensters mogen meerdere stukken bevatten:
+  06:00-10:00;12:00-13:00
+Ook kort mag:
+  6-10;12-13
+Leeg betekent de hele dag.
+
+2. BULK
+Selecteer meerdere database-items > Bulk editor.
+Vink uitsluitend de velden aan die je wilt overschrijven.
+Voorbeeld voor 80 jingles:
+  Type = Jingle
+  Automatisch plannen = Ja
+  Stations = hits
+  Dagen = Ma,Di,Wo,Do,Vr
+  Uurvensters = 06:00-10:00;12:00-13:00
+  Programma/templates = Alle
+  Gewicht = 100
+  Minimum rust = 90
+  Maximum per uur = 1
+
+3. JINGLE PLANNER
+Maak één profiel met selectie:
+  Automatisch volgens itemregels
+
+Zet het profiel bijvoorbeeld op Alle dagen / 00-24 / elke 1 song.
+De individuele database-items bepalen daarna zelf wanneer ze kandidaat zijn.
+Een programmaspecifieke jingle kan bijvoorbeeld Programma/templates=VERSUZ DRIVE krijgen, terwijl algemene jingles op Alle blijven staan.
+
+4. RANDOMISERING
+Geldige items worden gewogen-random gekozen. Gewicht 100 is normaal; 200 geeft ongeveer dubbel gewicht ten opzichte van 100, zolang alle andere regels geldig zijn.
+
+5. ADVERTISING
+Gewone stationjingles worden niet direct na Advertising geplaatst. Tune of the Week-imaging blijft de expliciete uitzondering.

@@ -1,0 +1,12 @@
+Rotation One 1.4.14 - database performance
+
+Belangrijkste gedrag:
+- .mldb wordt alleen gelezen via Database herladen.
+- De actieve Rotation One-cache blijft de werkkopie.
+- Database zoeken wacht 220 ms na de laatste toetsaanslag.
+- Waveforms en redactionele analyse worden pas geladen nadat een selectie ongeveer 180 ms stabiel is.
+- Bulk Editor laadt de mapboom pas als Mapkoppelingen wijzigen wordt aangevinkt.
+- Grote bulkacties draaien buiten de UI-thread.
+
+Als Rotation One een recoverable UI-fout opvangt, blijft het programma actief en wordt de fout gelogd in:
+%LocalAppData%\VersuzMusicPlanner\Logs\rotationone-errors.log

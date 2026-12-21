@@ -1,0 +1,43 @@
+STATIC TEST REPORT - ROTATION ONE 1.5.13
+
+PASS - XAML parse RotationOne.ServerConsole/MainWindow.xaml
+PASS - XAML parse RotationOne.ServerConsole/App.xaml
+PASS - System.IO present
+PASS - DefaultJsonTypeInfoResolver import
+PASS - TypeInfoResolver configured
+PASS - handler Save_Click
+PASS - handler BrowseProject_Click
+PASS - handler Start_Click
+PASS - handler Stop_Click
+PASS - handler Restart_Click
+PASS - handler Test_Click
+PASS - handler OpenWeb_Click
+PASS - handler Firewall_Click
+PASS - Clear physical audio section
+PASS - Clear mldb-only warning
+PASS - Clear source to server section
+PASS - Clear playout mapping section
+PASS - Mapping does not copy explanation
+PASS - config Port
+PASS - config WebPort
+PASS - config ProjectPath
+PASS - config AllowedAudioRoots
+PASS - config AllowedDatabaseRoots
+PASS - config AudioPathMappings
+PASS - config PlayoutPathRoot
+PASS - config PlayoutPathMappings
+PASS - Port 5500
+PASS - WebPort 5501
+PASS - all exe version 1.5.13
+PASS - all exe verifies RotationOne.exe
+PASS - all exe verifies RotationOne.Server.exe
+PASS - all exe verifies RotationOne.ServerConsole.exe
+PASS - RotationOne.csproj version
+PASS - RotationOne.Server/RotationOne.Server.csproj version
+PASS - RotationOne.ServerConsole/RotationOne.ServerConsole.csproj version
+
+Total checks: 35
+PASS: 35
+FAIL: 0
+
+Note: no Windows/.NET SDK build was executed in this Linux container.

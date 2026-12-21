@@ -1,0 +1,42 @@
+{
+  "Port": 5500,
+  "WebPort": 5501,
+  "WebUiEnabled": true,
+  "BindAddress": "0.0.0.0",
+  "ProjectPath": "C:\\Users\\Administrator\\Desktop\\testttt22.vmp",
+  "DataFolder": "C:\\Rotation One\\ServerData",
+  "BackupFolder": "C:\\Rotation One\\ServerData\\Backups",
+  "AllowedAudioRoots": [
+    "C:\\RotationOne\\export\\songs",
+    "C:\\Rotation One\\Music\\Uploads"
+  ],
+  "AudioPathMappings": [],
+  "FileNameRecoveryEnabled": true,
+  "AllowedDatabaseRoots": [
+    "C:\\Rotation One\\Data"
+  ],
+  "LockTimeoutSeconds": 600,
+  "TokenLifetimeHours": 12,
+  "UploadAudioRoot": "C:\\Rotation One\\Music\\Uploads",
+  "TrafficRoot": "C:\\Rotation One\\Traffic",
+  "ExportRoot": "C:\\Rotation One\\Export",
+  "PlayoutPathRoot": "C:\\Rotation One\\Export",
+  "PlayoutPathMappings": [],
+  "MaxUploadBytes": 2147483648,
+  "ServerMairListDatabasePath": "",
+  "ServerMairListReadOnly": true,
+  "UseOriginalMairListPathsDirectly": true,
+  "PlayoutIntegrationEnabled": true,
+  "IntegrationAllowLoopbackWithoutKey": true,
+  "IntegrationApiKey": "",
+  "IntegrationScheduleDays": 7,
+  "DeferHeavyScheduleReadsDuringPlanning": true,
+  "PlanningAutoRetryEnabled": true,
+  "PlanningMaxAutomaticRetries": 0,
+  "PlanningRetryInitialSeconds": 30,
+  "PlanningRetryMaxSeconds": 300,
+  "ParallelPlanningStations": 2,
+  "PlayoutHeartbeatTimeoutSeconds": 35,
+  "ExternalItemLockMinutes": 30,
+  "IntegrationApiKeys": []
+}

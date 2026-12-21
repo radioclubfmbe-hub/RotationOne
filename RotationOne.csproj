@@ -1,0 +1,74 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>RotationOne</AssemblyName>
+    <RootNamespace>VersuzMusicPlanner</RootNamespace>
+    <Version>1.5.47</Version>
+    <FileVersion>1.5.47</FileVersion>
+    <AssemblyVersion>1.5.47</AssemblyVersion>
+    <Product>Rotation One</Product>
+    <Description>Professional Radio Scheduling</Description>
+    <Company>Rotation One</Company>
+    <ApplicationIcon>Assets\RotationOne.ico</ApplicationIcon>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DefaultItemExcludes>$(DefaultItemExcludes);RotationOne.Server\**;RotationOne.ServerConsole\**</DefaultItemExcludes>
+  </PropertyGroup>
+  <!-- v1.5.32: RotationOne.Server is a separate project.
+       SDK-style projects include **/*.cs recursively by default, so explicitly
+       exclude the nested server project from the WPF client compilation. -->
+  <ItemGroup>
+    <Compile Remove="RotationOne.Server\**\*.cs" />
+    <EmbeddedResource Remove="RotationOne.Server\**\*" />
+    <None Remove="RotationOne.Server\**\*" />
+    <Content Remove="RotationOne.Server\**\*" />
+    <Page Remove="RotationOne.Server\**\*.xaml" />
+    <ApplicationDefinition Remove="RotationOne.Server\**\*.xaml" />
+    <Compile Remove="RotationOne.ServerConsole\**\*.cs" />
+    <EmbeddedResource Remove="RotationOne.ServerConsole\**\*" />
+    <None Remove="RotationOne.ServerConsole\**\*" />
+    <Content Remove="RotationOne.ServerConsole\**\*" />
+    <Page Remove="RotationOne.ServerConsole\**\*.xaml" />
+    <ApplicationDefinition Remove="RotationOne.ServerConsole\**\*.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+    <PackageReference Include="TagLibSharp" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="8.0.8" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ThirdParty\BASS\x64\bass.dll">
+      <Link>bass.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="ThirdParty\BASS\x64\bassmix.dll">
+      <Link>bassmix.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="ThirdParty\BASS\x64\bass_fx.dll">
+      <Link>bass_fx.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="ThirdParty\BASS\THIRD_PARTY_NOTICES.txt">
+      <Link>THIRD_PARTY_NOTICES_BASS.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\RotationOneIcon.png" />
+    <Resource Include="Assets\RotationOneBrand.png" />
+    <Resource Include="Assets\RotationOne.ico" />
+    <Resource Include="Assets\RotationOneSplash.png" />
+  </ItemGroup>
+</Project>

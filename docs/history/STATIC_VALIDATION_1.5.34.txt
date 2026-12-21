@@ -1,0 +1,42 @@
+Rotation One 1.5.34 static validation
+Result: 37/37 PASS
+
+NOTE: dotnet SDK is not installed in this Linux environment; this is static/source validation, not a Windows .NET build.
+
+[PASS] RotationOne.csproj version is 1.5.34
+[PASS] RotationOne.Server/RotationOne.Server.csproj version is 1.5.34
+[PASS] RotationOne.ServerConsole/RotationOne.ServerConsole.csproj version is 1.5.34
+[PASS] job captures immutable snapshot before worker
+[PASS] planning host starts without live central project argument
+[PASS] worker fully reloads each job snapshot
+[PASS] worker writes only to job snapshot
+[PASS] planner publish merges selected hours only
+[PASS] target-hour optimistic revisions captured
+[PASS] concurrent same-hour edits are skipped
+[PASS] snapshot files are cleaned after job
+[PASS] central mutations share 1.5.34 gate
+[PASS] raw upload rechecks base revision at commit
+[PASS] gzip upload rechecks base revision at commit
+[PASS] legacy revision cache can be invalidated
+[PASS] planning no longer blocks normal mutation endpoints
+[PASS] web API exposes project/snapshot state
+[PASS] web status exposes active users
+[PASS] web planning queue displays snapshot/conflict status
+[PASS] control center displays project planning state
+[PASS] Server Client can query live project state
+[PASS] Server Client status compares snapshot vs live revision
+[PASS] release notes document no restart loop
+[PASS] embedded web JavaScript parses with node --check
+[PASS] lexical delimiter/string check: MainWindow.FastSession1515.cs
+[PASS] lexical delimiter/string check: MainWindow.Remote1505.cs
+[PASS] lexical delimiter/string check: MainWindow.ServerPlanning1516.cs
+[PASS] lexical delimiter/string check: MainWindow.ServerQueue1516.cs
+[PASS] lexical delimiter/string check: MainWindow.Ui184.cs
+[PASS] lexical delimiter/string check: Models/ServerPlanningModels1516.cs
+[PASS] lexical delimiter/string check: RotationOne.Server/Program.cs
+[PASS] lexical delimiter/string check: RotationOne.Server/ServerPlanningQueue1516.cs
+[PASS] lexical delimiter/string check: RotationOne.Server/WebPlaylistStore1516.cs
+[PASS] lexical delimiter/string check: Services/RemoteClientService1505.cs
+[PASS] lexical delimiter/string check: Services/ServerClientMode1516.cs
+[PASS] all 17 csproj/XAML files parse as XML
+[PASS] all 3 JSON files parse

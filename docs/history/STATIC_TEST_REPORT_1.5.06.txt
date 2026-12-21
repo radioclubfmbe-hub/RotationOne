@@ -1,0 +1,59 @@
+ROTATION ONE 1.5.06 - STATIC TEST REPORT
+==========================================================
+
+PASS  XML MainWindow.xaml
+PASS  XML ServerMediaStorageWindow1506.xaml
+PASS  XML LoginWindow.xaml
+PASS  XML App.xaml
+PASS  Version 1.5.06 in RotationOne.csproj
+PASS  Version 1.5.06 in RotationOne.Server/RotationOne.Server.csproj
+PASS  Server route /api/media/config
+PASS  Server route /api/media/index/rebuild
+PASS  Server route /api/media/check
+PASS  Server route /api/audio/info
+PASS  Server route /api/audio
+PASS  Media resolver class
+PASS  Statuses Exact/Mapped/Recovered/Ambiguous/Missing
+PASS  Server settings permission
+PASS  Server config save
+PASS  Song ServerFileName field
+PASS  Song ServerPathResolutionInfo field
+PASS  Project save ServerFileName
+PASS  Project load ServerFileName
+PASS  Remote audition prefers ServerFileName
+PASS  SETTINGS Media Check button
+PASS  Database Serverpad column
+PASS  Database Serverstatus column
+PASS  Handler AddAudioRoot_Click
+PASS  Handler AddMapping_Click
+PASS  Handler Close_Click
+PASS  Handler ExportMissing_Click
+PASS  Handler RebuildIndex_Click
+PASS  Handler ReloadConfig_Click
+PASS  Handler RemoveAudioRoot_Click
+PASS  Handler RemoveMapping_Click
+PASS  Handler RunMediaCheck_Click
+PASS  Handler SaveConfig_Click
+PASS  Handler ShowAll_Click
+PASS  Handler ShowMissingOnly_Click
+PASS  serverconfig AudioPathMappings
+PASS  serverconfig FileNameRecoveryEnabled
+PASS  Setup firewall
+PASS  Setup mapping prompts
+PASS  Bestand aanwezig RotationOne.Server/Tools/CHECK_ROTATION_ONE_MEDIA_ROOTS.cmd
+PASS  Bestand aanwezig RotationOne.Server/Tools/OPEN_SERVER_CONFIG.cmd
+PASS  Bestand aanwezig HANDLEIDING_SERVER_CLIENT_1.5.06.md
+PASS  Bestand aanwezig CHANGELOG_1.5.06.md
+PASS  Build script copies 1.5.06 guide
+PASS  Brace balance RotationOne.Server/Program.cs :: 201 / 201
+PASS  Brace balance ServerMediaStorageWindow1506.xaml.cs :: 55 / 55
+PASS  Brace balance MainWindow.ServerMedia1506.cs :: 9 / 9
+PASS  Brace balance Services/RemoteClientService1505.cs :: 122 / 122
+PASS  Brace balance Models/ServerMediaModels1506.cs :: 33 / 33
+
+Totaal: 49 controles | PASS: 49 | FAIL: 0
+
+Buildopmerking:
+- In deze uitvoeromgeving is geen dotnet/Visual Studio SDK geïnstalleerd; een echte C# build kon hier dus niet worden uitgevoerd.
+- XAML/XML, routes, save/load-velden, handlers, config, scripts en structurele brace-balans zijn statisch gecontroleerd.
+- Voer op Windows BUILD_AND_PUBLISH_ALL.cmd uit; die stopt automatisch als restore/publish niet compileert.

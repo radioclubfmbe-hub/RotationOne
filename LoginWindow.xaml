@@ -1,0 +1,35 @@
+﻿<Window x:Class="VersuzMusicPlanner.LoginWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Aanmelden – Rotation One" Icon="Assets/RotationOne.ico" Width="520" Height="505" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="{StaticResource Bg}" Foreground="{StaticResource Text}">
+ <Grid Margin="26">
+  <Grid.RowDefinitions>
+   <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+   <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/>
+  </Grid.RowDefinitions>
+  <StackPanel>
+   <StackPanel Orientation="Horizontal"><Image Source="Assets/RotationOneIcon.png" Width="56" Height="56" Margin="0,0,12,0"/><StackPanel VerticalAlignment="Center"><TextBlock Text="ROTATION ONE" FontSize="25" FontWeight="Bold"/><TextBlock Text="Professional Radio Scheduling" Foreground="{StaticResource Accent2}"/></StackPanel></StackPanel>
+   <TextBlock Text="Meld aan op de centrale Rotation One-server of werk lokaal." Foreground="{StaticResource Muted}" Margin="0,10,0,18"/>
+  </StackPanel>
+
+  <CheckBox x:Name="UseServerCheck" Grid.Row="1" Content="Verbinden met Rotation One Server" IsChecked="True" Margin="0,0,0,8" Checked="UseServerCheck_Changed" Unchecked="UseServerCheck_Changed"/>
+  <StackPanel Grid.Row="2" Margin="0,0,0,10">
+   <TextBlock Text="Serveradres" FontWeight="SemiBold"/>
+   <DockPanel Margin="0,6,0,0">
+    <Button DockPanel.Dock="Right" Content="Test" Width="70" Margin="8,0,0,0" Click="TestServer_Click"/>
+    <TextBox x:Name="ServerAddressBox" Text="http://127.0.0.1:5500"/>
+   </DockPanel>
+   <TextBlock Text="Voorbeeld andere pc: http://192.168.1.50:5500" Foreground="{StaticResource Muted}" FontSize="11" Margin="2,4,0,0"/>
+  </StackPanel>
+
+  <TextBlock Grid.Row="3" Text="Gebruikersnaam" FontWeight="SemiBold"/>
+  <TextBox x:Name="UserNameBox" Grid.Row="4" Text="admin" Margin="0,6,0,12"/>
+  <TextBlock Grid.Row="5" Text="Wachtwoord" FontWeight="SemiBold"/>
+  <PasswordBox x:Name="PasswordBox" Grid.Row="6" Password="admin" Margin="0,6,0,12" Padding="10,8" Background="#0B1322" Foreground="White" BorderBrush="#34445F"/>
+
+  <Button Grid.Row="7" Content="Aanmelden" Click="Login_Click" IsDefault="True"/>
+  <StackPanel Grid.Row="8">
+   <TextBlock x:Name="LoginStatusText" Text="Bij een nieuwe server is de eerste login: admin / admin. Wijzig dit daarna." Foreground="{StaticResource Warning}" TextWrapping="Wrap" Margin="4,10"/>
+  </StackPanel>
+ </Grid>
+</Window>

@@ -1,0 +1,28 @@
+ROTATION ONE 1.4.26 – ADVERTISING & JINGLE WORKFLOW
+
+1. PLAYLIST MAKEN
+- Advertising-elementen uit het uurtemplate worden alleen als lege placeholders toegevoegd.
+- Ook als er al een advertentie-TPI in het project zit, worden spots niet automatisch meegepland.
+
+2. ADVERTENTIES ACHTERAF TOEVOEGEN
+- Kies station + Advert TPI-map.
+- Kies Vanaf / Tot en met.
+- Klik “Advertenties inlezen + playlists bijwerken”.
+- B1 vervangt uitsluitend Advertising blok 1, B2 uitsluitend blok 2, enz.
+- Alleen de Advertising-inhoud wijzigt; de muziekvolgorde wordt niet opnieuw gepland.
+
+3. ADVERTENTIES VERWIJDEREN
+- “Advertenties uit periode verwijderen” of “... huidige dag verwijderen”.
+- Spots en Pub In/Out verdwijnen. De lege genummerde placeholder komt terug.
+- De TPI-cache blijft in het project bewaard.
+
+4. PUB IN / PUB OUT
+- Kies per station een Pub In en Pub Out uit de database op het Advertising-tabblad.
+- Bij het inlezen wordt de volgorde: Pub In → spots van het B-blok → Pub Out.
+- Geen keuze = geen Pub In/Out.
+
+5. JINGLELAGEN
+- Programma / uurtemplate = Alle: algemene station-imaging.
+- Kies een uur- of muziektemplate: extra programma-specifieke laag.
+- Meerdere profielen mogen in hetzelfde uur actief zijn.
+- Een gewone jingle wordt nooit direct na Advertising gezet. Tune of the Week-imaging is de uitzondering.

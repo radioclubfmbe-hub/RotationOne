@@ -1,0 +1,22 @@
+Rotation One 1.4.52 – snelle test
+
+1. TUNE-PAIR + ADVERTISING
+- Plan een uur waarin de Tune of the Week vlak na een Advertising-placeholder valt.
+- Verwacht in de playlist: Advertising -> Tune of the Week-jingle -> Tune of the Week-song.
+- Er mag GEEN gewone jingle/sweeper/promo tussen de exclusieve Tune-jingle en Tune-song staan.
+- De Tune-jingle eindigt exact op het begin van de Tune-song.
+
+2. TUNE AL NORMAAL GEPLAND
+- Gebruik een uur waarin de Tune-song al door een gewoon muziekblok is gekozen.
+- Plan het uur opnieuw.
+- Rotation One moet de exclusieve Tune-jingle toevoegen zonder overlap; indien nodig schuift het paar binnen de vrije ruimte op.
+
+3. mAIRLIST PUBLICATIE
+- Exporteer één dag.
+- Controleer per uur: yyyymmddhh.tpi, yyyymmddhh.mlp en yyyymmddhh.rotationone.json.
+- Maak één wijziging in de playlist en exporteer opnieuw.
+- Dezelfde .tpi/.mlp-bestandsnamen moeten bijgewerkt zijn en de fingerprint in .rotationone.json moet veranderen.
+- Er mogen geen achtergebleven .tmp-bestanden zijn na een geslaagde export.
+
+4. REGRESSIE
+- Controleer Advertising-bloknummers, TOTH, gewone jingleplanning, playlistregels en MLP cuepunten.

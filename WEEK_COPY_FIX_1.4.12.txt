@@ -1,0 +1,16 @@
+Rotation One 1.4.12 - Week matrix / live template fix
+
+Probleem:
+WPF liet CollectionView.Refresh niet toe wanneer de toewijzings-DataGrid nog in een AddNew/EditItem-transactie zat.
+Dit trad vooral op wanneer direct na het kiezen van een muziektemplate via rechtermuisknop de 7x24-weekmatrix werd geopend.
+
+Oplossing:
+- actieve cel- en rijbewerking wordt eerst gecommit;
+- een resterende ICollectionView edit/new-transactie wordt afgesloten;
+- bij een uitzonderlijke WPF-race wordt de refresh een dispatcher-tick uitgesteld;
+- alle refreshes van het toewijzingsrooster lopen via dezelfde veilige methode;
+- weekkopie, XML-import, maandag-naar-werkdagen en stationswissel gebruiken dezelfde bescherming;
+- na wijzigingen worden de actieve dag-/periode-uren onmiddellijk opnieuw aan het rooster gekoppeld.
+
+Belangrijk:
+Alleen Standaard muziekblok wordt door de weekmatrix gekopieerd. Uurtemplate, overgang, eindminuut, Forceer en playlists blijven onaangeroerd.

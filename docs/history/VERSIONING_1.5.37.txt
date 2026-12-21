@@ -1,0 +1,19 @@
+ROTATION ONE 1.5.37 – VERSIONING
+================================
+
+Projectversies:
+- RotationOne.csproj = 1.5.37
+- RotationOne.Server/RotationOne.Server.csproj = 1.5.37
+- RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.37
+
+Installer-defaults:
+- RotationOne.Full.iss = 1.5.37
+- RotationOne.ClientUpdate.iss = 1.5.37
+- RotationOne.ServerUpdate.iss = 1.5.37
+
+Releasebuilder:
+- MAAK_RELEASE_SETUP.cmd gebruikt standaard 1.5.37
+- Build/Build-Release-Setup.ps1 gebruikt standaard 1.5.37
+
+Belangrijk voor deze release:
+RotationOne.ServerConsole bevat nieuw beheer voor meerdere Integration API-keys.

@@ -1,0 +1,7 @@
+ROTATION ONE 1.4.45 – TESTCHECK
+
+1. Open Database > Afgemix / cuepunten.
+2. Maak het venster smaller. Controleer dat onder de bovenste werkbalk een horizontale scrollbar verschijnt en dat AutoCue, AutoCue-instellingen en zoom bereikbaar zijn.
+3. Controleer de verticale scrollbar naast de cuepoint-acties. Scroll omlaag tot Vrije marker, Marker verwijderen en MMD / mAirList opslaan.
+4. Controleer dat waveform slepen/cursor nog vloeiend reageert.
+5. Controleer dat de markerlijst onderaan zelfstandig kan scrollen.

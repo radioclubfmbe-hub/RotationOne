@@ -1,0 +1,40 @@
+ROTATION ONE 1.5.40 – STATIC VALIDATION
+=========================================
+
+[PASS] RotationOne.csproj version 1.5.40
+[PASS] RotationOne.Server/RotationOne.Server.csproj version 1.5.40
+[PASS] RotationOne.ServerConsole/RotationOne.ServerConsole.csproj version 1.5.40
+[PASS] MainWindow.xaml XML • XML parse OK
+[PASS] RotationOne.ServerConsole/MainWindow.xaml XML • XML parse OK
+[PASS] RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml XML • XML parse OK
+[PASS] RotationOne.Server/serverconfig.json JSON • JSON parse OK
+[PASS] SERVERCONFIG_1.5.10_EXAMPLE.json JSON • JSON parse OK
+[PASS] route /api/v1/stations/{stationId}/revisions
+[PASS] route /api/v1/stations/{stationId}/music/folders
+[PASS] route /api/v1/stations/{stationId}/music/folders/{folderId}/songs
+[PASS] route /api/v1/stations/{stationId}/music/songs/{songId:long}
+[PASS] route /api/v1/stations/{stationId}/charts
+[PASS] route /api/v1/stations/{stationId}/charts/revision
+[PASS] route /api/v1/stations/{stationId}/charts/{chartId}/editions
+[PASS] route /api/v1/stations/{stationId}/charts/{chartId}/editions/{editionId}
+[PASS] permission ReadMusic server
+[PASS] permission ReadMusic console
+[PASS] permission ReadCharts server
+[PASS] permission ReadCharts console
+[PASS] permission WriteCharts server
+[PASS] permission WriteCharts console
+[PASS] WriteCharts defaults off server
+[PASS] WriteCharts defaults off console
+[PASS] Hub API source file exists
+[PASS] chart write backup
+[PASS] chart write atomic save
+[PASS] chart conflict base revision
+[PASS] SignalR chart notification
+[PASS] capabilities music
+[PASS] capabilities charts
+[PASS] no hardcoded real-looking ro1 key in new API files • []
+
+Passed: 32/32
+
+Build-opmerking: in deze sandbox is geen .NET SDK beschikbaar, dus er is geen echte dotnet build uitgevoerd.
+De bron is statisch gecontroleerd op routes, rechten, XML/JSON, versievelden, backup/atomic-savepaden en secrets.

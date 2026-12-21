@@ -1,0 +1,17 @@
+Rotation One 1.4.95 – STATIC TEST REPORT
+Resultaat: PASS
+PASS: MainWindow.xaml is geldige XML/XAML-structuur.
+PASS: 541 x:Name-elementen zonder dubbels.
+PASS: alle 413 unieke XAML-eventhandlers gevonden.
+PASS: Mapvenster handler
+PASS: Database spatie audition
+PASS: Quick preview button
+PASS: Detached window class
+PASS: Detached maximize
+PASS: Detached double-click audition
+PASS: Detached space audition
+PASS: Single-preview coordination
+PASS: project- en vensterversie 1.4.95.
+PASS: brace-balance DatabaseFolderWindow195.cs.
+PASS: brace-balance MainWindow.DatabaseWindows195.cs.
+INFO: echte Windows/WPF dotnet build kon in deze container niet worden uitgevoerd (dotnet SDK ontbreekt).

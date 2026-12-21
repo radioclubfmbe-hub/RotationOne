@@ -1,0 +1,64 @@
+<Window x:Class="RotationOne.ServerConsole.UserManagementWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Rotation One Server - Gebruikersbeheer" Width="1050" Height="720"
+        WindowStartupLocation="CenterOwner" Background="#08111F" Foreground="White">
+    <Grid Margin="18">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="1.1*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
+            <TextBlock Text="CENTRALE SERVERGEBRUIKERS" FontSize="22" FontWeight="Bold"/>
+            <TextBlock x:Name="UsersPathText" Foreground="#9FB0C8" TextWrapping="Wrap" Margin="0,4,0,5"/>
+            <TextBlock Text="Dit zijn de accounts waarmee Rotation One-clients en de webomgeving aanmelden. De gegevens staan centraal in ServerData\users.json." Foreground="#A9C8E8" TextWrapping="Wrap" Margin="0,0,0,12"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,12,0">
+            <DockPanel Margin="0,0,0,6">
+                <Button DockPanel.Dock="Right" Content="Vernieuwen" Click="Refresh_Click" Padding="10,5"/>
+                <TextBlock Text="Gebruikers" FontWeight="Bold" FontSize="15" VerticalAlignment="Center"/>
+            </DockPanel>
+            <DataGrid x:Name="UsersGrid" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True" SelectionMode="Single"
+                      SelectionChanged="UsersGrid_SelectionChanged" Background="#0C1828" Foreground="White" RowBackground="#0C1828" AlternatingRowBackground="#10233A">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Gebruikersnaam" Binding="{Binding UserName}" Width="*"/>
+                    <DataGridTextColumn Header="Naam" Binding="{Binding DisplayName}" Width="*"/>
+                    <DataGridCheckBoxColumn Header="Actief" Binding="{Binding Enabled}" Width="70"/>
+                    <DataGridCheckBoxColumn Header="Admin" Binding="{Binding IsAdministrator}" Width="70"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <WrapPanel Margin="0,8,0,0">
+                <Button Content="Nieuwe gebruiker" Click="NewUser_Click" Padding="12,6" Margin="3"/>
+                <Button Content="Gebruiker verwijderen" Click="DeleteUser_Click" Padding="12,6" Margin="3"/>
+            </WrapPanel>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" Grid.Column="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="12,0,0,0">
+                <TextBlock Text="Gebruiker bewerken" FontWeight="Bold" FontSize="15"/>
+                <TextBlock Text="Gebruikersnaam" Margin="0,8,0,0"/><TextBox x:Name="UserNameEdit"/>
+                <TextBlock Text="Weergavenaam" Margin="0,8,0,0"/><TextBox x:Name="DisplayNameEdit"/>
+                <TextBlock Text="Nieuw wachtwoord" Margin="0,8,0,0"/>
+                <PasswordBox x:Name="PasswordEdit" Padding="8,6" Background="#0B1322" Foreground="White" BorderBrush="#34445F"/>
+                <TextBlock Text="Bij een bestaande gebruiker: leeg laten om het huidige wachtwoord te behouden." Foreground="#9FB0C8" FontSize="11"/>
+                <WrapPanel Margin="0,10,0,5">
+                    <CheckBox x:Name="UserEnabledCheck" Content="Account actief" IsChecked="True" Margin="0,0,18,0"/>
+                    <CheckBox x:Name="UserAdminCheck" Content="Administrator - alle rechten" Checked="AdminCheck_Changed" Unchecked="AdminCheck_Changed"/>
+                </WrapPanel>
+                <DockPanel Margin="0,8,0,4">
+                    <WrapPanel DockPanel.Dock="Right">
+                        <Button Content="Alles" Click="SelectAllPermissions_Click" Margin="3" Padding="8,3"/>
+                        <Button Content="Geen" Click="ClearPermissions_Click" Margin="3" Padding="8,3"/>
+                    </WrapPanel>
+                    <TextBlock Text="Toegankelijke onderdelen" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                </DockPanel>
+                <ListBox x:Name="PermissionsList" SelectionMode="Multiple" Height="260" Background="#0C1828" Foreground="White"/>
+                <Button Content="Gebruiker opslaan" Click="SaveUser_Click" Padding="16,8" Margin="0,12,0,0" HorizontalAlignment="Left"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Grid.ColumnSpan="2" Background="#101C2F" BorderBrush="#2D4362" BorderThickness="1" CornerRadius="8" Padding="10" Margin="0,14,0,0">
+            <TextBlock x:Name="StatusText" Text="Klaar." TextWrapping="Wrap"/>
+        </Border>
+    </Grid>
+</Window>

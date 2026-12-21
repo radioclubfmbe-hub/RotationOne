@@ -1,0 +1,45 @@
+ROTATION ONE 1.4.61 – SNELTEST HITLIJST HOOKS
+
+1. NUMMERJINGLE PAIRING
+- Open LIJSTEN en selecteer een lijst met nummerjinglemap.
+- Plan enkele posities, bv. #5 t/m #1.
+- Verwacht exact:
+  Nummer 5 -> song #5
+  Nummer 4 -> song #4
+  ...
+- Er mag geen nummerjingle NA zijn eigen song staan.
+- Exporteer dezelfde playlist naar mAirList; de export-integriteitscontrole moet dezelfde volgorde behouden/herstellen.
+
+2. BULK HOOKS
+- DATABASE: selecteer minstens 3 muzieksongs.
+- Open Bulk editor.
+- Zet Hook max. op 10.
+- Klik `Auto hooks + MP3 exporteren`.
+- Verwacht Hook In/Out op iedere geldige song, MMD-sync en MP3-bestanden in <exportroot>\hooks.
+
+3. HANDMATIG HOOK VERPLAATSEN
+- Selecteer één song en open Afgemix/cuepunten.
+- Versleep Hook In of Hook Out.
+- De oude hook-MP3-status moet ongeldig worden.
+- Klik `Hook MP3` of `Auto Hook + MP3` om de clip opnieuw te renderen.
+
+4. HOOKOVERZICHT PER LIJST
+- LIJSTEN: zet `Hookoverzichten voor deze lijst gebruiken` aan.
+- Trigger = 10, aantal = 10, richting = Afgelopen, max = 10 sec.
+- Laat `Voor elke hook opnieuw de nummerjingle afspelen` aan.
+- Kies eventueel een kort effect uit de bibliotheek.
+- Klik `Auto hooks + MP3 voor hele lijst`.
+- Plan de lijst over periode.
+- Vóór #10 verwacht:
+  Nummer 20 -> Hook #20 -> effect
+  Nummer 19 -> Hook #19 -> effect
+  ...
+  Nummer 11 -> Hook #11
+  Nummer 10 -> volledige song #10
+- Advertising mag nooit midden in deze groep terechtkomen.
+
+5. MAIRLIST
+- Open de geëxporteerde uur-TPI.
+- Hookclips moeten als F-regels naar bestanden in export\hooks wijzen.
+- In mAirList moeten de hookclips als Jingle/File-items in dezelfde volgorde binnenkomen.
+- Controleer bij een originele song de MMD: HookIn/HookOut moeten als CueData aanwezig zijn.

@@ -1,0 +1,248 @@
+Rotation One 1.5.41 — Planning Priority / Auto Retry
+STATIC VALIDATION
+Date: 2026-09-01
+
+Checks: 239 | PASS: 239 | FAIL: 0
+Input source SHA-256: C04E099FBBE13D57D24D478041647538F5CEC73EF314439558A917B5B929FE43
+
+IMPORTANT: deze Linux-omgeving bevat geen Windows .NET 8 WPF SDK/Inno Setup. Dit is bron-/structuurvalidatie; CONTROLEER_BUILD_EERST.cmd en MAAK_RELEASE_SETUP.cmd op Windows blijven de definitieve compile/publish/installertest.
+
+PASS | required RotationOne.sln
+PASS | required RotationOne.csproj
+PASS | required Build/Build-Release-Setup.ps1
+PASS | required MAAK_RELEASE_SETUP.cmd
+PASS | required RotationOne.Server/RotationOne.Server.csproj
+PASS | required RotationOne.Server/Program.cs
+PASS | required RotationOne.Server/ServerPlanningQueue1516.cs
+PASS | required RotationOne.Server/PlayoutIntegration1520.cs
+PASS | required RotationOne.Server/WebPlaylistStore1516.cs
+PASS | required Models/ServerPlanningModels1516.cs
+PASS | required MainWindow.ServerPlanning1516.cs
+PASS | required MainWindow.Performance193.cs
+PASS | required CHANGELOG_1.5.41.md
+PASS | required ROTATION_ONE_VLACORA_API_1.5.41.md
+PASS | required SOURCE_UPDATE_README_1.5.41.txt
+PASS | xml HistoryAuditWindow.xaml
+PASS | xml AuditTextWindow.xaml
+PASS | json SERVERCONFIG_1.5.10_EXAMPLE.json
+PASS | xml UserEditorWindow.xaml
+PASS | xml LoginWindow.xaml
+PASS | xml RotationOne.csproj
+PASS | xml UpdateWindow1536.xaml
+PASS | xml SongPlaysWindow.xaml
+PASS | xml ServerMediaStorageWindow1506.xaml
+PASS | xml App.xaml
+PASS | xml LocalProfileWindow1510.xaml
+PASS | xml BulkSongEditorWindow.xaml
+PASS | xml MainWindow.xaml
+PASS | xml VoiceTrack/VoiceTrackRecorderWindow1538.xaml
+PASS | xml RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | xml RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS | xml RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS | xml RotationOne.ServerConsole/App.xaml
+PASS | xml RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml
+PASS | xml RotationOne.ServerConsole/MainWindow.xaml
+PASS | json RotationOne.Server/serverconfig.json
+PASS | xml RotationOne.Server/RotationOne.Server.csproj
+PASS | version 1.5.41 RotationOne.csproj
+PASS | version 1.5.41 RotationOne.Server/RotationOne.Server.csproj
+PASS | version 1.5.41 RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | active version 1.5.41 MAAK_RELEASE_SETUP.cmd
+PASS | active version 1.5.41 Build/Build-Release-Setup.ps1
+PASS | active version 1.5.41 Installer/RotationOne.Full.iss
+PASS | active version 1.5.41 Installer/RotationOne.ClientUpdate.iss
+PASS | active version 1.5.41 Installer/RotationOne.ServerUpdate.iss
+PASS | active version 1.5.41 MainWindow.xaml
+PASS | active version 1.5.41 RotationOne.ServerConsole/MainWindow.xaml
+PASS | sln project RotationOne.csproj
+PASS | sln project RotationOne.Server/RotationOne.Server.csproj
+PASS | sln project RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | csharp delimiters MainWindow.Remote1505.cs | state=code braces=17/17 paren=67/67 bracket=0/0
+PASS | csharp delimiters MainWindow.Performance193.cs | state=code braces=24/24 paren=96/96 bracket=5/5
+PASS | csharp delimiters AuditTextWindow.xaml.cs | state=code braces=2/2 paren=4/4 bracket=0/0
+PASS | csharp delimiters MainWindow.MultiStation156.cs | state=code braces=32/32 paren=136/136 bracket=4/4
+PASS | csharp delimiters App.xaml.cs | state=code braces=52/52 paren=106/106 bracket=2/2
+PASS | csharp delimiters UserEditorWindow.xaml.cs | state=code braces=10/10 paren=28/28 bracket=1/1
+PASS | csharp delimiters MainWindow.ExportPaths168.cs | state=code braces=29/29 paren=111/111 bracket=0/0
+PASS | csharp delimiters MainWindow.AdvancedPlanning.cs | state=code braces=158/158 paren=909/909 bracket=25/25
+PASS | csharp delimiters MainWindow.HourRange192.cs | state=code braces=26/26 paren=131/131 bracket=6/6
+PASS | csharp delimiters MainWindow.RealtimeCue143.cs | state=code braces=59/59 paren=300/300 bracket=6/6
+PASS | csharp delimiters MainWindow.PlannerFallback189.cs | state=code braces=9/9 paren=54/54 bracket=2/2
+PASS | csharp delimiters MainWindow.MmdSync142.cs | state=code braces=60/60 paren=241/241 bracket=2/2
+PASS | csharp delimiters MainWindow.LocalProfile1510.cs | state=code braces=10/10 paren=18/18 bracket=0/0
+PASS | csharp delimiters MainWindow.HookSettings174.cs | state=code braces=14/14 paren=55/55 bracket=0/0
+PASS | csharp delimiters MainWindow.Ui184.cs | state=code braces=45/45 paren=226/226 bracket=3/3
+PASS | csharp delimiters MainWindow.WeeklyChartHistory157.cs | state=code braces=21/21 paren=92/92 bracket=1/1
+PASS | csharp delimiters LoginWindow.xaml.cs | state=code braces=22/22 paren=48/48 bracket=0/0
+PASS | csharp delimiters MainWindow.HookStability1501.cs | state=code braces=74/74 paren=154/154 bracket=1/1
+PASS | csharp delimiters MainWindow.VirtualLibrary169.cs | state=code braces=83/83 paren=317/317 bracket=27/27
+PASS | csharp delimiters MainWindow.RuleUx185.cs | state=code braces=113/113 paren=469/469 bracket=14/14
+PASS | csharp delimiters MainWindow.ServerMedia1506.cs | state=code braces=7/7 paren=13/13 bracket=0/0
+PASS | csharp delimiters MainWindow.PlaylistCoverage196.cs | state=code braces=25/25 paren=67/67 bracket=1/1
+PASS | csharp delimiters MainWindow.RuleStations170.cs | state=code braces=76/76 paren=337/337 bracket=5/5
+PASS | csharp delimiters MainWindow.DatabaseWindows195.cs | state=code braces=17/17 paren=68/68 bracket=1/1
+PASS | csharp delimiters MainWindow.FastSession1515.cs | state=code braces=25/25 paren=112/112 bracket=0/0
+PASS | csharp delimiters MainWindow.Workspaces175.cs | state=code braces=66/66 paren=177/177 bracket=1/1
+PASS | csharp delimiters MainWindow.RemoteOperations1507.cs | state=code braces=37/37 paren=130/130 bracket=2/2
+PASS | csharp delimiters MainWindow.RemoteFastSync1529.cs | state=code braces=59/59 paren=141/141 bracket=0/0
+PASS | csharp delimiters MainWindow.UnfilledPositions188.cs | state=code braces=53/53 paren=234/234 bracket=4/4
+PASS | csharp delimiters SongPlaysWindow.xaml.cs | state=code braces=8/8 paren=9/9 bracket=0/0
+PASS | csharp delimiters MainWindow.StorageSettings1503.cs | state=code braces=44/44 paren=198/198 bracket=0/0
+PASS | csharp delimiters MainWindow.SeasonPlanning182.cs | state=code braces=56/56 paren=340/340 bracket=4/4
+PASS | csharp delimiters DatabaseFolderWindow195.cs | state=code braces=78/78 paren=247/247 bracket=0/0
+PASS | csharp delimiters MainWindow.BassDiagnostics198.cs | state=code braces=10/10 paren=51/51 bracket=1/1
+PASS | csharp delimiters MainWindow.ExternalItems1504.cs | state=code braces=126/126 paren=553/553 bracket=6/6
+PASS | csharp delimiters MainWindow.Settings175.cs | state=code braces=18/18 paren=40/40 bracket=0/0
+PASS | csharp delimiters BulkSongEditorWindow.xaml.cs | state=code braces=80/80 paren=160/160 bracket=3/3
+PASS | csharp delimiters MainWindow.JingleFolderBrowser1458.cs | state=code braces=30/30 paren=150/150 bracket=0/0
+PASS | csharp delimiters UpdateWindow1536.xaml.cs | state=code braces=29/29 paren=55/55 bracket=0/0
+PASS | csharp delimiters MainWindow.Audit186.cs | state=code braces=97/97 paren=729/729 bracket=7/7
+PASS | csharp delimiters ServerMediaStorageWindow1506.xaml.cs | state=code braces=41/41 paren=132/132 bracket=6/6
+PASS | csharp delimiters GlobalUsings.cs | state=code braces=0/0 paren=0/0 bracket=0/0
+PASS | csharp delimiters MainWindow.Loudness155.cs | state=code braces=24/24 paren=88/88 bracket=0/0
+PASS | csharp delimiters MainWindow.HookLibrary167.cs | state=code braces=59/59 paren=246/246 bracket=5/5
+PASS | csharp delimiters LocalProfileWindow1510.xaml.cs | state=code braces=15/15 paren=39/39 bracket=6/6
+PASS | csharp delimiters MainWindow.VoiceTrack1538.cs | state=code braces=16/16 paren=67/67 bracket=1/1
+PASS | csharp delimiters MainWindow.RuleRuntime186.cs | state=code braces=74/74 paren=502/502 bracket=15/15
+PASS | csharp delimiters MainWindow.xaml.cs | state=code braces=2299/2299 paren=10526/10526 bracket=315/315
+PASS | csharp delimiters MainWindow.AutoRepair190.cs | state=code braces=38/38 paren=164/164 bracket=4/4
+PASS | csharp delimiters MainWindow.ComingUpHooks171.cs | state=code braces=23/23 paren=130/130 bracket=6/6
+PASS | csharp delimiters HistoryAuditWindow.xaml.cs | state=code braces=10/10 paren=4/4 bracket=0/0
+PASS | csharp delimiters MainWindow.ServerClientConcurrency1533.cs | state=code braces=12/12 paren=26/26 bracket=0/0
+PASS | csharp delimiters MainWindow.ServerQueue1516.cs | state=code braces=32/32 paren=99/99 bracket=4/4
+PASS | csharp delimiters MainWindow.ServerPlanning1516.cs | state=code braces=54/54 paren=158/158 bracket=3/3
+PASS | csharp delimiters MainWindow.RankingLibrary1433.cs | state=code braces=81/81 paren=471/471 bracket=7/7
+PASS | csharp delimiters MainWindow.ChartNumberJingles1437.cs | state=code braces=25/25 paren=103/103 bracket=4/4
+PASS | csharp delimiters MainWindow.Hooks161.cs | state=code braces=123/123 paren=602/602 bracket=7/7
+PASS | csharp delimiters VoiceTrack/VoiceTrackRecorderWindow1538.xaml.cs | state=code braces=50/50 paren=115/115 bracket=2/2
+PASS | csharp delimiters RotationOne.ServerConsole/App.xaml.cs | state=code braces=1/1 paren=0/0 bracket=0/0
+PASS | csharp delimiters RotationOne.ServerConsole/MainWindow.xaml.cs | state=code braces=69/69 paren=191/191 bracket=39/39
+PASS | csharp delimiters RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml.cs | state=code braces=61/61 paren=175/175 bracket=32/32
+PASS | csharp delimiters RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml.cs | state=code braces=71/71 paren=358/358 bracket=27/27
+PASS | csharp delimiters RotationOne.ServerConsole/UserManagementWindow.xaml.cs | state=code braces=37/37 paren=128/128 bracket=2/2
+PASS | csharp delimiters RotationOne.Server/UpdateDistribution1536.cs | state=code braces=84/84 paren=159/159 bracket=3/3
+PASS | csharp delimiters RotationOne.Server/FastPlaylistOverlay1529.cs | state=code braces=107/107 paren=142/142 bracket=20/20
+PASS | csharp delimiters RotationOne.Server/PlayoutIntegration1520.cs | state=code braces=184/184 paren=497/497 bracket=20/20
+PASS | csharp delimiters RotationOne.Server/WebPlaylistStore1516.cs | state=code braces=372/372 paren=1199/1199 bracket=225/225
+PASS | csharp delimiters RotationOne.Server/HubCatalogApi1540.cs | state=code braces=211/211 paren=611/611 bracket=70/70
+PASS | csharp delimiters RotationOne.Server/Program.cs | state=code braces=591/591 paren=2171/2171 bracket=89/89
+PASS | csharp delimiters RotationOne.Server/ServerPlanningQueue1516.cs | state=code braces=157/157 paren=329/329 bracket=9/9
+PASS | csharp delimiters Services/MultitrackPreviewEngine.cs | state=code braces=93/93 paren=273/273 bracket=16/16
+PASS | csharp delimiters Services/ArtistIdentityService.cs | state=code braces=10/10 paren=80/80 bracket=11/11
+PASS | csharp delimiters Services/ClientUpdateService1536.cs | state=code braces=49/49 paren=127/127 bracket=1/1
+PASS | csharp delimiters Services/ExportFileNameService.cs | state=code braces=10/10 paren=63/63 bracket=1/1
+PASS | csharp delimiters Services/TrafficSyncService.cs | state=code braces=22/22 paren=67/67 bracket=4/4
+PASS | csharp delimiters Services/HookIsolationWorker1502.cs | state=code braces=61/61 paren=115/115 bracket=4/4
+PASS | csharp delimiters Services/SchedulingEngine.cs | state=code braces=22/22 paren=90/90 bracket=2/2
+PASS | csharp delimiters Services/BassMultitrackPreviewEngine197.cs | state=code braces=42/42 paren=189/189 bracket=1/1
+PASS | csharp delimiters Services/AudioPayloadFingerprintService.cs | state=code braces=12/12 paren=66/66 bracket=15/15
+PASS | csharp delimiters Services/UserStore.cs | state=code braces=13/13 paren=43/43 bracket=1/1
+PASS | csharp delimiters Services/MusicBrainzLookupService.cs | state=code braces=27/27 paren=171/171 bracket=2/2
+PASS | csharp delimiters Services/MultitrackPreviewEngine197.cs | state=code braces=16/16 paren=25/25 bracket=0/0
+PASS | csharp delimiters Services/ServerClientMode1516.cs | state=code braces=24/24 paren=56/56 bracket=8/8
+PASS | csharp delimiters Services/RemoteClientService1505.cs | state=code braces=248/248 paren=851/851 bracket=6/6
+PASS | csharp delimiters Services/DemoDataService.cs | state=code braces=13/13 paren=35/35 bracket=1/1
+PASS | csharp delimiters Services/HookAudioService.cs | state=code braces=31/31 paren=145/145 bracket=10/10
+PASS | csharp delimiters Services/TpiImporter.cs | state=code braces=24/24 paren=97/97 bracket=4/4
+PASS | csharp delimiters Services/MairListMmdService.cs | state=code braces=55/55 paren=359/359 bracket=5/5
+PASS | csharp delimiters Services/MldbInspector.cs | state=code braces=164/164 paren=1065/1065 bracket=53/53
+PASS | csharp delimiters Services/LastFmLookupService.cs | state=code braces=31/31 paren=183/183 bracket=0/0
+PASS | csharp delimiters Services/RemoteFastSync1529.cs | state=code braces=93/93 paren=220/220 bracket=0/0
+PASS | csharp delimiters Services/BassBeatAnalysisService197.cs | state=code braces=9/9 paren=44/44 bracket=1/1
+PASS | csharp delimiters Services/LocalProfileService1510.cs | state=code braces=36/36 paren=59/59 bracket=2/2
+PASS | csharp delimiters Services/BassAudioPlayer197.cs | state=code braces=23/23 paren=73/73 bracket=0/0
+PASS | csharp delimiters Services/BassNative197.cs | state=code braces=24/24 paren=127/127 bracket=48/48
+PASS | csharp delimiters Services/ProjectStore.cs | state=code braces=4/4 paren=9/9 bracket=0/0
+PASS | csharp delimiters Services/EbuR128LoudnessService.cs | state=code braces=50/50 paren=175/175 bracket=36/36
+PASS | csharp delimiters Services/RankingExcelImporter.cs | state=code braces=14/14 paren=99/99 bracket=2/2
+PASS | csharp delimiters Services/MediaTagSyncService.cs | state=code braces=16/16 paren=61/61 bracket=4/4
+PASS | csharp delimiters Services/DiscogsLookupService.cs | state=code braces=23/23 paren=77/77 bracket=4/4
+PASS | csharp delimiters Services/HookJobRuntime1501.cs | state=code braces=11/11 paren=20/20 bracket=0/0
+PASS | csharp delimiters Services/SpotifyLookupService.cs | state=code braces=24/24 paren=142/142 bracket=7/7
+PASS | csharp delimiters Models/RankedListEntry.cs | state=code braces=28/28 paren=10/10 bracket=0/0
+PASS | csharp delimiters Models/JinglePlanningProfile.cs | state=code braces=17/17 paren=22/22 bracket=0/0
+PASS | csharp delimiters Models/MusicBlockTemplate.cs | state=code braces=19/19 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/PlayOccurrence.cs | state=code braces=6/6 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/TothProfile.cs | state=code braces=20/20 paren=26/26 bracket=0/0
+PASS | csharp delimiters Models/UserAccount.cs | state=code braces=8/8 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/MixMarkerRow.cs | state=code braces=4/4 paren=3/3 bracket=0/0
+PASS | csharp delimiters Models/Song.cs | state=code braces=124/124 paren=183/183 bracket=10/10
+PASS | csharp delimiters Models/PlanningIssue.cs | state=code braces=6/6 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/RankedList.cs | state=code braces=27/27 paren=3/3 bracket=0/0
+PASS | csharp delimiters Models/SchedulerProject.cs | state=code braces=8/8 paren=7/7 bracket=0/0
+PASS | csharp delimiters Models/PathMapping.cs | state=code braces=5/5 paren=0/0 bracket=0/0
+PASS | csharp delimiters Models/HourBlock.cs | state=code braces=10/10 paren=5/5 bracket=0/0
+PASS | csharp delimiters Models/TemplateReferenceChoice.cs | state=code braces=6/6 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/CueMarker.cs | state=code braces=4/4 paren=3/3 bracket=0/0
+PASS | csharp delimiters Models/ServerPlanningModels1516.cs | state=code braces=122/122 paren=7/7 bracket=0/0
+PASS | csharp delimiters Models/StationSongProfile.cs | state=code braces=23/23 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/ReportMetric.cs | state=code braces=6/6 paren=0/0 bracket=0/0
+PASS | csharp delimiters Models/UserIssueReport.cs | state=code braces=18/18 paren=4/4 bracket=0/0
+PASS | csharp delimiters Models/SchedulerRule.cs | state=code braces=35/35 paren=67/67 bracket=1/1
+PASS | csharp delimiters Models/AdvancedPlanningModels.cs | state=code braces=62/62 paren=6/6 bracket=0/0
+PASS | csharp delimiters Models/PlaylistItem.cs | state=code braces=60/60 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/RuleKindChoice.cs | state=code braces=0/0 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/ClockTemplate.cs | state=code braces=15/15 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/ServerMediaModels1506.cs | state=code braces=33/33 paren=4/4 bracket=0/0
+PASS | csharp delimiters Models/TemplateAssignment.cs | state=code braces=11/11 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/Station.cs | state=code braces=16/16 paren=1/1 bracket=0/0
+PASS | csharp delimiters Models/TuneOfWeekProfile.cs | state=code braces=18/18 paren=27/27 bracket=0/0
+PASS | csharp delimiters Models/StationProfileRow.cs | state=code braces=8/8 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/SeasonPlanningProfile.cs | state=code braces=16/16 paren=4/4 bracket=3/3
+PASS | csharp delimiters Models/ExternalItemProfile1504.cs | state=code braces=52/52 paren=8/8 bracket=7/7
+PASS | csharp delimiters Models/VisualTemplateAssignment.cs | state=code braces=14/14 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/RuleTreeItem.cs | state=code braces=11/11 paren=4/4 bracket=0/0
+PASS | csharp delimiters Models/MixSnapshot.cs | state=code braces=11/11 paren=0/0 bracket=0/0
+PASS | csharp delimiters Models/ProjectSettings.cs | state=code braces=94/94 paren=6/6 bracket=0/0
+PASS | csharp delimiters Models/SpotifyTrackInfo.cs | state=code braces=20/20 paren=2/2 bracket=0/0
+PASS | csharp delimiters Models/TemplateDefinition.cs | state=code braces=25/25 paren=3/3 bracket=0/0
+PASS | csharp delimiters Models/HourTemplateModel.cs | state=code braces=26/26 paren=19/19 bracket=0/0
+PASS | csharp delimiters Models/FolderInfo.cs | state=code braces=12/12 paren=1/1 bracket=0/0
+PASS | retry status
+PASS | retry count
+PASS | retry next utc
+PASS | publish local retry
+PASS | exponential retry
+PASS | retry cap config
+PASS | planning temp lock
+PASS | priority lease 5s
+PASS | planner above normal
+PASS | daily planner log
+PASS | exact failure stage
+PASS | cancel retrywait
+PASS | no old generic Fail method
+PASS | schedule deferred during planning
+PASS | schedule returns 503
+PASS | retry after header
+PASS | planning priority endpoint
+PASS | capability planning priority
+PASS | project state priority
+PASS | web retrywait visualization
+PASS | web exact error stage
+PASS | async serialized schedule gate
+PASS | async schedule method
+PASS | revision carries planning priority
+PASS | revision job id
+PASS | light coverage
+PASS | light control center
+PASS | planning no High process priority
+PASS | planning AboveNormal
+PASS | threadpool worker cap 64
+PASS | threadpool io cap 32
+PASS | server config DeferHeavyScheduleReadsDuringPlanning
+PASS | server config PlanningAutoRetryEnabled
+PASS | server config PlanningMaxAutomaticRetries
+PASS | server config PlanningRetryInitialSeconds
+PASS | server config PlanningRetryMaxSeconds
+PASS | client planning model AttemptCount
+PASS | client planning model RetryCount
+PASS | client planning model NextRetryUtc
+PASS | client planning model LastFailureStage
+PASS | client planning model LastAttemptProgressPercent
+PASS | serverconfig default DeferHeavyScheduleReadsDuringPlanning | True
+PASS | serverconfig default PlanningAutoRetryEnabled | True
+PASS | serverconfig default PlanningMaxAutomaticRetries | 0
+PASS | serverconfig default PlanningRetryInitialSeconds | 30
+PASS | serverconfig default PlanningRetryMaxSeconds | 300
+PASS | web dashboard javascript syntax
+PASS | input source sha256 | C04E099FBBE13D57D24D478041647538F5CEC73EF314439558A917B5B929FE43

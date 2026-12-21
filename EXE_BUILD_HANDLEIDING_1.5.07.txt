@@ -1,0 +1,35 @@
+ROTATION ONE 1.5.07 - EXE BUILD
+================================
+
+Gebruik bij voorkeur:
+  MAAK_BEIDE_EXE.cmd
+
+Dit maakt:
+  EXE_Publish\Client\RotationOne.exe
+  EXE_Publish\Server\RotationOne.Server.exe
+
+De builds zijn Windows x64 en SELF-CONTAINED.
+Op de doel-pc/server hoeft daardoor geen aparte .NET 8 Runtime te staan.
+
+BELANGRIJK
+----------
+Kopieer NIET alleen de .exe.
+
+CLIENT:
+Kopieer de volledige map EXE_Publish\Client.
+De client heeft onder andere bass.dll, bassmix.dll en bass_fx.dll nodig.
+
+SERVER:
+Kopieer de volledige map EXE_Publish\Server.
+De server gebruikt ook serverconfig.json en de Tools-map.
+
+SERVER EERSTE KEER:
+1. Kopieer EXE_Publish\Server naar bijvoorbeeld C:\Rotation One Server
+2. Start Tools\SETUP_ROTATION_ONE_SERVER.cmd als administrator
+3. Start Tools\START_ROTATION_ONE_SERVER.cmd
+4. Test met Tools\TEST_ROTATION_ONE_SERVER.cmd
+
+LOS BOUWEN:
+  MAAK_CLIENT_EXE.cmd  = alleen client
+  MAAK_SERVER_EXE.cmd  = alleen server
+  MAAK_BEIDE_EXE.cmd   = client + server

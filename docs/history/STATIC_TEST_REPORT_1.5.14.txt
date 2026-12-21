@@ -1,0 +1,61 @@
+STATIC TEST REPORT - ROTATION ONE 1.5.14
+
+Total checks: 55
+PASS: 55
+FAIL: 0
+
+PASS - exists RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS - exists RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml.cs
+PASS - exists RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS - exists RotationOne.ServerConsole/UserManagementWindow.xaml.cs
+PASS - exists MAAK_ALLEEN_CONSOLE_EXE.cmd
+PASS - exists CHANGELOG_1.5.14.md
+PASS - exists HANDLEIDING_SERVER_CLIENT_1.5.14.md
+PASS - XAML parse RotationOne.ServerConsole/MainWindow.xaml
+PASS - XAML parse RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS - XAML parse RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS - XAML parse RotationOne.ServerConsole/App.xaml
+PASS - handlers UserManagementWindow.xaml
+PASS - handlers ProjectMappingAssistantWindow.xaml
+PASS - handlers MainWindow.xaml
+PASS - handlers App.xaml
+PASS - VMP Songs read
+PASS - VMP LocalFolders read
+PASS - FileName read
+PASS - ServerFileName read
+PASS - root pair inference
+PASS - recursive IsUnder
+PASS - existing mappings preserved
+PASS - AllowedAudioRoots extended
+PASS - automatic folder name matching
+PASS - folder picker
+PASS - atomic config save
+PASS - Json resolver config
+PASS - main mapping button
+PASS - user management button
+PASS - central users.json
+PASS - PBKDF2
+PASS - 120k iterations
+PASS - SHA256
+PASS - create user
+PASS - password change
+PASS - delete user
+PASS - last admin protection
+PASS - permissions list full
+PASS - atomic users save
+PASS - Json resolver users
+PASS - version 1.5.14 RotationOne.csproj
+PASS - version 1.5.14 RotationOne.Server/RotationOne.Server.csproj
+PASS - version 1.5.14 RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS - console-only builder invokes console
+PASS - all builder client
+PASS - all builder server
+PASS - all builder console
+PASS - all builder verifies console
+PASS - port 5500 preserved
+PASS - web port 5501 preserved
+PASS - project path preserved
+PASS - audio roots preserved
+PASS - brace balance MainWindow.xaml.cs
+PASS - brace balance ProjectMappingAssistantWindow.xaml.cs
+PASS - brace balance UserManagementWindow.xaml.cs

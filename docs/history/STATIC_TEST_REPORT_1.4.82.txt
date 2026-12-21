@@ -1,0 +1,37 @@
+Rotation One 1.4.82 – STATIC TEST REPORT
+
+Resultaat: 30/30 checks geslaagd.
+
+01. PASS  Alle XAML-bestanden zijn geldige XML — 6 bestanden
+02. PASS  Geen dubbele x:Name in MainWindow — 482 controls
+03. PASS  Alle XAML-eventhandlers bestaan — 357 handlers; ontbrekend: []
+04. PASS  Projectversie 1.4.82
+05. PASS  Venstertitel 1.4.82
+06. PASS  UI control SeasonPlanningTab
+07. PASS  UI control SeasonProfilesList
+08. PASS  UI control SeasonSourceTypeBox
+09. PASS  UI control SeasonEffectModeBox
+10. PASS  UI control SeasonPreviewText
+11. PASS  Season model RepeatsYearly
+12. PASS  Season model FadeInDays
+13. PASS  Season model FadeOutDays
+14. PASS  Season model SourceType
+15. PASS  Season model SourceValue
+16. PASS  Season model EffectMode
+17. PASS  Season model StrengthPercent
+18. PASS  Season model MaximumPerHour
+19. PASS  Season model MinimumSeparationMinutes
+20. PASS  Harde seizoenslaag gekoppeld aan planner
+21. PASS  Seizoensscore gekoppeld aan planner
+22. PASS  Plannerdiagnose bevat seizoensblokkeringen
+23. PASS  SeasonProfiles aanwezig in SaveModel
+24. PASS  SeasonProfiles worden opgeslagen
+25. PASS  SeasonProfiles worden geladen
+26. PASS  Oude projecten krijgen lege seasons fallback
+27. PASS  Global save commit huidige seizoen
+28. PASS  Station rename migreert seizoenen
+29. PASS  TPI/MMD exportcode blijft aanwezig
+30. PASS  C# structurele haakjes/stringcontrole — 81 .cs files; fouten: []
+
+Beperking:
+Deze Linux-container bevat geen Windows/.NET WPF SDK, dus een echte dotnet build/publish kan hier niet worden uitgevoerd. De bron is statisch gecontroleerd op XAML, handlers, versie, persistence, plannerintegratie en C#-structuur.

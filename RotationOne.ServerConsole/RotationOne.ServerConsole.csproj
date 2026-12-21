@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RotationOne.ServerConsole</AssemblyName><RootNamespace>RotationOne.ServerConsole</RootNamespace><Version>1.5.47</Version><FileVersion>1.5.47</FileVersion><AssemblyVersion>1.5.47</AssemblyVersion>
+  </PropertyGroup>
+</Project>

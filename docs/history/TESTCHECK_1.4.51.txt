@@ -1,0 +1,23 @@
+ROTATION ONE 1.4.51 – COMPLETE PROJECT SAVE TEST
+
+1. Open een bestaand .vmp-project.
+2. Wijzig ZONDER eerst de lokale opslaanknop te gebruiken:
+   - een uurtemplatecel;
+   - een muziekblokpositie;
+   - een cel in het toewijzingsrooster;
+   - een Rules & Separation-regel;
+   - een Jingle Planning-profiel;
+   - een TOTH-profiel;
+   - een Tune of the Week-profiel;
+   - indien van toepassing een hitlijstinstelling;
+   - een DJ/presentatortekst.
+3. Klik bovenaan op 'Alles opslaan'.
+4. Controleer dat geen Save As-venster verschijnt wanneer het project al een pad heeft.
+5. Sluit Rotation One en open exact hetzelfde project opnieuw.
+6. Controleer dat alle wijzigingen uit stap 2 nog aanwezig zijn.
+7. Controleer naast het project de map Backups en het rolling backupbestand.
+8. Controleer dat de statusregel na opslaan aantallen templates/rooster/regels/lijsten toont.
+
+Extra mAirList-script/template-test:
+- Importeer een mAirList-template met ImportedItems/ImportedPositions.
+- Sla project op, sluit, open opnieuw en controleer dat de geïmporteerde detailitems nog bestaan.

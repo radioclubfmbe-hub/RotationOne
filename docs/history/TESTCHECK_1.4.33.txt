@@ -1,0 +1,46 @@
+Rotation One 1.4.33 – Weekly List Library
+Snelle testcheck voor Visual Studio
+
+1. Oud project openen
+   - Open een bestaand .vmp uit 1.4.32.
+   - Controleer dat bestaande lijsten nog zichtbaar zijn.
+   - Selecteer een eerder gekoppelde lijstregel. De link hoort automatisch naar stabiele songkenmerken gemigreerd te worden.
+
+2. Bibliotheek in LIJSTEN
+   - Open LIJSTEN.
+   - Kies links/midden een lijstpositie.
+   - Kies rechts dezelfde database-mapstructuur als in DATABASE.
+   - Dubbelklik een song of sleep hem op de lijstpositie.
+   - Zowel mAirList-items als Rotation One-only songs (negatieve Local-ID) moeten bruikbaar zijn.
+
+3. Database herladen
+   - Noteer een Rotation One-only song uit een lokale map.
+   - Klik Database herladen en lees de .mldb opnieuw in.
+   - De Rotation One-only song en lokale map moeten blijven bestaan.
+   - De hitlijstlink hoort na het herladen opnieuw gevonden te worden op stabiele kenmerken, niet op het technische ID.
+
+4. Weeklijst via uurtemplate
+   - Maak/gebruik een uurtemplate met Lijstpositie, bijvoorbeeld Versuz 50 #50, #49, ...
+   - Maak Versuz 50 week 33/2026 en koppel de posities.
+   - Plan een datum in ISO-week 33: de template moet exact week 33 gebruiken.
+   - Bestaat de editie nog niet of is een positie niet gekoppeld, dan blijft een zichtbare 03:30-placeholder staan; er wordt geen oude week gebruikt.
+
+5. Volgende week
+   - Gebruik Volgende week kopiëren om week 34 te maken.
+   - Wijzig/koppel de nieuwe posities.
+   - Plan een datum in week 34. Dezelfde uurtemplate moet automatisch week 34 gebruiken.
+
+6. Reeds geplande playlist verversen
+   - Plan de playlist eerst met placeholders of met een eerdere koppeling.
+   - Werk daarna de weeklijst af.
+   - Gebruik LIJSTEN > Ververs geplande week, of rechtsklik in de playlist > Alle lijstposities van deze week opnieuw inladen.
+   - Alleen muzieksongs/lijstposities moeten vervangen worden. Nummerjingles, reclame, TOTH, nieuws en DJ-tekst blijven staan.
+
+7. Export
+   - Exporteer een weeklijst met zowel een echte mAirList-song als een Rotation One-only song.
+   - mAirList-song: actuele mAirList database-ID mag technisch als I-regel worden gebruikt.
+   - Rotation One-only song: audiobestand wordt via F/bestandspad uitgevoerd.
+   - Voor hitlijstposities wordt vóór export opnieuw via de actuele weekeditie en stabiele link naar de song gekeken.
+
+Opmerking
+Deze bronversie is in de ChatGPT-omgeving statisch gecontroleerd op geldige XAML, dubbele x:Name's, ontbrekende XAML-eventhandlers en delimiterbalans. In deze omgeving is geen .NET 8 SDK aanwezig, dus de uiteindelijke Visual Studio compile/run-test moet lokaal gebeuren.

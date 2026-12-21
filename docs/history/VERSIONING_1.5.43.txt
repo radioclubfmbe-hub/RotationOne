@@ -1,0 +1,14 @@
+ROTATION ONE 1.5.43 – VERSIONING
+================================
+
+Projectversies:
+- RotationOne.csproj = 1.5.43
+- RotationOne.Server/RotationOne.Server.csproj = 1.5.43
+- RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.43
+
+Releasekarakter:
+- client-side songexport bovenop 1.5.42;
+- remote audio wordt via de bestaande geauthenticeerde server-audioroute naar het lokale toestel gestreamd;
+- geen projectformaatwijziging;
+- planner/checkpoints/rules uit 1.5.42 blijven ongewijzigd;
+- Playout One companion blijft 0.11.21+.

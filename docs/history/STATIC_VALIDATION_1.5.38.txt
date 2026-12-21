@@ -1,0 +1,22 @@
+﻿Rotation One 1.5.38 – static validation
+
+Doel: additieve ingebouwde Voice Track Recorder zonder bestaande planner/API/mixeditorcode te vervangen.
+
+Controles:
+- VoiceTrackRecorderWindow1538 is een nieuwe geïsoleerde WPF window.
+- MainWindow.VoiceTrack1538.cs is een nieuw partial MainWindow-bestand.
+- Bestaand PlaylistItem-model is niet gewijzigd voor de recorder.
+- Bestaande PlaylistItemSave DTO is niet gewijzigd voor de recorder.
+- Bestaande NAudio PackageReference 2.2.1 wordt hergebruikt.
+- Bestaande RemoteClientService1505.UploadAudioFileAsync wordt hergebruikt voor server-client sessies.
+- Bestaande ReflowManualHour wordt hergebruikt bij invoegen.
+- Bestaande MarkProjectDirty1515 wordt gebruikt voor normale autosave/remote fast sync.
+- API-keybeheer 1.5.37 blijft onaangeroerd behalve normale versie-identificatie naar 1.5.38.
+
+Beperking validatieomgeving:
+- Geen .NET SDK aanwezig in de uitvoeromgeving; daarom kon geen dotnet build/publish worden uitgevoerd.
+Installer-hotfix:
+- Ontbrekende Installer/BOOTSTRAP_1.5.38.txt toegevoegd.
+- RotationOne.Full.iss gebruikt nu BOOTSTRAP_{#AppVersion}.txt.
+- Release-builder maakt voortaan automatisch een bootstrapbestand als dat voor een nieuwe versie ontbreekt.
+- Geen Rotation One runtime-, planner-, API-, audio- of VoiceTrack-logica gewijzigd door deze hotfix.

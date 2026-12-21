@@ -1,0 +1,25 @@
+ROTATION ONE 1.4.73 – STATIC TEST REPORT
+
+Uitgevoerd in de buildomgeving zonder .NET SDK:
+- 6 XAML-bestanden XML-geparsed: OK
+- 74 C#-bestanden delimiter/string/comment-structuur gecontroleerd: OK
+- 402 XAML-eventkoppelingen gecontroleerd op bestaande C# handlers: 0 ontbrekend
+- Nieuwe hook-seguecode gecontroleerd:
+  * centrale ResolveStartNextSeconds helper aanwezig
+  * Start Next vóór Hook Fade
+  * Fade Out fallback op Hook Fade
+  * Fade End op Hook Out/Cue Out
+  * hitlijst-hooks gebruiken dezelfde helper
+  * Coming Up-hooks gebruiken dezelfde helper
+  * export hersynchroniseert hook-MMD vlak vóór TPI/MLP-publicatie
+  * backwards-compatible source-song lookup via __<id>_HOOK.mp3
+- versievelden 1.4.73 gecontroleerd
+
+Niet mogelijk in deze Linux-container:
+- echte .NET 8 WPF build/publish (dotnet SDK niet geïnstalleerd)
+
+Voer daarom op Windows nog uit:
+cd /d C:\RotationOne
+dotnet restore
+dotnet build -c Release
+dotnet publish -c Release -r win-x64 --self-contained true

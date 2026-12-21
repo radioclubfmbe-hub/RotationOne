@@ -1,0 +1,79 @@
+Rotation One 1.5.16 STATIC TEST REPORT
+Resultaat: 74/74 PASS
+
+LET OP: in deze Linux-container is geen .NET 8 SDK/WPF compiler aanwezig. Dit zijn structurele/statische checks; de echte Windows dotnet publish blijft de definitieve compiletest.
+
+PASS | bestand RotationOne.csproj
+PASS | bestand RotationOne.Server/RotationOne.Server.csproj
+PASS | bestand RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | bestand RotationOne.Server/Program.cs
+PASS | bestand RotationOne.Server/ServerPlanningQueue1516.cs
+PASS | bestand RotationOne.Server/WebPlaylistStore1516.cs
+PASS | bestand Models/ServerPlanningModels1516.cs
+PASS | bestand MainWindow.ServerQueue1516.cs
+PASS | bestand Services/ServerClientMode1516.cs
+PASS | bestand MAAK_ALLE_EXE.cmd
+PASS | bestand MAAK_SERVER_CLIENT_EXE.cmd
+PASS | bestand CHANGELOG_1.5.16.md
+PASS | bestand HANDLEIDING_SERVER_CLIENT_1.5.16.md
+PASS | XML RotationOne.csproj | XML geldig
+PASS | XML RotationOne.Server/RotationOne.Server.csproj | XML geldig
+PASS | XML RotationOne.ServerConsole/RotationOne.ServerConsole.csproj | XML geldig
+PASS | XAML MainWindow.xaml | XAML XML geldig
+PASS | XAML RotationOne.ServerConsole/MainWindow.xaml | XAML XML geldig
+PASS | XAML RotationOne.ServerConsole/UserManagementWindow.xaml | XAML XML geldig
+PASS | XAML RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml | XAML XML geldig
+PASS | server versie Version>1.5.16
+PASS | client versie Version>1.5.16
+PASS | server versie AssemblyVersion>1.5.16
+PASS | client versie AssemblyVersion>1.5.16
+PASS | server versie FileVersion>1.5.16
+PASS | client versie FileVersion>1.5.16
+PASS | web endpoint /web/api/playlists/stations
+PASS | web endpoint /web/api/playlists/hour
+PASS | web endpoint /web/api/library/search
+PASS | web endpoint /web/api/playlists/edit
+PASS | web endpoint /web/api/playlists/history
+PASS | web endpoint /web/api/planning/jobs
+PASS | web edit case "move"
+PASS | web edit case "delete"
+PASS | web edit case "note"
+PASS | web edit case "mix"
+PASS | web edit case "insert"
+PASS | web edit case "hournote"
+PASS | web veiligheid BaseRevision
+PASS | web veiligheid HasConflict
+PASS | web veiligheid CreateBackup()
+PASS | web veiligheid AtomicSave(root)
+PASS | web veiligheid web-playlist-history.jsonl
+PASS | web veiligheid web-hour-notes.json
+PASS | web UI Playlists
+PASS | web UI Beperkte Web Mix Editor
+PASS | web UI dragFrom
+PASS | web UI DJ-notitie
+PASS | web UI Uurnotitie
+PASS | web UI Item toevoegen uit centrale bibliotheek
+PASS | web UI Wijzigingshistoriek
+PASS | serverplanning QueueServerPlanning1516Async("Hour"
+PASS | serverplanning QueueServerPlanning1516Async("Day"
+PASS | serverplanning QueueServerPlanning1516Async("Period"
+PASS | serverplanning Range
+PASS | serverplanning MultiStation
+PASS | remote valt niet terug naar zware planning
+PASS | server queue start ServerClient worker
+PASS | ServerClient detectie
+PASS | Server Client build
+PASS | Server Client Console knop
+PASS | vast nieuws MP3 label
+PASS | nieuws gebruikt vaste file
+PASS | remote serverbron geblokkeerd
+PASS | remote afsluiten geen projectsave
+PASS | lokale profielsave blokkeert afsluiten niet
+PASS | delimiter RotationOne.Server/Program.cs | (0, 0, 0, 'code')
+PASS | delimiter RotationOne.Server/WebPlaylistStore1516.cs | (0, 0, 0, 'code')
+PASS | delimiter RotationOne.Server/ServerPlanningQueue1516.cs | (0, 0, 0, 'code')
+PASS | delimiter MainWindow.ServerQueue1516.cs | (0, 0, 0, 'code')
+PASS | delimiter Services/ServerClientMode1516.cs | (0, 0, 0, 'code')
+PASS | server WebPlaylistStore default compile
+PASS | client sluit servercode uit
+PASS | client sluit consolecode uit

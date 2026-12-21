@@ -1,0 +1,26 @@
+﻿ROTATION ONE 1.5.47 UPDATE-INSTRUCTIES
+
+Deze UPDATE is bedoeld voor een bestaande 1.5.46 broninstallatie.
+
+BELANGRIJK - BEHOUD BESTAANDE DATA
+- overschrijf GEEN .vmp-projecten;
+- overschrijf GEEN muziek, databases, licenties, gebruikers of stationdata;
+- overschrijf je bestaande RotationOne.Server/serverconfig.json NIET met een standaardbestand.
+
+Nieuwe serverinstelling
+`ParallelPlanningStations` heeft standaard waarde 2 en bereik 1..4. Als de property nog niet in je bestaande serverconfig.json staat, gebruikt 1.5.47 automatisch 2 en schrijft de server dit bij een normale config-save weg.
+
+Aanbevolen veilige waarden:
+- 1 = stations na elkaar;
+- 2 = standaard en aanbevolen;
+- 3/4 = alleen op een ruime server met voldoende RAM/CPU.
+
+De planner gebruikt bovendien een memory guard en kan automatisch minder workers kiezen dan ingesteld wanneer de projectsnapshot groot is. De per-worker CPU-cap respecteert ook de bestaande projectinstelling MaxCpuCores en verhoogt die nooit.
+
+Na bronupdate op Windows:
+1. CONTROLEER_BUILD_EERST.cmd
+2. MAAK_RELEASE_SETUP.cmd
+3. update eerst RotationOne.Server + ServerClient met dezelfde 1.5.47-release;
+4. daarna gewone clients updaten.
+
+Geen Windows/.NET-build is in de Linux-werkomgeving uitgevoerd; STATIC_VALIDATION_1.5.47.txt is uitsluitend bronvalidatie.

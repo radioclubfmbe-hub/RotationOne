@@ -1,0 +1,731 @@
+Rotation One 1.5.44 static validation
+PASS 725/725
+FAIL 0
+
+NOTE: dit is bron/static validation; geen Windows .NET/WPF/Inno compile.
+
+PASS RotationOne.csproj: Version 1.5.44
+PASS RotationOne.csproj: FileVersion 1.5.44
+PASS RotationOne.csproj: AssemblyVersion 1.5.44
+PASS RotationOne.Server/RotationOne.Server.csproj: Version 1.5.44
+PASS RotationOne.Server/RotationOne.Server.csproj: FileVersion 1.5.44
+PASS RotationOne.Server/RotationOne.Server.csproj: AssemblyVersion 1.5.44
+PASS RotationOne.ServerConsole/RotationOne.ServerConsole.csproj: Version 1.5.44
+PASS RotationOne.ServerConsole/RotationOne.ServerConsole.csproj: FileVersion 1.5.44
+PASS RotationOne.ServerConsole/RotationOne.ServerConsole.csproj: AssemblyVersion 1.5.44
+PASS Installer/RotationOne.Full.iss: installer default 1.5.44
+PASS Installer/RotationOne.ClientUpdate.iss: installer default 1.5.44
+PASS Installer/RotationOne.ServerUpdate.iss: installer default 1.5.44
+PASS XML parse UserEditorWindow.xaml
+PASS XML parse HistoryAuditWindow.xaml
+PASS XML parse App.xaml
+PASS XML parse SongPlaysWindow.xaml
+PASS XML parse LoginWindow.xaml
+PASS XML parse ServerMediaStorageWindow1506.xaml
+PASS XML parse BulkSongEditorWindow.xaml
+PASS XML parse LocalProfileWindow1510.xaml
+PASS XML parse AuditTextWindow.xaml
+PASS XML parse MainWindow.xaml
+PASS XML parse UpdateWindow1536.xaml
+PASS XML parse VoiceTrack/VoiceTrackRecorderWindow1538.xaml
+PASS XML parse RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS XML parse RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml
+PASS XML parse RotationOne.ServerConsole/App.xaml
+PASS XML parse RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS XML parse RotationOne.ServerConsole/MainWindow.xaml
+PASS XML parse RotationOne.csproj
+PASS XML parse RotationOne.Server/RotationOne.Server.csproj
+PASS XML parse RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS JSON parse release-manifest.json
+PASS JSON parse SERVERCONFIG_1.5.10_EXAMPLE.json
+PASS JSON parse RotationOne.Server/serverconfig.json
+PASS XAML handler UserEditorWindow.xaml::Checked=AdminCheck_Changed :: handler not found
+PASS XAML handler UserEditorWindow.xaml::Unchecked=AdminCheck_Changed :: handler not found
+PASS XAML handler UserEditorWindow.xaml::Click=Cancel_Click :: handler not found
+PASS XAML handler UserEditorWindow.xaml::Click=Save_Click :: handler not found
+PASS XAML handler HistoryAuditWindow.xaml::Click=Close_Click :: handler not found
+PASS XAML handler SongPlaysWindow.xaml::Click=Close_Click :: handler not found
+PASS XAML handler LoginWindow.xaml::Checked=UseServerCheck_Changed :: handler not found
+PASS XAML handler LoginWindow.xaml::Unchecked=UseServerCheck_Changed :: handler not found
+PASS XAML handler LoginWindow.xaml::Click=TestServer_Click :: handler not found
+PASS XAML handler LoginWindow.xaml::Click=Login_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=AddAudioRoot_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=RemoveAudioRoot_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=AddMapping_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=RemoveMapping_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=ReloadConfig_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=SaveConfig_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=RebuildIndex_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=RunMediaCheck_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=ShowMissingOnly_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=ShowAll_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=ExportMissing_Click :: handler not found
+PASS XAML handler ServerMediaStorageWindow1506.xaml::Click=Close_Click :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Checked=FolderActionToggle_Changed :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Unchecked=FolderActionToggle_Changed :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::TextChanged=FolderSearchBox_TextChanged :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Click=ClearFolderSelection_Click :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Click=ExportHooks_Click :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Click=Cancel_Click :: handler not found
+PASS XAML handler BulkSongEditorWindow.xaml::Click=Apply_Click :: handler not found
+PASS XAML handler LocalProfileWindow1510.xaml::Click=ChooseDatabase_Click :: handler not found
+PASS XAML handler LocalProfileWindow1510.xaml::Click=ChooseCache_Click :: handler not found
+PASS XAML handler LocalProfileWindow1510.xaml::Click=OpenProfileFolder_Click :: handler not found
+PASS XAML handler LocalProfileWindow1510.xaml::Click=Cancel_Click :: handler not found
+PASS XAML handler LocalProfileWindow1510.xaml::Click=Save_Click :: handler not found
+PASS XAML handler AuditTextWindow.xaml::Click=Close_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Closing=MainWindow_Closing :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=StationBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanningToday_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveProject_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LoadProject_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MainNavigation184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=DatabaseSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::DragOver=FolderTree_DragOver :: handler not found
+PASS XAML handler MainWindow.xaml::Drop=FolderTree_Drop :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenCurrentDatabaseFolderWindow195_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DatabasePreviewToggle195_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=StopSelectedSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenCurrentDatabaseFolderWindow195_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadDatabase_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseDatabaseFile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddLocalFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BulkAddSongs_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportSelectedSongsToFolder1543_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BulkEditSongs_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LookupSelectedSongInfo_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ShowSelectedSongPlays_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UndoBulkEditSongs_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ToggleSelectedSongsActive_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReadSelectedDuration_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeSelectedLoudness_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ShowHooksDatabase_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AutoHookAndExportSelected_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportHookMp3ForCurrentFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddLocalSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=DatabaseSongsGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::PreviewMouseMove=DatabaseSongsGrid_PreviewMouseMove :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DatabasePreviewToggle195_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenCurrentDatabaseFolderWindow195_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MoveSelectedSongsToTreeFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddSelectedSongsToTreeFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportSelectedSongsToFolder1543_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BulkEditSongs_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeSelectedLoudness_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AutoHookAndExportSelected_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ToggleSelectedSongsActive_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=ItemTypeEdit_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=SongEditor_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeSelectedLoudness_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LookupSelectedSongInfo_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LookupSpotify_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=SpotifyResultsBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplySpotifyResult_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LookupSelectedSongInfo_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveItemPlanningRules_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookAnalyzeSelectedLibrary_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookRenderSelectedLibrary_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookPlayRendered_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookStopRendered_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookOpenCueEditor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ShowHooksDatabase_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BackfillHookMmdLibrary_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookOpenExportFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SizeChanged=HookPreviewCanvas_SizeChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookSetMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookSetMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HookSetMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaySelectedSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PauseSelectedSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=StopSelectedSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LocateSelectedSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWaveform_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeSelectedLoudness_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RunAutoCueForSelection_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenAutoCueSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbWaveformZoomOut_Click :: handler not found
+PASS XAML handler MainWindow.xaml::ValueChanged=DbWaveformZoomSlider_ValueChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbWaveformZoomIn_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbWaveformCenterCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbWaveformZoomAll_Click :: handler not found
+PASS XAML handler MainWindow.xaml::PreviewMouseWheel=DbWaveformScroller_PreviewMouseWheel :: handler not found
+PASS XAML handler MainWindow.xaml::SizeChanged=DbWaveformScroller_SizeChanged :: handler not found
+PASS XAML handler MainWindow.xaml::MouseMove=WaveformCanvas_MouseMove :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AutoHookSelected_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportHookMp3Selected_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbCuePointButton_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbSetSelectedMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DbGoToSelectedMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CreateDefaultMarkers_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddCueMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteCueMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveSelectedSongMmd_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshSelectedSongEditorial_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshPlaylistCoverage196_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenPlaylistCoverageStation196_Click :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=PlaylistCoverageGrid196_MouseDoubleClick :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BuildDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanWholeDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteCurrentDayPlaylists_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteSelectedHourRange192_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanSelectedHourRange192_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BuildPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReplanPeriodErrors190_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanMultipleStations_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeletePeriodPlaylists_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyPlaylistVersionsQuick_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HoursGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=GenerateSelectedMusicBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanSelectedHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistMoveUp_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistMoveDown_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistLock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistDelete_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReplanSelectedError_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=PlaylistGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistPlaySong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSongDatabase_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSelectionInMix_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistRecordVoiceTrack1538_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistWhenSongPlayed_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistWhenArtistPlayed_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistWhenCategoryPlayed_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistWhyChosen_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistEffectiveRules_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistRejectedAlternatives_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadSelectedWeeklyListPosition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSelectionInMix_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSelectionMaximized_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenWholeHourInMix_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=MixHourBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixPreviousTransition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixNextTransition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixInsertJingle_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixSetSweeper_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixClearSweeper_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=MixPlaylistGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixShowWholeHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenMixEditorWindow_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixZoomOut_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixZoomIn_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixZoomAll_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviewMixTransition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviewMixFromCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PauseMixPreview_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=StopMixPreview_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixUndo_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixRedo_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixSetSweepers_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixClearSweeper_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SizeChanged=MixTimelineCanvas_SizeChanged :: handler not found
+PASS XAML handler MainWindow.xaml::MouseMove=MixTimelineCanvas_MouseMove :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixAddMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixSetMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixApplyMarkerTime_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixPreviousMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixNextMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixDeleteMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixAutoSuggest_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyMixTransition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveMixAsTransition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixSetMarkerAtCursor_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixClearMarker_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MixImportSongMarkers_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=MixMarkersGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistRecordVoiceTrack1538_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=DjHourBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=DjPlaylistGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistRecordVoiceTrack1538_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadSelectedWeeklyListPosition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadWeeklyListPositionsForWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSelectionInMix_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenSelectionMaximized_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlaylistOpenWholeHourInMix_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=DjSongSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjClearSearch_Click :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=DjSongResults_MouseDoubleClick :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjAddBefore_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjAddAfter_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjAddAtEnd_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjRemovePlaylistItem_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjSaveText_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjCopyTextToNext_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DjExportScript_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ImportRankingExcel_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BeginNewWeeklyChart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CloneWeeklyChart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ValidateWeeklyChart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RecalculateWeeklyChartHistory_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteRankingList_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CancelRankingImport_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RankingListsList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RematchRanking_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RankingSortBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=RankingSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RankingEntriesGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::DragOver=RankingEntriesGrid_DragOver :: handler not found
+PASS XAML handler MainWindow.xaml::Drop=RankingEntriesGrid_Drop :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=RankingFolderSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=RankingFolderSongsList_MouseDoubleClick :: handler not found
+PASS XAML handler MainWindow.xaml::PreviewMouseMove=RankingFolderSongsList_PreviewMouseMove :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LinkRankingFolderSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=RankingCandidateSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SearchRankingCandidates_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=LinkRankingCandidate_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UnlinkRankingEntry_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddAudioAndLinkRanking_Click :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=RankingCandidatesList_MouseDoubleClick :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SearchRankingSpotify_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyRankingSpotify_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=ChartPresetBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviousChartWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=NextChartWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyChartWeekToCalendar_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UseSelectedRankingFolderForNumberJingles_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveNumberJingleFolderForList_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CheckNumberJingles_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CreateWeeklyChart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveWeeklyChartSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MoveChartEntryUp_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MoveChartEntryDown_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanWeeklyChart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshActiveChartPlannedWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UseSelectedRankingSongAsHookEffect_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ClearHookEffect_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveHookOverviewSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=GenerateHooksForActiveList_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviewHookOverview_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRankingSelectionToHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRankingAllToHour_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PlanRankingPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshRankingPlannedPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenFirstRankingDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddSeasonProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DuplicateSeasonProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteSeasonProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=SeasonProfilesList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UseSelectedDatabaseFolderForSeason_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveSeasonProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=SeasonPreviewStationBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviewSeasonPlanning_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddTothProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddLastMinuteToth_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteTothProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=TothProfilesList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=TothReferenceSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyTothReference_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveTothProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=InsertTothNow_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddJingleProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteJingleProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=JingleProfilesList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=JingleStationBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BindJingleProfileToCurrentStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=JingleModeBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=JingleFolderSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=JingleFolderSongsList_MouseDoubleClick :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddJingleFolderSelection_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddWholeJingleFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UseJingleFolderRandom_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyJingleReference_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddSelectedJingleFoldersToDaypart_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=JingleReferenceSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RemoveSelectedJingleReferences_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ClearSelectedJingleReferences_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveJingleProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddTuneProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteTuneProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=TuneProfilesList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=TuneSongSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyTuneSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=TuneJingleSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyTuneJingle_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveTuneProfile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourTemplate_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DuplicateHourTemplate_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveHourTemplate_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=HourTemplateSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourTemplatesList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=HourTemplateNameEdit_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=HourTemplateTargetMinutesEdit_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Checked=HourTemplateFillOptions_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Unchecked=HourTemplateFillOptions_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Checked=HourTemplateFillOptions_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Unchecked=HourTemplateFillOptions_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddHourElement_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HourElementUp_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HourElementDown_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=HourElementDelete_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourElementsGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourElementTypeBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourMusicSourceBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourReferenceBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourMusicBlockNumberBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=HourReferenceSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=HourReferenceResults_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyHourReference_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveHourHookListSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=GenerateHourHookListMp3s_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenHourHookListSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddNewsProfile1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRecordedShowProfile1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteExternalProfile1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=ExternalProfiles1504List_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=ExternalKind1504Box_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseExternalSourceFolder1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseExternalFallbackFile1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveExternalProfile1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=TestExternalSource1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddExternalDj1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteExternalDj1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveExternalDjs1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshExternalReadiness1504_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddMusicBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DuplicateMusicBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreviewMusicBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=MusicBlockSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=MusicBlocksList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=MusicBlockNameEdit_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=MusicTemplateBlockSelector_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddMusicPosition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteMusicPosition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MusicPositionUp_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MusicPositionDown_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveMusicBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddTransitionTemplate_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=AssignmentStationBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BuildAssignmentWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyMondayToWeekdays_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveAssignmentSchedule_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ImportAssignmentXml_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportAssignmentXml_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyHourTemplateToWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyMusicTemplateToWeek_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRuleGroup_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRuleTimeBlock_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRuleSubgroup_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DuplicateRuleGroup_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyRuleGroupToStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ResetRules_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RulesStationFilterBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveRuleGroupContext_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddRule_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=EditSelectedRule185_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=TestSelectedRule185_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteRule_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RulesGrid_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::MouseDoubleClick=RulesGrid_MouseDoubleClick185 :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=RuleCatalogSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RuleCatalogCategoryBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=RuleCatalogList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddCatalogRule_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RulesTestCurrent_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RulesAuditDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshReports_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeRotation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Loaded=ExposureAuditTab_Loaded :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeExposure_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureOpenSong_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureOpenCategory_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureShowHistory_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureShowReasons_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureTestRules_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposureFindNextPosition_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExposurePlanManual_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Loaded=UnfilledPositionsTab_Loaded :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AnalyzeUnfilledPositions_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReplanUnfilledPeriod190_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CancelUnfilledAnalysis189_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UnfilledShowCandidateAnalysis_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UnfilledOpenPlaylist_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UnfilledReplan_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=FindScheduleAlternatives_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyScheduleAlternative_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ScanConflicts_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AutoSolveConflicts_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshTurnoverDashboard_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CreatePlaylistVersion_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ComparePlaylistVersions_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApprovePlaylistVersion_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyPlanningPeriodToApproval_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApprovePlaylistPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=BackupFolderEdit_TextChanged1503 :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseBackupFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BackupProjectNow_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RestoreLatestBackup_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportMairList_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyPlanningPeriodToExport_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ExportMairListPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseAdvertFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UploadAdvertTpiToServer1507_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseRegionalFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=UploadRegionalTpiToServer1507_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseExportFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SyncTrafficPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SyncTraffic_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RemoveTrafficPeriod_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RemoveTrafficDay_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyAdvertPubIn_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=AdvertPubInSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyAdvertPubOut_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=AdvertPubOutSearchBox_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ClearAdvertPubImaging_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DuplicateStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=StationsList_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveStation_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseDatabaseFile_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReloadDatabase_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenDatabaseCacheFolder_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddPathMapping_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeletePathMapping_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyPathMappings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ReadSuspiciousDurations_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=TestPathMapping_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenServerMediaStorage1506_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=PerformanceModeBox_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyPerformanceSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyGlobalHookSettings174_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshAllHookMmd174_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveMetadataSyncSettings175_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SyncAllMetadataFiles175_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveWorkspaceSettings175_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyLoudnessNormalizationSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=PreGenerateWaveforms_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ClearWaveformCache_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveSongIntelligenceSettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveSpotifySettings_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveItemTypePlanningDefaults_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ResetImagingPlanningDefaults_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenProjectFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseProjectFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=MoveCurrentProject1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Checked=RollingBackupFollowProject1503_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Unchecked=RollingBackupFollowProject1503_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseRollingBackupFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenRollingBackupFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseAutomaticBackupFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenAutomaticBackupFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=AutomaticBackupFolder1503Edit_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseHookRecoveryFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ResetHookRecoveryFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenHookRecoveryFolder1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ApplyStorageSettings1503_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=AddUser_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=EditUser_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteUser_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChangeUserPassword_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=RefreshServerUsers1507_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=OpenLocalProfile1510_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CheckForUpdates1536_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=Logout_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=NewIssueReport184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=DeleteIssueReport184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=IssueFilter184_Changed :: handler not found
+PASS XAML handler MainWindow.xaml::TextChanged=IssueSearch184_TextChanged :: handler not found
+PASS XAML handler MainWindow.xaml::SelectionChanged=IssueReportsGrid184_SelectionChanged :: handler not found
+PASS XAML handler MainWindow.xaml::Click=ChooseIssueAttachment184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=SaveIssueReport184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=IssueMarkSeen184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=IssueMarkWorking184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=IssueMarkSolved184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CopyIssueDetails184_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=BassStatusButton198_Click :: handler not found
+PASS XAML handler MainWindow.xaml::Click=CancelPlanning_Click :: handler not found
+PASS XAML handler UpdateWindow1536.xaml::Click=Later_Click :: handler not found
+PASS XAML handler UpdateWindow1536.xaml::Click=Install_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=PreviousPreview_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=TransitionPreview_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=NextPreview_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::SelectionChanged=InputDeviceBox_SelectionChanged :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Record_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Stop_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Play_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Delete_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Cancel_Click :: handler not found
+PASS XAML handler VoiceTrack/VoiceTrackRecorderWindow1538.xaml::Click=Save_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml::Click=Analyze_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml::Click=ChooseServerFolder_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml::Click=AutoMatch_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml::Click=SaveMappings_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml::Click=Close_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::SelectionChanged=KeysGrid_SelectionChanged :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=CopySelectedKey_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=NewKey_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=RotateKey_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=ToggleKey_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=DeleteKey_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=AllPermissions_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=ReadOnlyPermissions_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=Save_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml::Click=Close_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=Refresh_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::SelectionChanged=UsersGrid_SelectionChanged :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=NewUser_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=DeleteUser_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Checked=AdminCheck_Changed :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Unchecked=AdminCheck_Changed :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=SelectAllPermissions_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=ClearPermissions_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/UserManagementWindow.xaml::Click=SaveUser_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=BrowseProject_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=BrowseServerDatabase_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=OpenProjectMappings_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=OpenUsers_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=OpenApiKeys_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Save_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Start_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Restart_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Stop_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Test_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=OpenWeb_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=OpenServerClient_Click :: handler not found
+PASS XAML handler RotationOne.ServerConsole/MainWindow.xaml::Click=Firewall_Click :: handler not found
+PASS AppVersion helper reads assembly
+PASS Main title uses AppVersion helper
+PASS Issue report uses current runtime version
+PASS MMD writes runtime version
+PASS Planning manifest writes runtime version
+PASS Server version read from assembly
+PASS Server header dynamic
+PASS Web dashboard receives dynamic version
+PASS No hardcoded 1.5.43 in active server strings
+PASS Releasebuilder reads project version
+PASS Releasebuilder rejects version mismatch
+PASS Get-Version helper present
+PASS MAAK_RELEASE_SETUP.cmd: dynamic project version
+PASS CONTROLEER_BUILD_EERST.cmd: dynamic project version
+PASS MAAK_CLIENT_EXE.cmd: dynamic project version
+PASS MAAK_SERVER_EXE.cmd: dynamic project version
+PASS MAAK_SERVER_CONSOLE_EXE.cmd: dynamic project version
+PASS MAAK_SERVER_CLIENT_EXE.cmd: dynamic project version
+PASS MAAK_ALLE_EXE.cmd: dynamic project version
+PASS Save format intentionally preserved at 1.5.29
+PASS MainWindow.xaml: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS MainWindow.Remote1505.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS MainWindow.Ui184.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS Models/UserIssueReport.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS MainWindow.AdvancedPlanning.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS Services/MairListMmdService.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS RotationOne.ServerConsole/MainWindow.xaml: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS RotationOne.ServerConsole/MainWindow.xaml.cs: no stale display 1.5.34/1.5.37/1.5.43/1.4.89
+PASS VoiceTrack Studio window title
+PASS VoiceTrack handler PreviousPreview_Click
+PASS VoiceTrack handler TransitionPreview_Click
+PASS VoiceTrack handler NextPreview_Click
+PASS VoiceTrack handler Record_Click
+PASS VoiceTrack handler Stop_Click
+PASS VoiceTrack handler Play_Click
+PASS VoiceTrack handler Delete_Click
+PASS VoiceTrack handler Save_Click
+PASS VoiceTrack handler Cancel_Click
+PASS VoiceTrack handler InputDeviceBox_SelectionChanged
+PASS VoiceTrack previous context control
+PASS VoiceTrack next context control
+PASS VoiceTrack transition preview
+PASS VoiceTrack microphone selector
+PASS VoiceTrack WAV 48k 16 mono
+PASS VoiceTrack playlist save gated by dialog
+PASS VoiceTrack DJ Studio button
+PASS VoiceTrack DJ context menu
+PASS VoiceTrack playlist context menu retained
+PASS VoiceTrack works from DJ and Playlist source
+PASS VoiceTrack previous/next audition resolver
+PASS VoiceTrack outgoing marker preference
+PASS VoiceTrack remote upload
+PASS VoiceTrack stored as direct playlist audio
+PASS VoiceTrack can auto-open Mix Editor
+PASS VoiceTrack Mix scope previous + VT + next
+PASS Direct Mix audio helper exists
+PASS Direct Mix supports SERVER remote audio
+PASS Direct Mix supports local server path
+PASS Direct waveform cache exists
+PASS Hour waveforms include items without SongId
+PASS Mix waveform stores direct item
+PASS DrawTrackWaveform uses direct-capable lookup
+PASS Multitrack preview resolves direct item audio
+PASS Multitrack no longer skips SongId-null items
+PASS VoiceTrack no separate exe dependency
+PASS Document exists CHANGELOG_1.5.44.md
+PASS Document exists VERSIONING_1.5.44.md
+PASS Document exists VOICETRACK_STUDIO_1.5.44.md
+PASS Main changelog starts 1.5.44
+PASS README starts 1.5.44
+PASS C# delimiter AppVersion1544.cs
+PASS C# delimiter MainWindow.FastSession1515.cs
+PASS C# delimiter MainWindow.ServerMedia1506.cs
+PASS C# delimiter MainWindow.Remote1505.cs
+PASS C# delimiter MainWindow.AdvancedPlanning.cs
+PASS C# delimiter MainWindow.Ui184.cs
+PASS C# delimiter MainWindow.xaml.cs
+PASS C# delimiter MainWindow.VoiceTrack1538.cs
+PASS C# delimiter MainWindow.MixDirectAudio1544.cs
+PASS C# delimiter RotationOne.Server/Program.cs
+PASS C# delimiter RotationOne.Server/ServerPlanningQueue1516.cs
+PASS C# delimiter Models/UserIssueReport.cs
+PASS C# delimiter VoiceTrack/VoiceTrackRecorderWindow1538.xaml.cs
+PASS C# delimiter RotationOne.ServerConsole/MainWindow.xaml.cs
+PASS C# delimiter Services/MusicBrainzLookupService.cs
+PASS C# delimiter Services/DiscogsLookupService.cs
+PASS C# delimiter Services/MairListMmdService.cs
+PASS C# delimiter Services/BassNative197.cs

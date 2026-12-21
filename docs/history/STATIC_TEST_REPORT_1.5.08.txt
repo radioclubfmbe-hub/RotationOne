@@ -1,0 +1,44 @@
+ROTATION ONE 1.5.08 - STATIC BUILD FIX REPORT
+============================================================
+
+Totaal: 29 | PASS: 29 | FAIL: 0
+
+PASS  RotationOne.csproj XML geldig
+PASS  RotationOne.Server/RotationOne.Server.csproj XML geldig
+PASS  DefaultItemExcludes sluit volledige RotationOne.Server-subtree uit client
+PASS  Compile Remove sluit server C# expliciet uit client
+PASS  Client bevat versie 1.5.08
+PASS  Server csproj bevat versie 1.5.08
+PASS  Server runtime header 1.5.08
+PASS  TryAreaEither lokale user-copy
+PASS  Geen out-user lambda capture
+PASS  Server mappingklasse hernoemd
+PASS  Client mappingklasse blijft namespaced
+PASS  Geen WebApplication/HttpContext in clientbron
+PASS  MAAK_BEIDE_EXE.cmd: versie 1.5.08
+PASS  MAAK_BEIDE_EXE.cmd: ruimt obj op
+PASS  MAAK_CLIENT_EXE.cmd: versie 1.5.08
+PASS  MAAK_CLIENT_EXE.cmd: ruimt obj op
+PASS  MAAK_SERVER_EXE.cmd: versie 1.5.08
+PASS  MAAK_SERVER_EXE.cmd: ruimt obj op
+PASS  BUILD_AND_PUBLISH_ALL.cmd: versie 1.5.08
+PASS  BUILD_AND_PUBLISH_ALL.cmd: ruimt obj op
+PASS  MAAK_BEIDE bouwt client apart
+PASS  MAAK_BEIDE bouwt server apart
+PASS  MAAK_BEIDE self-contained client/server
+PASS  RotationOne.Server/Program.cs: raw brace-balans :: {=273 }=273
+PASS  ServerMediaStorageWindow1506.xaml.cs: raw brace-balans :: {=55 }=55
+PASS  MainWindow.RemoteOperations1507.cs: raw brace-balans :: {=68 }=68
+PASS  CHANGELOG_1.5.08.md aanwezig
+PASS  HANDLEIDING_SERVER_CLIENT_1.5.08.md aanwezig
+PASS  EXE_BUILD_HANDLEIDING_1.5.08.txt aanwezig
+
+Herstelde fouten uit Windows-buildlog:
+- WPF-client compileerde RotationOne.Server/Program.cs mee -> WebApplication/HttpContext errors.
+- ServerAudioPathMapping1506 bestond daardoor dubbel in dezelfde client-compilatie.
+- TryAreaEither gebruikte out-parameter user in lambda -> CS1628.
+- Buildscripts verwijderen nu oude bin/obj voordat restore/publish start.
+
+Buildopmerking:
+- Deze Linux-container heeft geen .NET SDK/WPF toolchain; een echte Windows compile is hier niet uitvoerbaar.
+- Gebruik op Windows MAAK_BEIDE_EXE.cmd. Die is de definitieve compile/publish-validatie.

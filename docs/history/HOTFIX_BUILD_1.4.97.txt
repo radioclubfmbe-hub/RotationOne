@@ -1,0 +1,8 @@
+Rotation One 1.4.97 - build hotfix
+Date: 2026-08-17
+
+Fixed:
+- DatabaseFolderWindow195.cs line 370: corrected TimeSpan format escaping from mm\:ss to mm\\:ss.
+- This resolves compiler error CS1009 (Unrecognized escape sequence).
+
+No planner, database, BASS, mixer, hook, playlist coverage, or save-format behavior was changed.

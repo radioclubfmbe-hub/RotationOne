@@ -1,0 +1,48 @@
+Rotation One 1.4.82 – testcheck Seizoensplanning
+
+1. Build
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Open het nieuwe tabblad SEIZOENSPLANNING.
+
+3. Maak een testprofiel:
+   Naam: Zomer test
+   Station: jouw actieve station
+   Jaarlijks herhalen: AAN
+   Vanaf: 15/05
+   Tot: 15/09
+   Bron: Map
+   Waarde: kies via 'Neem geselecteerde databasemap'
+   Effect: Boost in seizoen
+   Sterkte: 100
+   Max per uur: 0
+   Minimumafstand: 0
+
+4. Klik 'Seizoen opslaan'.
+   In het rechterpaneel 'Wat geldt er op deze datum?' kies je bv. 15/07.
+   Het profiel moet ACTIEF verschijnen en het aantal gematchte tracks tonen.
+   Kies bv. 15/11: het profiel mag niet actief zijn.
+
+5. Test 'Alleen in seizoen':
+   Dupliceer of wijzig een testmap naar 'Alleen in seizoen'.
+   Plan een dag buiten de ingestelde periode.
+   Songs uit die bron mogen niet worden gekozen.
+   Plan binnen de periode: songs zijn opnieuw geldig.
+
+6. Test max per uur / separation:
+   Max per uur = 2 -> plan een uur waarin die bron vaak voorkomt; maximaal 2 mogen door de seizoenslaag komen.
+   Minimumafstand = 15 -> twee gematchte songs mogen niet binnen 15 minuten van elkaar worden gepland.
+
+7. Test opbouw/afbouw:
+   Opbouw = 14 dagen en Boost = 100.
+   In de eerste dagen toont de preview een lagere intensiteit dan midden in het seizoen.
+
+8. Opslaan + opnieuw openen:
+   Sla het .vmp-project op, sluit Rotation One en open opnieuw.
+   Alle seizoensprofielen en instellingen moeten terug aanwezig zijn.
+
+9. Belangrijk:
+   1.4.82 voegt alleen de seizoensplanner toe. De bestaande TPI/MMD-workflow van 1.4.81 is verder niet gewijzigd.

@@ -1,0 +1,22 @@
+Third-party audio components used by Rotation One 1.4.97
+========================================================
+
+BASS
+Copyright (c) Un4seen Developments Ltd.
+Website: https://www.un4seen.com/
+BASS is distributed and used subject to the licence terms published by Un4seen Developments.
+
+BASSmix
+Copyright (c) Un4seen Developments Ltd.
+BASSmix is an add-on for BASS and is distributed subject to its own published terms.
+
+BASS_FX
+Copyright (c) JOBnik / Arthur Aminov.
+BASS_FX is used for optional BPM/beat analysis. Credit is included here as requested by the
+BASS_FX package documentation.
+
+Rotation One does not redistribute Bass.Net.dll in version 1.4.97. Native BASS APIs are called
+directly by Rotation One's own interop layer.
+
+Before commercial distribution or commercial use, the applicable BASS licensing terms should
+be checked with the rights holder.

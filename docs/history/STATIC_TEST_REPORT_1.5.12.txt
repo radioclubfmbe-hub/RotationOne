@@ -1,0 +1,24 @@
+STATIC TEST REPORT - Rotation One 1.5.12
+
+PASS - Console imports System.IO
+PASS - Console uses Path.
+PASS - Console uses File.
+PASS - Console uses Directory.
+PASS - Console uses FileNotFoundException
+PASS - Console version 1.5.12
+PASS - All builder verifies RotationOne.exe
+PASS - All builder verifies RotationOne.Server.exe
+PASS - All builder verifies RotationOne.ServerConsole.exe
+PASS - All builder publishes RotationOne.csproj
+PASS - All builder publishes RotationOne.Server\RotationOne.Server.csproj
+PASS - All builder publishes RotationOne.ServerConsole\RotationOne.ServerConsole.csproj
+PASS - API port retained 5500
+PASS - Web port retained 5501
+PASS - Config port 5500
+PASS - Config web port 5501
+PASS - Project path retained
+PASS - Console XAML parses
+
+Total checks: 18
+PASS: 18
+FAIL: 0

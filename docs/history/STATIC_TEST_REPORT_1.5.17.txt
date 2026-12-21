@@ -1,0 +1,17 @@
+Rotation One 1.5.17 - STATIC BUILD HARDENING REPORT
+==============================================================
+PASS checks: 1077
+FAIL checks: 0
+
+Critical regression checks:
+- Client planning request is no longer sealed: PASS
+- Server planning request is no longer sealed: PASS
+- XAML/CSProj XML parse: checked
+- XAML event handlers: checked
+- Nested Server/Console compile exclusions: checked
+- Complete build scripts include ServerClient: checked
+- MAAK_ALLE_EXE runs full dotnet build before publish: checked
+
+IMPORTANT: This environment has no .NET 8 / Windows WPF SDK, so this is not a real Roslyn/WPF build. The Windows PC build remains definitive.
+
+No static issues detected by this expanded check set.

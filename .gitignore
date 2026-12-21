@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish_out/
+Build/UpdatePackage/
+.DS_Store

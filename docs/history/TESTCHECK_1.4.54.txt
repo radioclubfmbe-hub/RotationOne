@@ -1,0 +1,38 @@
+ROTATION ONE 1.4.54 – TESTCHECK EXCLUSIEVE LIJSTUREN
+
+1. Open LIJSTEN > Lijst plannen over periode.
+2. Kies een Top 500 (of testlijst), bijvoorbeeld 10:00–18:00.
+3. Laat 'Exclusieve lijsturen' AAN.
+4. Laat 'TOTH / uur-ID behouden' AAN voor test A.
+5. Zet automatische reclame AAN met 20,30,40.
+6. De uren hoeven vooraf NIET gepland te zijn.
+7. Klik Plan lijst over periode.
+
+VERWACHT:
+- lijsturen worden rechtstreeks opgebouwd;
+- GEEN normale muziektemplate-items;
+- GEEN Tune of the Week-song;
+- GEEN Tune of the Week-jingle;
+- GEEN gewone jingleplanning;
+- wel nummerjingle + lijsttrack;
+- wel TOTH indien een geldig profiel bestaat en de TOTH-optie aan staat;
+- reclame B1/B2/B3 komt op veilige songgrenzen rond :20/:30/:40;
+- uren buiten het gekozen lijstvenster blijven ongewijzigd.
+
+TEST B:
+- Zet 'TOTH / uur-ID behouden' UIT en plan een andere testperiode.
+- Verwacht: ook geen TOTH; alleen directe lijstitems (+ reclame indien aangevinkt).
+
+TEST C – BESTAANDE PLAYLIST:
+- Maak eerst een normale playlist voor een geselecteerd lijstuur.
+- Plan daarna dezelfde periode met Exclusieve lijsturen AAN.
+- Rotation One moet eerst waarschuwen dat normale planning wordt vervangen.
+- Na bevestiging mogen Tune of the Week/gewone songs/jingles niet meer in dat lijstuur staan.
+- Een uur buiten het lijstvenster moet exact behouden blijven.
+
+TEST D – LATER KOPPELEN:
+- Plan minstens één niet-gekoppelde lijstpositie als placeholder.
+- Koppel de song later in LIJSTEN.
+- Klik Ververs geplande lijst.
+- De placeholder moet de echte song worden.
+- Het uur moet exclusief blijven en Tune of the Week mag niet terugkomen.

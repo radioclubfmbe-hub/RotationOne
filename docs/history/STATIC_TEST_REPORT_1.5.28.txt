@@ -1,0 +1,45 @@
+ROTATION ONE 1.5.28 - SAFE RESTORE STATIC TEST REPORT
+=====================================================
+
+Basis
+-----
+Deze release is rechtstreeks afgeleid van de door de gebruiker aangeleverde:
+RotationOne_v1.5.23_REMOTE_SAVE_HOTFIX_FULL_SOURCE(1).zip
+SHA-256 basis ZIP: 87e45826d40ef09153095608481c7fb91f2578a211f5724f596cf5f327bc7f6a
+
+Echt regressieproject
+---------------------
+Bestand: testttt22(2).vmp
+Grootte: 238579968 bytes
+Stations-sectie: 10 stations
+Namen:
+- Christmas
+- DANCETOP1000
+- DUMMY
+- OLD
+- PLanning SPOTS
+- Planning/JINGLES
+- SCHAAMTELOOS
+- VersuzHits
+- VersuzIbiza
+- hits
+
+Veilige wijzigingen t.o.v. 1.5.23
+---------------------------------
+1. Desktop projectload: File.ReadAllText + Deserialize(string) vervangen door dezelfde SaveModel-deserialisatie rechtstreeks vanaf FileStream.
+2. Lokale savevalidatie: geen tweede volledige SaveModel meer; lichte JSON-probe valideert het volledige document zonder grote arrays te materialiseren.
+3. Web station discovery: lichte DTO leest alleen stationnamen uit Stations en PlannedPlaylists.
+4. Web ReadProject: zelfde JsonObject-model als 1.5.23, maar JsonNode.Parse(Stream) i.p.v. eerst File.ReadAllText.
+5. Web atomic save: stream-serialize + lichte validatie; projectstructuur ongewijzigd.
+6. Server projectupload: bestaande 1.5.23 MaxUploadBytes/streaming upload behouden; validatie gebruikt lichte probe i.p.v. volledige JsonDocument-DOM.
+7. Server audioworteldetectie: alleen FileName/ServerFileName van Songs worden gematerialiseerd.
+8. Playout One API/SignalR contract niet gewijzigd.
+9. Experimentele delta-sync uit 1.5.24+ bewust NIET meegenomen.
+
+Controles in deze runtime
+-------------------------
+- Alle XAML/csproj XML-bestanden parseerden zonder XML-fout.
+- Vereiste solution/project/server/playout bestanden aanwezig.
+- Werkelijke Stations-array uit testproject kon worden uitgelezen: 10 stations.
+- .NET SDK is NIET aanwezig in deze Linux-runtime; daarom is hier geen echte dotnet compile uitgevoerd.
+  Gebruik op Windows BUILD_AND_PUBLISH_ALL.cmd; die voert restore + build uit vóór publish.

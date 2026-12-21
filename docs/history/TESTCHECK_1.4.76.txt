@@ -1,0 +1,9 @@
+Rotation One 1.4.76 - hook cue/loudness test
+
+1. Genereer of vernieuw 1 hook.
+2. Open de .mp3.mmd: CueData moet CueIn, HookIn, StartNext, HookFade, HookOut, CueOut bevatten. Voor hook-jingles geen FadeOut/FadeEnd.
+3. Controleer dat de MMD <Levels><Loudness> bevat en <Amplification> meestal een passende correctie bevat wanneer LUFS meetbaar is.
+4. Open de geëxporteerde .tpi: vlak vóór elke hook-F regel moet O/ImportTasks met MMD,Tags,NativeTags,Duration,Loudness,Normalize staan; erna O/ImportTasks/*.
+5. Importeer opnieuw in mAirList (oude playlistitem eerst verwijderen, zodat geen tijdelijke gecachte cuepoints blijven hangen).
+6. Cue Editor: Cue Out = einde van hookclip, Start Next = vóór Hook Fade; geen door AutoCue opnieuw berekende Fade Out.
+7. Luister: hook moet ongeveer op hetzelfde playoutniveau zitten als normale muziek/jingles volgens de mAirList normalize-config.

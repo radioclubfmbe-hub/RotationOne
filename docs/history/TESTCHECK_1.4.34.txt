@@ -1,0 +1,13 @@
+Rotation One 1.4.34 – Audio Locator
+
+SNELTEST
+1. Open een bestaand project.
+2. Selecteer in DATABASE een song waarvan audio niet meer opent.
+3. Ga naar Afgemix / cuepunten en klik Song localiseren…
+4. Kies het correcte MP3/WAV/FLAC/M4A/AAC/OGG/WMA-bestand.
+5. Controleer dat de waveform opnieuw laadt en Afspelen werkt.
+6. Sla het project op, sluit Rotation One, open opnieuw en controleer dezelfde song.
+7. Klik Database herladen en controleer opnieuw: de handmatige lokalisatie moet behouden blijven.
+8. Test eventueel AutoCue en Mix Editor met dezelfde song.
+
+Belangrijk: het originele mAirList-pad wordt niet aangepast; de handmatige locatie is een Rotation One-override.

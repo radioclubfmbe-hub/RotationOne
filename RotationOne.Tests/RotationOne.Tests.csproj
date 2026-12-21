@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Models\ClockTemplate.cs" Link="Shared\Models\ClockTemplate.cs" />
+    <Compile Include="..\Models\CueMarker.cs" Link="Shared\Models\CueMarker.cs" />
+    <Compile Include="..\Models\PlaylistItem.cs" Link="Shared\Models\PlaylistItem.cs" />
+    <Compile Include="..\Models\PlayOccurrence.cs" Link="Shared\Models\PlayOccurrence.cs" />
+    <Compile Include="..\Models\SchedulerRule.cs" Link="Shared\Models\SchedulerRule.cs" />
+    <Compile Include="..\Models\Song.cs" Link="Shared\Models\Song.cs" />
+    <Compile Include="..\Models\StationSongProfile.cs" Link="Shared\Models\StationSongProfile.cs" />
+    <Compile Include="..\Models\UserAccount.cs" Link="Shared\Models\UserAccount.cs" />
+    <Compile Include="..\Services\ArtistIdentityService.cs" Link="Shared\Services\ArtistIdentityService.cs" />
+    <Compile Include="..\Services\SchedulingEngine.cs" Link="Shared\Services\SchedulingEngine.cs" />
+    <Compile Include="..\Services\SelfUpdateService.cs" Link="Shared\Services\SelfUpdateService.cs" />
+    <Compile Include="..\Services\UserStore.cs" Link="Shared\Services\UserStore.cs" />
+  </ItemGroup>
+</Project>

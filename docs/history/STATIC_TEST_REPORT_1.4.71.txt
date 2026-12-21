@@ -1,0 +1,31 @@
+ROTATION ONE 1.4.71 – STATIC TEST REPORT
+========================================
+
+Uitgevoerd in de ChatGPT buildomgeving op 12/08/2026.
+
+Resultaat van de geautomatiseerde statische regressiecontrole:
+- 6 XAML-bestanden succesvol als XML geparsed.
+- x:Name-controle uitgevoerd; geen dubbele namen binnen een XAML-bestand gevonden.
+- MainWindow.xaml bevat 446 benoemde controls.
+- 415 gecontroleerde XAML event-bindings verwijzen naar een gevonden C# handler.
+- 74 C# bronbestanden gecontroleerd op gebalanceerde accolades, haakjes, strings en comments.
+- Nieuwe Coming Up-symbolen aanwezig en gekoppeld.
+- Coming up templateknop aanwezig.
+- HourTemplateElement bewaart ComingUpTarget en ComingUpMaxSeconds.
+- Coming up hook houdt SongId leeg voor externe TPI F-export.
+- Coming up hook zet StartNextOffsetSeconds op het hook-fadepunt.
+- Coming up hook erft LoudnessNormalizationGainDb/GainDb van de bronsong.
+- Hook companion MMD schrijft Start Next.
+- Hook companion MMD schrijft geen extra Fade Out/Fade End marker voor de fysiek uitgefade hookclip.
+- Hook companion MMD erft de loudness-normalisatiecorrectie van de bronsong.
+- Weekly-chart integratie gecontroleerd op de juiste actieve lijstreferentie.
+- Version, FileVersion, AssemblyVersion en SaveFormatVersion staan op 1.4.71.
+
+Totaal gerapporteerde gerichte checks: 32
+Statische fouten gevonden: 0
+
+Beperking:
+Deze omgeving bevat geen Windows .NET SDK/WPF toolchain. Daardoor kan hier geen echte
+`dotnet build`/WPF-runtime test worden uitgevoerd. Voer daarom de buildcommando's uit
+TESTCHECK_1.4.71.txt op de Windows-pc uit. De statische controle is een extra vangnet en
+geen vervanging voor de echte compiler.

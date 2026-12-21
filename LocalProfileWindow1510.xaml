@@ -1,0 +1,35 @@
+﻿<Window x:Class="VersuzMusicPlanner.LocalProfileWindow1510"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Lokale profielinstellingen – Rotation One" Width="820" Height="760" WindowStartupLocation="CenterOwner" Background="#08111F" Foreground="White">
+ <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="24">
+  <TextBlock Text="LOKAAL PROFIEL – ALLEEN DEZE PC" FontSize="24" FontWeight="Bold"/>
+  <TextBlock x:Name="ProfileInfoText" Foreground="#9FB0C8" Margin="0,4,0,16" TextWrapping="Wrap"/>
+  <Border Background="#10233A" BorderBrush="#2D5A86" BorderThickness="1" CornerRadius="9" Padding="12" Margin="0,0,0,18">
+   <TextBlock Text="Alles in dit venster blijft lokaal op deze computer. Het verandert GEEN centrale stations, regels, templates, playlists of Playout One-exportpaden." Foreground="#8BD3FF" TextWrapping="Wrap"/>
+  </Border>
+
+  <TextBlock Text="LOKALE mAirList-DATABASE" FontWeight="Bold" FontSize="16" Foreground="#FFD782"/>
+  <TextBlock Text="Deze pc mag zijn eigen .mldb gebruiken. Bij een remote client kun je ook kiezen om automatisch de mAirList-database van de Rotation One Server te gebruiken." Foreground="#B9C8D8" TextWrapping="Wrap" FontSize="11" Margin="0,3,0,5"/>
+  <DockPanel Margin="0,0,0,5"><Button DockPanel.Dock="Right" Content="Kies .mldb..." Width="110" Click="ChooseDatabase_Click"/><TextBox x:Name="LocalDatabaseEdit" Padding="8" Margin="0,0,8,0"/></DockPanel>
+  <CheckBox x:Name="UseServerDatabaseCheck" Content="Bij remote gebruik automatisch de mAirList-database van de server gebruiken" Margin="0,5"/>
+  <CheckBox x:Name="ReadOnlyDatabaseCheck" Content="mAirList-database op deze pc altijd alleen-lezen openen" Margin="0,5,0,14"/>
+
+  <TextBlock Text="LOKALE AUDIOPADEN OP DEZE PC" FontWeight="Bold" FontSize="16" Foreground="#8FE8B1"/>
+  <TextBlock Text="Formaat per regel: PAD IN mAirList => PAD OP DEZE PC. Eén hoofdmap geldt automatisch voor alle onderliggende mappen." Foreground="#B6DCC4" TextWrapping="Wrap" FontSize="11" Margin="0,3,0,5"/>
+  <TextBox x:Name="LocalMappingsEdit" Height="110" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" FontFamily="Consolas"/>
+
+  <TextBlock Text="CACHE &amp; SNELHEID" FontWeight="Bold" FontSize="16" Foreground="#9FD7FF" Margin="0,18,0,0"/>
+  <TextBlock Text="Lokale cachemap" FontWeight="SemiBold" Margin="0,7,0,0"/><DockPanel Margin="0,6,0,8"><Button DockPanel.Dock="Right" Content="Kies map..." Width="100" Click="ChooseCache_Click"/><TextBox x:Name="CacheRootEdit" Padding="8" Margin="0,0,8,0"/></DockPanel>
+  <TextBlock Text="Laat leeg voor de automatische gebruikers-/servercache in LocalAppData." Foreground="#9FB0C8" FontSize="11" Margin="0,0,0,6"/>
+  <CheckBox x:Name="FastRemoteOpenCheck" Content="Snelle remote herstart: ongewijzigde projectcache gebruiken en zware migraties overslaan" Margin="0,5"/>
+  <CheckBox x:Name="SaveOnlyChangedCheck" Content="Bij afsluiten alleen project opslaan als er werkelijk iets gewijzigd is" Margin="0,5,0,12"/>
+
+  <TextBlock Text="WEERGAVE OP DEZE PC" FontWeight="Bold" FontSize="16" Foreground="#B9A7FF"/>
+  <CheckBox x:Name="RememberWindowCheck" Content="Vensterpositie en grootte onthouden op deze pc" Margin="0,5"/>
+  <CheckBox x:Name="StartMaximizedCheck" Content="Hoofdvenster op deze pc standaard maximaliseren" Margin="0,5"/>
+  <CheckBox x:Name="PreferLocalAudioCheck" Content="Lokale audio gebruiken wanneer exact hetzelfde bestand lokaal bereikbaar is" Margin="0,5"/>
+  <CheckBox x:Name="UniversalPopoutCheck" Content="Paneel-popout op deze pc actief" Margin="0,5"/>
+  <CheckBox x:Name="DetachedMaxCheck" Content="Losgemaakte panelen op deze pc standaard maximaliseren" Margin="0,5,0,20"/>
+  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Profielmap openen" Click="OpenProfileFolder_Click" Margin="4"/><Button Content="Annuleren" Click="Cancel_Click" Margin="4"/><Button Content="Opslaan" Click="Save_Click" Margin="4" Padding="18,8"/></StackPanel>
+ </StackPanel></ScrollViewer>
+</Window>

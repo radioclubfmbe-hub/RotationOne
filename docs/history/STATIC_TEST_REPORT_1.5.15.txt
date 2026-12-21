@@ -1,0 +1,104 @@
+Rotation One 1.5.15 - STATIC TEST REPORT
+Total checks: 99
+PASS: 99
+FAIL: 0
+
+PASS: Bestand aanwezig: RotationOne.csproj
+PASS: Bestand aanwezig: RotationOne.sln
+PASS: Bestand aanwezig: MainWindow.xaml
+PASS: Bestand aanwezig: MainWindow.xaml.cs
+PASS: Bestand aanwezig: MainWindow.FastSession1515.cs
+PASS: Bestand aanwezig: Services/LocalProfileService1510.cs
+PASS: Bestand aanwezig: Services/RemoteClientService1505.cs
+PASS: Bestand aanwezig: RotationOne.Server/Program.cs
+PASS: Bestand aanwezig: RotationOne.Server/RotationOne.Server.csproj
+PASS: Bestand aanwezig: RotationOne.Server/serverconfig.json
+PASS: Bestand aanwezig: RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS: Bestand aanwezig: RotationOne.ServerConsole/MainWindow.xaml
+PASS: Bestand aanwezig: RotationOne.ServerConsole/MainWindow.xaml.cs
+PASS: Bestand aanwezig: RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS: Bestand aanwezig: RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml.cs
+PASS: Bestand aanwezig: RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS: Bestand aanwezig: RotationOne.ServerConsole/UserManagementWindow.xaml.cs
+PASS: Bestand aanwezig: MAAK_ALLE_EXE.cmd
+PASS: XML geldig: SongPlaysWindow.xaml
+PASS: XML geldig: ServerMediaStorageWindow1506.xaml
+PASS: XML geldig: AuditTextWindow.xaml
+PASS: XML geldig: LocalProfileWindow1510.xaml
+PASS: XML geldig: UserEditorWindow.xaml
+PASS: XML geldig: MainWindow.xaml
+PASS: XML geldig: App.xaml
+PASS: XML geldig: LoginWindow.xaml
+PASS: XML geldig: HistoryAuditWindow.xaml
+PASS: XML geldig: BulkSongEditorWindow.xaml
+PASS: XML geldig: RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS: XML geldig: RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS: XML geldig: RotationOne.ServerConsole/MainWindow.xaml
+PASS: XML geldig: RotationOne.ServerConsole/App.xaml
+PASS: XML geldig: RotationOne.csproj
+PASS: XML geldig: RotationOne.Server/RotationOne.Server.csproj
+PASS: XML geldig: RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS: Alle XAML event handlers gevonden in C#
+PASS: C# accolades/strings globaal consistent
+PASS: serverconfig.json geldig JSON
+PASS: Config Port correct | 5500
+PASS: Config WebPort correct | 5501
+PASS: Config ProjectPath correct | 'C:\\Users\\Administrator\\Desktop\\testttt22.vmp'
+PASS: Config UseOriginalMairListPathsDirectly correct | True
+PASS: Config ServerMairListReadOnly correct | True
+PASS: Config bevat ServerMairListDatabasePath
+PASS: Config bevat AllowedAudioRoots
+PASS: Config bevat AllowedDatabaseRoots
+PASS: Config bevat AudioPathMappings
+PASS: Config bevat PlayoutPathRoot
+PASS: Config bevat PlayoutPathMappings
+PASS: Versie 1.5.15 in RotationOne.csproj
+PASS: Versie 1.5.15 in RotationOne.Server/RotationOne.Server.csproj
+PASS: Versie 1.5.15 in RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS: Client sluit RotationOne.Server broncode uit
+PASS: Client sluit RotationOne.ServerConsole broncode uit
+PASS: serverconfig gebruikt Content Update, niet Include
+PASS: Server top-level statements vóór type declarations | lastMap=26257, firstType=37401
+PASS: Server heeft API health
+PASS: Server heeft aparte WebPort
+PASS: Server publiceert mAirList database endpoint
+PASS: Server storage info publiceert server-mAirList instellingen
+PASS: Server ondersteunt originele mAirList-paden direct
+PASS: Console heeft System.IO using
+PASS: Console JSON save heeft TypeInfoResolver
+PASS: Console kan centrale gebruikers openen
+PASS: Console kan server mAirList database kiezen
+PASS: Console kan originele mAirList-paden direct aanzetten
+PASS: Projectmapping leest Songs uit VMP
+PASS: Projectmapping leest logische LocalFolders
+PASS: Projectmapping groepeert naar hoofdmappen
+PASS: Projectmapping vermijdt identity mappings
+PASS: Projectmapping respecteert bestaande originele serverpaden
+PASS: Console gebruikersbeheer bevat PasswordHash
+PASS: Console gebruikersbeheer bevat PasswordSalt
+PASS: Console gebruikersbeheer bevat IsAdministrator
+PASS: Console gebruikersbeheer bevat Permissions
+PASS: Console gebruikersbeheer bevat Delete
+PASS: Fast session init wordt aangeroepen
+PASS: Startup performance logging aanwezig
+PASS: Song-opbouw gebeurt via Task.Run
+PASS: Normale projectload vermijdt diepe path index
+PASS: Remote cache-herstart vlag gebruikt
+PASS: Fast cache slaat zware migratie over
+PASS: Afsluiten slaat alleen op bij wijzigingen
+PASS: Remote save schrijft machinepaden niet centraal
+PASS: Lokaal profiel bevat server database-keuze
+PASS: Lokaal profiel bevat snelle herstart
+PASS: Reload serverdatabase vereist geen lokaal File.Exists
+PASS: Remote release heeft korte timeout
+PASS: Storage info haalt server mAirList pad op
+PASS: Alle-EXE builder publiceert RotationOne.csproj
+PASS: Alle-EXE builder publiceert RotationOne.Server\RotationOne.Server.csproj
+PASS: Alle-EXE builder publiceert RotationOne.ServerConsole\RotationOne.ServerConsole.csproj
+PASS: Alle-EXE builder controleert EXE_Publish\Client\RotationOne.exe
+PASS: Alle-EXE builder controleert EXE_Publish\Server\RotationOne.Server.exe
+PASS: Alle-EXE builder controleert EXE_Publish\Server\Console\RotationOne.ServerConsole.exe
+PASS: Buildscript ruimt bin/obj op
+PASS: Setup ondersteunt WebPort 5501
+PASS: Setup ondersteunt server mAirList .mldb
+PASS: Setup JSON via PowerShell/ConvertTo-Json

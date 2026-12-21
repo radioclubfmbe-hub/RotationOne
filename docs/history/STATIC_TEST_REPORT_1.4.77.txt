@@ -1,0 +1,18 @@
+STATIC TEST REPORT 1.4.77
+
+PASS: Official hook ImportTasks MDD,Duration
+PASS: Old invalid hook ImportTasks removed
+PASS: No AutoCue in actual hook option value
+PASS: ImportTasks reset to star
+PASS: Companion MMD debug exists
+PASS: Hook MMD StartNext
+PASS: Hook MMD CueOut
+PASS: Version csproj
+PASS: XAML parse LoginWindow.xaml
+PASS: XAML parse BulkSongEditorWindow.xaml
+PASS: XAML parse MainWindow.xaml
+PASS: XAML parse UserEditorWindow.xaml
+PASS: XAML parse SongPlaysWindow.xaml
+PASS: XAML parse App.xaml
+
+TOTAL: 14/14 passed

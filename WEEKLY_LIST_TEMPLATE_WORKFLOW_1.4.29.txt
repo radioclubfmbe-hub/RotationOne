@@ -1,0 +1,40 @@
+ROTATION ONE 1.4.29 - WEEKLIJST IN UURTEMPLATE
+
+1. Ga naar Templates > Uurtemplates.
+2. Voeg op iedere gewenste plaats een element "Lijstpositie" toe.
+3. Kies als lijst bijvoorbeeld "Top 50".
+4. Kies in "Blok / positie" bijvoorbeeld 50, 49, 48, ...
+5. Zet Advertising, TOTH, jingles en andere elementen gewoon tussen die lijstposities.
+
+Voorbeeld:
+  Lijstpositie | Top 50 | #50
+  Lijstpositie | Top 50 | #49
+  Advertising  | blok 1
+  Lijstpositie | Top 50 | #48
+  Lijstpositie | Top 50 | #47
+
+Wanneer een playlist voor zaterdag in ISO-week 33 wordt gemaakt, zoekt Rotation One automatisch:
+  Top 50 - week 33/<ISO-jaar>
+
+Hij gebruikt NIET stilletjes week 32 wanneer week 33 nog niet klaar is.
+In dat geval blijft een zichtbare lijstplaceholder staan met een tijdelijke duur van 03:30.
+
+Zodra de nieuwe lijst klaar is:
+  rechtermuisknop in de playlist
+    > Deze lijstpositie opnieuw inladen
+    > Alle lijstposities van dit uur opnieuw inladen
+    > Alle lijstposities van deze dag opnieuw inladen
+
+Alleen de lijstposities worden vervangen. Muziek, jingles en Advertising worden niet opnieuw gegenereerd.
+De echte songduur corrigeert de timings die erna komen; een hard TOTH/nieuwsanker blijft staan.
+
+TUNE OF THE WEEK 1.4.29
+- Geen verplicht aantal plays per dag meer.
+- Geen aparte vaste Tune-uren nodig.
+- De Tune volgt de gewone song/stationsrotatie.
+- De Tune-jingle blijft direct vóór de Tune.
+- Rotation One varieert de geschikte hitpositie en probeert niet telkens de eerste positie of de song direct na Advertising te gebruiken.
+
+ALGEMENE SONGPOSITIE
+Rotation One bewaart voortaan ook op welk template-slot en in welke context een song gepland werd.
+Daardoor wordt een song minder snel opnieuw op exact hetzelfde slot of opnieuw meteen na een reclameblok gekozen.

@@ -1,0 +1,10 @@
+Rotation One 1.4.40 – snelle test Toewijzingsrooster
+
+1. Open een bestaand .vmp-project.
+2. Ga naar TEMPLATES > Toewijzingsrooster.
+3. Wijzig bv. woensdag 14:00 van TOPAD naar TOPAE en wijzig eventueel Einde/Forceer.
+4. Klik op Rooster opslaan.
+5. Sluit Rotation One en open hetzelfde project opnieuw.
+6. Controleer dat woensdag 14:00 exact de nieuwe waarden toont.
+7. Plan daarna die dag/een periode en controleer dat het uur het opgeslagen rooster gebruikt.
+8. Extra: wijzig een cel en klik onmiddellijk bovenaan op Opslaan zonder eerst buiten de cel te klikken; de laatste waarde moet eveneens behouden blijven.

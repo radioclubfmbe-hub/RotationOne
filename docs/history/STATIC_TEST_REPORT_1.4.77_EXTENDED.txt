@@ -1,0 +1,33 @@
+STATIC TEST REPORT 1.4.77 (extended)
+
+[PASS] XAML parse LoginWindow.xaml
+[PASS] No duplicate x:Name LoginWindow.xaml
+[PASS] Event handlers resolved LoginWindow.xaml
+[PASS] XAML parse BulkSongEditorWindow.xaml
+[PASS] No duplicate x:Name BulkSongEditorWindow.xaml
+[PASS] Event handlers resolved BulkSongEditorWindow.xaml
+[PASS] XAML parse MainWindow.xaml
+[PASS] No duplicate x:Name MainWindow.xaml
+[PASS] Event handlers resolved MainWindow.xaml
+[PASS] XAML parse UserEditorWindow.xaml
+[PASS] No duplicate x:Name UserEditorWindow.xaml
+[PASS] Event handlers resolved UserEditorWindow.xaml
+[PASS] XAML parse SongPlaysWindow.xaml
+[PASS] No duplicate x:Name SongPlaysWindow.xaml
+[PASS] Event handlers resolved SongPlaysWindow.xaml
+[PASS] XAML parse App.xaml
+[PASS] No duplicate x:Name App.xaml
+[PASS] Event handlers resolved App.xaml
+[PASS] All C# files lightweight structural check
+[PASS] TPI official MDD token
+[PASS] TPI invalid Loudness token removed
+[PASS] TPI hook excludes DatabaseLookup
+[PASS] TPI reset after hook
+[PASS] TPI debug remarks
+[PASS] Hook MMD Start Next output
+[PASS] Hook MMD Hook Fade output
+[PASS] Hook MMD Cue Out output
+[PASS] Hook MMD Amplification support
+[PASS] Project version 1.4.77
+
+Passed: 29/29

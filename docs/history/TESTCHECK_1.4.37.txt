@@ -1,0 +1,20 @@
+Rotation One 1.4.37 – korte test nummerjingles
+
+1. Open LIJSTEN en selecteer een Top 50/weeklijst.
+2. Selecteer in "Direct uit bibliotheekmap" de map waar de nummerjingles staan.
+3. Klik "Neem geselecteerde map".
+4. Klik "Controleer".
+   Verwacht: bv. positie 39 vindt een item met Titel = "Nummer 39".
+   De artiest mag eender wat zijn en wordt niet gebruikt.
+5. Plan een uurtemplate met Lijstpositie #39.
+   Verwacht in playlist: Jingle "Nummer 39" direct vóór de song op positie 39.
+6. Kopieer de hitlijst naar volgende week.
+   Verwacht: dezelfde nummerjingle-map blijft ingesteld.
+7. Test een gewone grote Excel-lijst:
+   - importeer Excel;
+   - kies nummerjingle-map;
+   - klik "Opslaan voor lijst";
+   - plan lijst over periode.
+   Verwacht: voor elke geplande lijstpositie komt de juiste nummerjingle.
+8. Hernoem/artiest van de jingle mag verschillen; zolang Titel exact "Nummer 39" is, moet positie 39 matchen.
+9. Controleer dat "Nummer 39" niet matcht met "Nummer 390".

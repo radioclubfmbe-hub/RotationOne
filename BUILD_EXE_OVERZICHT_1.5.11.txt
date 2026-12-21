@@ -1,0 +1,17 @@
+﻿ROTATION ONE 1.5.11 - EXE BUILD OVERZICHT
+
+Gebruik bij voorkeur:
+  MAAK_ALLE_EXE.cmd
+
+Die maakt en controleert ALLE drie de EXE's:
+  EXE_Publish\Client\RotationOne.exe
+  EXE_Publish\Server\RotationOne.Server.exe
+  EXE_Publish\Server\Console\RotationOne.ServerConsole.exe
+
+Losse build-scripts:
+  MAAK_CLIENT_EXE.cmd
+  MAAK_SERVER_EXE.cmd              (maakt server + console)
+  MAAK_SERVER_CONSOLE_EXE.cmd      (alleen console)
+
+De webomgeving is GEEN aparte EXE.
+Die wordt gehost door RotationOne.Server.exe op WebPort 5501.

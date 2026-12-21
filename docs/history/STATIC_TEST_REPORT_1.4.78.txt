@@ -1,0 +1,10 @@
+Rotation One 1.4.78 STATIC CHECK
+
+MMD hook type Music: OK
+TPI hook type Music: OK
+Import MDD duration: OK
+No hook SongId forced: OK
+Version 1.4.78: OK
+XAML files parsed: 6
+MainWindow event handlers checked: 335
+Errors: 0

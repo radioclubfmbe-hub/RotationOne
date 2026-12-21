@@ -1,0 +1,23 @@
+ROTATION ONE 1.4.77 – MAIRLIST HOOK TPI TEST
+
+1. Start Rotation One en vernieuw minstens één hook-MMD.
+2. Open die .mmd als tekst. Controleer:
+   - CueIn = 0
+   - StartNext staat vóór HookFade
+   - HookOut = einde hook
+   - CueOut = einde hook
+   - Amplification aanwezig wanneer hook-loudness is gemeten en correctie nodig is
+3. Exporteer een uur naar TPI.
+4. Open de TPI als tekst. Vlak vóór iedere hook-F-regel moet staan:
+      R  Rotation One hook import: ImportTasks=MDD,Duration; AutoCue/Normalize/DatabaseLookup uit
+      R  Companion MMD: ...mp3.mmd | bestaat=True
+      O  ImportTasks  MDD,Duration
+      F  <hook mp3>
+      O  ImportTasks  *
+5. Er mag in de hook-ImportTasks GEEN MMD, Loudness, AutoCue, Normalize of DatabaseLookup staan.
+6. Verwijder een oud hookitem uit de mAirList-playlist en importeer/genereer het uur opnieuw; een reeds geladen playlistitem houdt oude metadata vast.
+7. Open Cue Editor/Mix Editor van de nieuw geïmporteerde hook.
+   Verwacht: Cue Out = einde korte hookclip en Start Next vóór het einde.
+8. Controleer volume: hook hoort dezelfde playoutloudness te hebben als normale songs; de MMD moet bij gemeten hooks een Amplification kunnen bevatten.
+9. Test een rechtstreeks in Rotation One toegevoegde song. Die wordt als F-regel geëxporteerd en hoort zijn companion-MMD cuepoints direct te krijgen.
+10. Test een bestaande mAirListDB-song. Die wordt als I-regel geëxporteerd; wijziging van zijn externe MMD wordt pas zichtbaar nadat het mAirListDB-record opnieuw is gesynchroniseerd/ingelezen.

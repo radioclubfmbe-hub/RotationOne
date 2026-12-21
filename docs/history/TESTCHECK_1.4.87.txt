@@ -1,0 +1,15 @@
+ROTATION ONE 1.4.87 - TESTCHECK
+
+[OK] CS0103 oorzaak gecorrigeerd in MainWindow.Audit186.cs
+[OK] Audit-bronfilter gebruikt bestaande SongIsInFolder(song, folder.Id)
+[OK] Geen ongeldige HasFolderId-aanroep meer in MainWindow.Audit186.cs
+[OK] Version in RotationOne.csproj = 1.4.87
+[OK] Zichtbare MainWindow-versie = 1.4.87
+[OK] SaveFormatVersion = 1.4.87
+[OK] MMD RotationOneVersion = 1.4.87
+[OK] Protected TOTW-code uit 1.4.86 behouden
+[OK] Exposure/rule audit-code uit 1.4.86 behouden
+
+LET OP:
+Deze omgeving bevat geen dotnet SDK en kan daarom geen echte WPF dotnet publish uitvoeren.
+De concrete Windows-compilerfout uit de gebruikersbuild is op broncodeniveau opgelost.

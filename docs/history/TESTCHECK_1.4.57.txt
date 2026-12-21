@@ -1,0 +1,11 @@
+ROTATION ONE 1.4.57 – WEEKLY CHART HISTORY TEST
+
+1. Zorg dat Top 50 week 32/2026 en week 33/2026 bestaan.
+2. Selecteer week 33 en klik Historiek herberekenen.
+3. Een track die in week 32 op #20 stond en in week 33 op #15 staat moet tonen:
+   Vorige 20 | Trend +5 | Weken minstens 2 | Peak 15.
+4. Een track die voor het eerst voorkomt moet NEW tonen.
+5. Een track die week 32 niet bevat maar een oudere Top 50 wel, moet RE tonen.
+6. Importeer week 34 als nieuwe Excel-lijst, stel hem in als Top 50 week 34 en controleer dat trends automatisch tegen week 33 worden berekend.
+7. Verplaats een bestaande track één positie en controleer dat Trend direct mee verandert.
+8. Sla het project op, heropen en controleer dat Vorige/Weken/Peak behouden zijn.

@@ -1,0 +1,20 @@
+ROTATION ONE 1.5.37 – STATIC VALIDATION
+=======================================
+
+PASS XML: RotationOne.ServerConsole/MainWindow.xaml
+PASS XML: RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml
+PASS XML: RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS XML: RotationOne.Server/RotationOne.Server.csproj
+PASS XAML handlers: MainWindow.xaml – alle handlers gevonden
+PASS XAML handlers: IntegrationApiKeyManagementWindow.xaml – alle handlers gevonden
+PASS lexical delimiters: RotationOne.Server/Program.cs
+PASS lexical delimiters: RotationOne.ServerConsole/MainWindow.xaml.cs
+PASS lexical delimiters: RotationOne.ServerConsole/IntegrationApiKeyManagementWindow.xaml.cs
+PASS version: RotationOne.csproj = 1.5.37
+PASS version: RotationOne.Server = 1.5.37
+PASS version: RotationOne.ServerConsole = 1.5.37
+PASS compatibility: legacy IntegrationApiKey wordt gemigreerd naar IntegrationApiKeys
+PASS security: per-key Enabled + permissioncontrole + constant-time secret comparison
+
+BUILD OPMERKING
+Deze omgeving bevat geen .NET SDK/dotnet executable. Daarom kon hier geen echte dotnet build/publish worden uitgevoerd. De meegeleverde Windows-buildscripts blijven aanwezig om op de server/build-pc de EXE's te maken.

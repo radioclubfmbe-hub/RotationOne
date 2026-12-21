@@ -1,0 +1,104 @@
+﻿<Window x:Class="VersuzMusicPlanner.ServerMediaStorageWindow1506"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Rotation One – Server muziekopslag &amp; Media Check"
+        Width="1480" Height="880" MinWidth="1100" MinHeight="700"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="14">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="260"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="Server muziekopslag &amp; Media Check" FontSize="24" FontWeight="SemiBold"/>
+            <TextBlock Margin="0,5,0,12" TextWrapping="Wrap"
+                       Text="Hier stel je in waar de muziek fysiek op RotationOne.Server staat. Bestaande bronpaden blijven behouden. Rotation One bewaart een apart serverpad per song en kan oude paden automatisch vertalen of een uniek bestand op bestandsnaam terugvinden."/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="0.9*"/>
+                <ColumnDefinition Width="1.4*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="Toegestane audiomappen op de server" Margin="0,0,8,0">
+                <DockPanel Margin="8">
+                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,8,0,0">
+                        <Button Content="Voorbeeldregel toevoegen" Click="AddAudioRoot_Click" Padding="12,5"/>
+                        <Button Content="Geselecteerde regel verwijderen" Click="RemoveAudioRoot_Click" Margin="8,0,0,0" Padding="12,5"/>
+                    </StackPanel>
+                    <TextBox x:Name="AudioRootsBox" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+                             ToolTip="Eén servermap per regel, bv. D:\Versuz Music"/>
+                </DockPanel>
+            </GroupBox>
+
+            <GroupBox Grid.Column="1" Header="Padvertalingen: bestaand pad → serverpad" Margin="8,0,0,0">
+                <DockPanel Margin="8">
+                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,8,0,0">
+                        <Button Content="Mapping toevoegen" Click="AddMapping_Click" Padding="12,5"/>
+                        <Button Content="Mapping verwijderen" Click="RemoveMapping_Click" Margin="8,0,0,0" Padding="12,5"/>
+                    </StackPanel>
+                    <DataGrid x:Name="MappingsGrid" AutoGenerateColumns="False" CanUserAddRows="False">
+                        <DataGrid.Columns>
+                            <DataGridCheckBoxColumn Header="Aan" Binding="{Binding Enabled}" Width="45"/>
+                            <DataGridTextColumn Header="Oud / bronpad" Binding="{Binding SourceRoot}" Width="*"/>
+                            <DataGridTextColumn Header="Serverpad" Binding="{Binding ServerRoot}" Width="*"/>
+                            <DataGridTextColumn Header="Beschrijving" Binding="{Binding Description}" Width="180"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </GroupBox>
+        </Grid>
+
+        <DockPanel Grid.Row="2" Margin="0,12,0,10">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button Content="Serverinstellingen laden" Click="ReloadConfig_Click" Padding="12,6"/>
+                <Button Content="Serverinstellingen opslaan" Click="SaveConfig_Click" Margin="8,0,0,0" Padding="12,6"/>
+                <Button Content="Media-index opnieuw bouwen" Click="RebuildIndex_Click" Margin="8,0,0,0" Padding="12,6"/>
+            </StackPanel>
+            <WrapPanel VerticalAlignment="Center">
+                <CheckBox x:Name="FileNameRecoveryCheck" IsChecked="True"
+                          Content="Bij ontbrekende paden ook op unieke bestandsnaam zoeken" Margin="0,0,18,0"/>
+                <CheckBox x:Name="ApplyFoundPathsCheck" IsChecked="True"
+                          Content="Gevonden serverpaden meteen aan songs koppelen" Margin="0,0,18,0"/>
+                <CheckBox x:Name="RebuildBeforeCheckCheck" IsChecked="True"
+                          Content="Index vóór volledige Media Check vernieuwen"/>
+            </WrapPanel>
+        </DockPanel>
+
+        <GroupBox Grid.Row="3" Header="Resultaten volledige muziekbibliotheek">
+            <DockPanel Margin="8">
+                <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
+                    <Button x:Name="RunCheckButton" Content="Controleer alle muziek" Click="RunMediaCheck_Click" Padding="18,7" FontWeight="SemiBold"/>
+                    <Button Content="Alleen ontbrekende tonen" Click="ShowMissingOnly_Click" Margin="8,0,0,0" Padding="12,7"/>
+                    <Button Content="Alles tonen" Click="ShowAll_Click" Margin="8,0,0,0" Padding="12,7"/>
+                    <Button Content="Ontbrekende lijst exporteren…" Click="ExportMissing_Click" Margin="8,0,0,0" Padding="12,7"/>
+                    <TextBlock x:Name="SummaryText" Margin="16,7,0,0" FontWeight="SemiBold" Text="Nog geen controle uitgevoerd."/>
+                </StackPanel>
+                <DataGrid x:Name="ResultsGrid" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="OK" Binding="{Binding FoundText}" Width="45"/>
+                        <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="100"/>
+                        <DataGridTextColumn Header="Artiest" Binding="{Binding Artist}" Width="180"/>
+                        <DataGridTextColumn Header="Titel" Binding="{Binding Title}" Width="220"/>
+                        <DataGridTextColumn Header="Oorspronkelijk pad" Binding="{Binding SourcePath}" Width="330"/>
+                        <DataGridTextColumn Header="Serverpad" Binding="{Binding ResolvedPath}" Width="330"/>
+                        <DataGridTextColumn Header="Uitleg" Binding="{Binding Detail}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </DockPanel>
+        </GroupBox>
+
+        <DockPanel Grid.Row="4" Margin="0,10,0,0">
+            <TextBlock x:Name="StatusText" VerticalAlignment="Center" TextWrapping="Wrap"
+                       Text="De Media Check verandert nooit het originele mAirList-/bronpad."/>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button Content="Sluiten" Click="Close_Click" Padding="18,7"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>

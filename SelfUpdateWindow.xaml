@@ -1,0 +1,66 @@
+<Window x:Class="VersuzMusicPlanner.SelfUpdateWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Rotation One – Software Update"
+        Width="560"
+        Height="470"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource Bg}"
+        Foreground="{StaticResource Text}">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Margin="0,0,0,12">
+            <TextBlock Text="In-app Software Updater" Style="{StaticResource SectionTitle}"/>
+            <TextBlock x:Name="CurrentVersionText" Foreground="{StaticResource Accent2}" FontWeight="SemiBold"/>
+        </StackPanel>
+
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,0,0,10">
+            <StackPanel>
+                <TextBlock Text="Update-bron (URL of pad naar latest.json)" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,0,0,4"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBox x:Name="FeedUrlBox" ToolTip="Bijv. https://jouwdomein.nl/rotationone/latest.json of \\SERVER\Updates\latest.json"/>
+                    <Button Grid.Column="1" Content="Bladeren…" Style="{StaticResource SecondaryButton}" Click="BrowseManifest_Click"/>
+                    <Button x:Name="CheckButton" Grid.Column="2" Content="Controleer" Click="CheckNow_Click"/>
+                </Grid>
+                <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                    <CheckBox x:Name="AutoCheckBox" Content="Automatisch controleren bij opstarten" Checked="AutoOption_Changed" Unchecked="AutoOption_Changed" Margin="0,0,16,0"/>
+                    <CheckBox x:Name="AutoInstallBox" Content="Automatisch installeren &amp; herstarten" Checked="AutoOption_Changed" Unchecked="AutoOption_Changed"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="2" Style="{StaticResource Card}" Margin="0,0,0,10">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock x:Name="ResultSummaryText" Text="Vul een update-URL of bestandslocatie in en klik op Controleer." FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,0,0,8"/>
+                <TextBox x:Name="ReleaseNotesBox" Grid.Row="1" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" BorderThickness="1"/>
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="3" Margin="0,0,0,10">
+            <ProgressBar x:Name="DownloadProgressBar" Height="10" Minimum="0" Maximum="100" Value="0" Visibility="Collapsed"/>
+            <TextBlock x:Name="StatusDetailText" Foreground="{StaticResource Muted}" FontSize="11.5" Margin="0,4,0,0"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="InstallButton" Content="Update &amp; Herstart" IsEnabled="False" Click="InstallAndRestart_Click"/>
+            <Button Content="Sluiten" Style="{StaticResource SecondaryButton}" Click="Close_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

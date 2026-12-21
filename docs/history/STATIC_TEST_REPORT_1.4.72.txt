@@ -1,0 +1,26 @@
+ROTATION ONE 1.4.72 – STATIC TEST REPORT
+========================================
+
+Uitgevoerd in de ChatGPT buildomgeving op 12/08/2026.
+
+Resultaat:
+- 6 XAML-bestanden als XML geparsed.
+- 529 benoemde XAML-controls gecontroleerd op dubbele namen.
+- 413 XAML-eventbindings gecontroleerd op bestaande C# handlers.
+- 4 bronbestanden met HookAudioService-referenties namespace-aware gecontroleerd.
+- HookAudioService-definitie en namespace gecontroleerd.
+- Specifieke CS0103-fix en beide Coming Up service-aanroepen gecontroleerd.
+- Coming Up, Start Next, TPI-F en loudness-regressiemarkers gecontroleerd.
+- Applicatie-, file-, assembly-, saveformat- en exportmanifestversie gecontroleerd.
+- 0 fouten gevonden in bovenstaande statische checks.
+
+Specifieke 1.4.72-regressie:
+- MainWindow.ComingUpHooks171.cs importeert nu VersuzMusicPlanner.Services.
+- HookAudioService staat daadwerkelijk in namespace VersuzMusicPlanner.Services.
+- Alle bestanden die HookAudioService gebruiken zijn namespace-aware gecontroleerd.
+- De Coming Up service-aanroepen ReadHookRange en ResolveFadeStartSeconds blijven aanwezig.
+
+Beperking:
+Deze Linux-omgeving bevat geen Windows .NET SDK/WPF toolchain. Daardoor kan hier geen echte
+`dotnet build` of WPF-runtime test worden uitgevoerd. De echte compilercheck moet op de Windows-pc
+gebeuren met de commando's uit TESTCHECK_1.4.72.txt.

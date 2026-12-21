@@ -1,0 +1,25 @@
+ROTATION ONE 1.4.99 - STATIC PERFORMANCE TEST REPORT
+==========================================================
+
+[PASS] Versie 1.4.99
+[PASS] x64 target behouden
+[PASS] Database audition zonder PRESCAN
+[PASS] Mix Editor zonder PRESCAN
+[PASS] Auto Hook geen dubbele PRESCAN
+[PASS] BASS buffer 100 ms
+[PASS] BASS update 10 ms
+[PASS] Database reactietimer 90 ms
+[PASS] Mapvenster positie 120 ms
+[PASS] Database timing zichtbaar
+[PASS] Mix timing zichtbaar
+[PASS] Diagnose toont realtime config
+[PASS] bass.dll x64 aanwezig
+[PASS] bassmix.dll x64 aanwezig
+[PASS] bass_fx.dll x64 aanwezig
+[PASS] Fallbacks behouden
+[PASS] Geen ongeldige C# escape sequences - []
+
+Resultaat: 17/17 controles geslaagd.
+
+Opmerking: in deze container is geen .NET SDK aanwezig; daarom kon hier geen echte dotnet build/publish worden uitgevoerd.
+Voer op Windows uit: dotnet build -c Release en daarna dotnet publish -c Release -r win-x64 --self-contained true.

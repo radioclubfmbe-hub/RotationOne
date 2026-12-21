@@ -1,0 +1,88 @@
+ROTATION ONE 1.4.75 – STATIC TEST REPORT
+
+Checks: 74
+Passed: 74
+Failed: 0
+XAML named controls: 544
+XAML event handlers: 369
+Card panels eligible for ⛶ at runtime: 48
+Named DataGrid/ListBox/TreeView/ScrollViewer/Canvas targets: 61
+
+IMPORTANT:
+- Deze omgeving heeft geen Windows .NET/WPF SDK, dus een echte dotnet build/publish is hier niet uitgevoerd.
+- De checks hieronder zijn XML/XAML-, eventkoppeling-, C# structure- en gerichte featurechecks.
+
+[PASS] XAML parse LoginWindow.xaml
+[PASS] XAML parse BulkSongEditorWindow.xaml
+[PASS] XAML parse MainWindow.xaml
+[PASS] XAML parse UserEditorWindow.xaml
+[PASS] XAML parse SongPlaysWindow.xaml
+[PASS] XAML parse App.xaml
+[PASS] csproj XML parse
+[PASS] Geen dubbele x:Name per XAML — []
+[PASS] Alle 369 XAML-eventhandlers bestaan — []
+[PASS] C# structure 79 files — []
+[PASS] Project Version 1.4.75
+[PASS] FileVersion 1.4.75
+[PASS] AssemblyVersion 1.4.75
+[PASS] Window title 1.4.75
+[PASS] Save format 1.4.75
+[PASS] Export manifest 1.4.75
+[PASS] Hook setting HookGlobalFadeOutSeconds
+[PASS] Hook setting HookGlobalStartNextLeadSeconds
+[PASS] Hook setting HookGlobalWriteStartNextToMmd
+[PASS] Hook setting HookGlobalWriteFadeOutFallbackToMmd
+[PASS] Hook setting HookGlobalInheritSourceGain
+[PASS] Hook setting HookGlobalRefreshMmdBeforeExport
+[PASS] Settings UI globale hooks
+[PASS] Hook MMD Start Next
+[PASS] Hook Fade Out fallback
+[PASS] Hook audio fingerprint negeert ID3
+[PASS] Metadata setting AutoSyncMmdOnMetadataChange
+[PASS] Metadata setting AutoSyncId3OnMetadataChange
+[PASS] Metadata setting SyncOriginalMairListSourceFiles
+[PASS] Metadata setting RetryLockedFileTags
+[PASS] TagLibSharp package
+[PASS] ID3 writer tag.Title
+[PASS] ID3 writer tag.Performers
+[PASS] ID3 writer tag.Genres
+[PASS] ID3 writer tag.Year
+[PASS] ID3 writer tag.BeatsPerMinute
+[PASS] ID3 writer media.Save()
+[PASS] Original mAirList source target
+[PASS] MMD + ID3 background queue
+[PASS] Locked ID3 retry
+[PASS] Direct database grid edit queues sync
+[PASS] Bulk import queues sync
+[PASS] Manual localize queues sync
+[PASS] Manual full sync button
+[PASS] MMD attr Genre
+[PASS] MMD attr Year
+[PASS] MMD attr BPM
+[PASS] MMD attr ISRC
+[PASS] MMD attr Language
+[PASS] MMD attr Energy
+[PASS] MMD attr Mood
+[PASS] MMD attr Era
+[PASS] MMD attr SoundCode
+[PASS] MMD attr ArtistGroup
+[PASS] MMD attr TitleGroup
+[PASS] MMD attr Popularity
+[PASS] MMD cue CueIn
+[PASS] MMD cue FadeIn
+[PASS] MMD cue HookIn
+[PASS] MMD cue HookFade
+[PASS] MMD cue HookOut
+[PASS] MMD cue StartNext
+[PASS] MMD cue FadeOut
+[PASS] MMD cue FadeEnd
+[PASS] MMD cue CueOut
+[PASS] Universal workspace setting
+[PASS] Detached maximized setting
+[PASS] Card maximize button
+[PASS] Context open separate
+[PASS] Context maximize
+[PASS] Restore on window close
+[PASS] Placeholder while detached
+[PASS] Tab changes trigger decorator
+[PASS] Workspace target coverage — 48 Card panels + 61 named interactive subpanels

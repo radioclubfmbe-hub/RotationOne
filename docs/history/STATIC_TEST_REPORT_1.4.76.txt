@@ -1,0 +1,28 @@
+Rotation One 1.4.76 static regression report
+
+XAML OK: LoginWindow.xaml
+XAML OK: BulkSongEditorWindow.xaml
+XAML OK: MainWindow.xaml
+XAML OK: UserEditorWindow.xaml
+XAML OK: SongPlaysWindow.xaml
+XAML OK: App.xaml
+XAML event handlers OK: 421 references
+OK: TPI hook ImportTasks
+OK: TPI hook ImportTasks reset
+OK: No AutoCue in hook ImportTasks
+OK: Hook own R128 analysis
+OK: Hook Amplification calculation
+OK: Hook CueOut emitted
+OK: Hook StartNext emitted
+OK: Hook cue block excludes FadeOut
+OK: Global loudness target connected
+OK: Version 1.4.76
+Brace balance OK: Services/HookAudioService.cs
+Brace balance OK: Services/MairListMmdService.cs
+Brace balance OK: MainWindow.AdvancedPlanning.cs
+Brace balance OK: Models/ProjectSettings.cs
+
+ISSUES
+None found
+
+Note: dotnet SDK is not installed in this container, so a real Windows/WPF compile must still be run on the target PC.

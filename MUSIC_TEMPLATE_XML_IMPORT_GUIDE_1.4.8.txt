@@ -1,0 +1,32 @@
+ROTATION ONE 1.4.8 — MAIRLIST MUSIC TEMPLATE XML IMPORT
+
+This importer is for mAirList MUSIC TEMPLATE assignments, not hour/playlist templates.
+
+Supported format:
+<TemplateAssignments>
+  <TemplateAssignment Template="67" Hour="0" Day="1" />
+  <TemplateAssignment Template="86" Hour="6" Day="1" />
+</TemplateAssignments>
+
+Meaning:
+- Template = original mAirList MUSIC template ID
+- Hour = 0..23
+- Day = 1 Monday .. 7 Sunday
+
+Import target:
+Templates > Toewijzingsrooster > Standaard muziekblok
+
+The selected station in the Assignment Station dropdown is used as the target station.
+
+Import modes:
+- Yes / Replace: clears only Standaard muziekblok for that station/week and imports the XML.
+- No / Merge: changes only day/hour rows contained in the XML.
+- Cancel: makes no changes.
+
+The following fields are NOT changed by this XML import:
+- Uurtemplate
+- Overgang
+- Einde
+- Forceer
+
+The original mAirList music-template IDs are stored in the Rotation One project from version 1.4.8 onward.

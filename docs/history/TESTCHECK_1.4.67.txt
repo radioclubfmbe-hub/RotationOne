@@ -1,0 +1,66 @@
+ROTATION ONE 1.4.67 – TESTCHECK
+================================
+
+BUILD
+-----
+cd /d C:\RotationOne
+dotnet restore
+dotnet build -c Release
+dotnet publish -c Release -r win-x64 --self-contained true
+
+Verwacht:
+Build succeeded.
+0 Error(s)
+
+FUNCTIONELE TEST 1 – HOOKS-BIBLIOTHEEK
+---------------------------------------
+1. Open Database.
+2. Selecteer links HOOKS of klik bovenaan 'Hooks tonen'.
+3. Verwacht: alleen songs met geldige Hook In + Hook Out.
+4. Controleer kolommen Hook, Hook In, Hook Fade, Hook Out, Hookduur, Hook MP3, Hook MMD en Hook analyse.
+
+FUNCTIONELE TEST 2 – AUTO ANALYSE
+---------------------------------
+1. Selecteer één muzieksong.
+2. Open rechts tab 'Hooks'.
+3. Klik 'Auto analyseren'.
+4. Verwacht:
+   - Hook In/Fade/Out worden zichtbaar;
+   - paarse hookzone + drie markerlijnen op preview;
+   - hook-MP3 in export\hooks;
+   - direct daarnaast <hookbestand>.mp3.mmd;
+   - status Hook MP3 klaar + MMD klaar.
+
+FUNCTIONELE TEST 3 – HANDMATIG CORRIGEREN
+-----------------------------------------
+1. Klik in de hookpreview om de cursor te zetten.
+2. Gebruik Hook In / Hook Fade / Hook Out.
+3. Verwacht: oude gerenderde hook-MP3 + MMD worden ongeldig/verwijderd.
+4. Klik 'MP3 + MMD maken'.
+5. Verwacht: nieuwe audio en nieuwe MMD op de nieuwe markers.
+
+FUNCTIONELE TEST 4 – MMD CUEPUNTEN
+----------------------------------
+Open de .mmd als tekst/XML of laad de hook in mAirList.
+Verwacht relatief aan de hookclip:
+- Cue In = 0
+- Hook In = 0
+- Hook Fade = fade-start
+- Fade Out = fade-start
+- Start Next = fade-start
+- Fade End = einde
+- Hook Out = einde
+- Cue Out = einde
+
+FUNCTIONELE TEST 5 – OUDE HOOKS
+-------------------------------
+1. Gebruik een bestaande 1.4.64/1.4.66 hook-MP3 zonder .mmd.
+2. Plan een hitlijstuur dat deze hook gebruikt OF klik 'Alle hook-MMD\'s aanvullen'.
+3. Verwacht: MMD wordt toegevoegd zonder dat een geldige bestaande hook alleen om de ontbrekende MMD opnieuw hoeft te worden geanalyseerd.
+
+FUNCTIONELE TEST 6 – PLAYLIST
+-----------------------------
+1. Plan een uur met Hookoverzicht.
+2. Controleer dat planning niet vastloopt.
+3. Controleer volgorde nummerjingle -> hook -> effect -> volgende nummerjingle -> hook.
+4. Controleer dat elke gebruikte hook zowel MP3 als companion MMD heeft.

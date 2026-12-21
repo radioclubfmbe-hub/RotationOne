@@ -1,0 +1,84 @@
+ROTATION ONE 1.4.71 – TESTCHECK
+================================
+
+A. BUILD
+1. cd /d C:\RotationOne
+2. dotnet restore
+3. dotnet build -c Release
+4. Controleer: Build succeeded / 0 Error(s)
+5. dotnet publish -c Release -r win-x64 --self-contained true
+
+B. COMING UP HOOK – SONG NA RECLAME
+1. Open Templates > Uurtemplates.
+2. Voeg vóór een Advertising-element de knop 'Coming up hook' toe.
+3. Kies 'Eerste song na volgende reclame'.
+4. Zet max. hookduur op bv. 8 sec.
+5. Plan het uur.
+6. Controleer dat de Coming up hook verwijst naar de EERSTE muzieksong na het volgende reclameblok.
+7. Controleer dat de volledige doelsong later gewoon op zijn geplande positie blijft staan.
+8. Vervang/replan de song na reclame en plan opnieuw: de teaser moet automatisch naar de nieuwe doelsong wijzen.
+
+C. ANDERE TOEKOMSTDOELEN
+Test apart:
+- Volgende muzieksong
+- 2e muzieksong vooruit
+- 3e muzieksong vooruit
+Controleer telkens dat jingles/advertising niet als muzieksong worden meegeteld.
+
+D. HOOKCACHE / UI
+1. Gebruik een doelsong zonder vooraf gerenderde hook.
+2. Plan het uur.
+3. Controleer dat Rotation One de hookcache voorbereidt zonder langdurig vastgelopen UI.
+4. Plan hetzelfde uur opnieuw.
+5. Controleer dat de bestaande hook-MP3 opnieuw wordt gebruikt tenzij Hook In/Out/fade/maxduur gewijzigd is.
+
+E. TPI – BELANGRIJK
+1. Exporteer het uur naar TPI.
+2. Open de TPI als tekst.
+3. Zoek het Coming up hook-item.
+4. Controleer dat het een extern F-bestand naar ..._HOOK.mp3 is.
+5. Controleer dat het NIET als positieve mAirList I/database-ID naar de volledige bronsong verwijst.
+
+F. mAIRLIST START NEXT
+1. Laat Rotation One een hook-MP3 + MMD maken of gebruik een bestaande hook opnieuw.
+2. Open de hook in mAirList > Cue Editor.
+3. Controleer dat Start Next zichtbaar staat op het BEGIN van de korte fysieke fade.
+4. De companion MMD hoort voor de hook geen extra Fade Out/Fade End op hetzelfde punt nodig te hebben.
+5. Start Next moet dus vóór Hook Out/Cue Out liggen wanneer een fade aanwezig is.
+6. Laat twee hooks achter elkaar in AUTO lopen en controleer dat de volgende clip start zodra de fysieke fade van de eerste begint.
+
+G. OUDE HOOK-MMD VERNIEUWEN
+1. Neem een hook die al vóór 1.4.71 bestond.
+2. Gebruik hem opnieuw in een playlist of genereer zijn hook-MMD opnieuw.
+3. Controleer dat de MP3 niet noodzakelijk opnieuw gemaakt wordt.
+4. Controleer wel dat de MMD nu Start Next bevat en niet de oude dubbele Fade Out/Fade End-layout voor de hookclip.
+
+H. VOLUME
+1. Neem een bronsong met een berekende R128/LUFS-normalisatiecorrectie.
+2. Maak/gebruik de hook.
+3. Open de hook-MMD als tekst of in mAirList.
+4. Controleer dat de hook dezelfde Amplification/gaincorrectie als de bronsong krijgt.
+5. Vergelijk op gehoor/levels de hook en de normale song: de hook mag niet plots duidelijk luider uitspringen.
+
+I. MLP
+1. Exporteer een playlist als MLP waarin een gewone hitlijst-hook voorkomt.
+2. Open de MLP/Cue Editor.
+3. Controleer dat ook deze hook een Start Next-marker aan het begin van zijn fysieke fade heeft.
+
+J. HARD CLOCK ANCHORS
+1. Maak een Coming up hook vóór een TOTH/nieuws/fixed klokpunt.
+2. Gebruik een handmatige Hook Out waardoor de hook korter is dan de gereserveerde maxduur.
+3. Plan opnieuw.
+4. Controleer dat sequentiële items waar mogelijk opschuiven, maar het harde klokanker exact op zijn ingestelde tijd blijft.
+
+K. REGRESSIE
+Controleer kort dat onderstaande bestaande functies nog openen/werken:
+- Database en virtuele folders
+- Rules & Separation / stationregels
+- Templates
+- Lijsten / Top 50
+- Hookoverzicht
+- Jingle Planning
+- Tune of the Week
+- TPI-export
+- lokale/Rotation One songs

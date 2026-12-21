@@ -1,0 +1,14 @@
+<Window x:Class="VersuzMusicPlanner.UserEditorWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Gebruiker" Width="520" Height="650" WindowStartupLocation="CenterOwner" Background="{StaticResource Bg}" Foreground="{StaticResource Text}">
+ <Grid Margin="20"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <TextBlock Text="Gebruiker en toegangsrechten" FontSize="22" FontWeight="SemiBold"/>
+  <UniformGrid Grid.Row="1" Columns="2" Margin="0,12,0,0"><StackPanel><TextBlock Text="Gebruikersnaam"/><TextBox x:Name="UserNameBox"/></StackPanel><StackPanel><TextBlock Text="Weergavenaam"/><TextBox x:Name="DisplayNameBox"/></StackPanel></UniformGrid>
+  <StackPanel Grid.Row="2"><TextBlock Text="Nieuw wachtwoord (leeg = behouden)"/><PasswordBox x:Name="PasswordBox" Padding="10,8" Margin="3" Background="#0B1322" Foreground="White" BorderBrush="#34445F"/></StackPanel>
+  <WrapPanel Grid.Row="3"><CheckBox x:Name="EnabledCheck" Content="Actief" IsChecked="True"/><CheckBox x:Name="AdminCheck" Content="Administrator – alle rechten" Checked="AdminCheck_Changed" Unchecked="AdminCheck_Changed"/></WrapPanel>
+  <TextBlock Grid.Row="4" Text="Toegankelijke onderdelen" FontWeight="SemiBold" Margin="0,10,0,4"/>
+  <ListBox x:Name="PermissionsList" Grid.Row="5" SelectionMode="Multiple"/>
+  <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Annuleren" Click="Cancel_Click"/><Button Content="Opslaan" Click="Save_Click" IsDefault="True"/></StackPanel>
+ </Grid>
+</Window>

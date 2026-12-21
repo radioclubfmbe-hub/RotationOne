@@ -1,0 +1,13 @@
+Rotation One 1.4.48 – testcheck Direct Cue & Draggable Markers
+
+1. Open DATABASE → Afgemix / cuepunten en kies een song met waveform.
+2. Klik op een lege plaats op de waveform zodat de cursor bijvoorbeeld op 00:07.500 staat.
+3. Klik één keer op `Cue In`. Cue In moet onmiddellijk naar ongeveer 00:07.500 gaan; Shift mag niet nodig zijn.
+4. Zet cursor op een andere plek en klik `Ramp 1`. Ramp 1 moet direct op de cursor komen.
+5. Ctrl+klik daarna op `Ramp 1`: de cursor moet naar Ramp 1 springen zonder Ramp 1 te wijzigen.
+6. Neem de gekleurde Cue In-lijn/grip/naam vast en sleep horizontaal. De marker moet vloeiend met de muis volgen zonder waveform-redraw of audiohapering.
+7. Laat los. De markerlijst moet de nieuwe tijd tonen en MMD-autosync moet worden ingepland.
+8. Test hetzelfde voor Start Next, Fade Out en Cue Out.
+9. Plaats Cue In en Fade In bijna op dezelfde plek. De labels moeten op verschillende regels staan zodat beide afzonderlijk vast te nemen zijn.
+10. Dubbelklik op een marker. Audio moet vanaf dat markerpunt starten.
+11. Sleep op lege waveform: alleen de cursor moet bewegen. Dubbelklik op lege waveform: audio moet vanaf daar starten.

@@ -1,0 +1,14 @@
+ROTATION ONE 1.4.74 – TESTCHECK
+
+1. Settings openen -> Algemene hook segue & playout zichtbaar.
+2. Default: fade 0.35, Start Next lead 0.75, preview ongeveer 1.10 s.
+3. Klik Hookinstellingen toepassen op alles.
+4. Bestaande hook-MMD openen: StartNext staat vóór HookFade; FadeOut fallback staat op hetzelfde vroege seguepunt.
+5. mAirList Mix Editor: volgende item moet vóór Cue Out van hook starten, zonder hoorbaar stil gat.
+6. Start Next lead wijzigen naar 1.00 en MMD's vernieuwen: MP3 hoeft niet opnieuw gerenderd te worden.
+7. Fysieke fade wijzigen: hookcache wordt ongeldig en MP3 wordt bij volgend gebruik opnieuw gemaakt.
+8. Coming Up hook gebruikt dezelfde segue-instellingen.
+9. Hitlijst-hookoverzicht gebruikt dezelfde segue-instellingen.
+10. TPI/MLP export vernieuwt hook-MMD indien optie aan staat.
+11. Volume/gain van bron wordt overgenomen indien optie aan staat.
+12. Project opslaan/heropenen: alle hookinstellingen blijven bewaard.

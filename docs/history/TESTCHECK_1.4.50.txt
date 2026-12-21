@@ -1,0 +1,14 @@
+Rotation One 1.4.50 – Maximum Period Compile Fix
+
+1. Build:
+   cd /d C:\RotationOne
+   dotnet clean
+   dotnet restore
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Controleer dat CS0103 over activeRulesSnapshot niet meer verschijnt.
+3. Plan dezelfde periode als in 1.4.49.
+4. Controleer dat dag 2 nog de Maximum Period Planning-optimalisaties gebruikt.
+5. Controleer enkele geplande uren op artiest-, titel-, song-, metadata- en same-hour regels.
+
+Opmerking: 1.4.50 schakelt geen regels uit; dit is alleen een compile-fix bovenop 1.4.49.

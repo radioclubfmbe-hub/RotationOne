@@ -1,0 +1,20 @@
+Rotation One 1.4.2 – contrastaudit
+=================================
+
+Gecontroleerde XAML-vensters:
+- App.xaml
+- MainWindow.xaml
+- BulkSongEditorWindow.xaml
+- LoginWindow.xaml
+- SongPlaysWindow.xaml
+- UserEditorWindow.xaml
+
+Resultaat statische controle:
+- 0 directe combinaties gevonden waarbij Foreground wit/licht en Background wit/licht op hetzelfde element staan.
+- Lokale impliciete TabControl/TreeView/ListBox/DataGrid-stijlen uit MainWindow verwijderd; deze konden applicatiestijlen overschrijven.
+- Expliciete donkere achtergronden en lichte tekst vastgelegd voor DataGrid, DataGridCell, DataGridRow, TreeView, ListBox, PasswordBox, ContextMenu, MenuItem, Label en TextBlock.
+- Witte ComboBox-keuzelijsten blijven bewust donkere tekst (#111827) gebruiken.
+- Witte tekst in dynamische mixeditor-elementen staat alleen op donkere of gekleurde achtergronden.
+
+Opmerking:
+Een statische audit kan runtimekleuren uit databindingsconverters of Windows-thema's niet volledig bewijzen. De belangrijkste standaardcontrols hebben daarom nu expliciete veilige kleuren, zodat ze niet meer op Windows-standaard wit kunnen terugvallen.

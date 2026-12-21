@@ -1,0 +1,18 @@
+ROTATION ONE 1.5.38 – VERSIONING
+================================
+
+Projectversies:
+- RotationOne.csproj = 1.5.38
+- RotationOne.Server/RotationOne.Server.csproj = 1.5.38 (alleen versie-identificatie; serverlogica uit 1.5.37 blijft behouden)
+- RotationOne.ServerConsole/RotationOne.ServerConsole.csproj = 1.5.38 (alleen versie-identificatie; API-keybeheer uit 1.5.37 blijft behouden)
+
+Nieuwe clientmodule:
+- VoiceTrack/VoiceTrackRecorderWindow1538.xaml(.cs)
+- MainWindow.VoiceTrack1538.cs
+
+Bestaand gedrag dat bewust behouden blijft:
+- PlaylistItem en PlaylistItemSave ongewijzigd
+- planner-engine ongewijzigd
+- Mix Editor ongewijzigd
+- Integration API keybeheer ongewijzigd
+- bestaande remote audio-upload wordt hergebruikt

@@ -1,0 +1,14 @@
+Rotation One 1.4.32 – Song Intelligence scherm
+
+Database > selecteer één song > Song Intelligence.
+
+Bovenaan staat de providerstatus. Daaronder staan aparte kaarten voor:
+- Planner metadata
+- MusicBrainz
+- Last.fm
+- Discogs
+- Gebruik in planningregels
+
+De databasegrid bevat daarnaast kolommen voor taal, genre, mood, era, populariteit, populariteitsbron, Last.fm listeners/plays/tags, Discogs metadata, energie, BPM en ISRC.
+
+De lookup-knop kan meerdere geselecteerde songs onderzoeken. Voor providerdetails selecteer je daarna één song.

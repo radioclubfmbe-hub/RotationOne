@@ -1,0 +1,81 @@
+ROTATION ONE 1.4.31 – SONG INTELLIGENCE & METADATA RULES
+=========================================================
+
+BELANGRIJK
+- MusicBrainz, Last.fm en Discogs worden onafhankelijk geraadpleegd.
+- Een fout bij één provider verhindert de andere resultaten niet meer.
+- Last.fm levert o.a. listeners, plays en tags. Daaruit kan Rotation One een provider-neutrale populariteit 0–100 afleiden.
+- Taal wordt waar mogelijk uit MusicBrainz work/lyrics-relaties gehaald; duidelijke Last.fm taaltags zijn een fallback.
+- Werkelijke audio-energie wordt NIET betrouwbaar door Last.fm/MusicBrainz/Discogs geleverd. Bestaande handmatige/legacy audio-feature energy blijft daarvoor de bron.
+
+VOORBEELDEN REGELS
+
+1. Nooit 2 Nederlandstalige songs na elkaar
+   Regel: Maximaal dezelfde taal na elkaar
+   Metadata veld: Taal
+   Waarde / kenmerk: Nederlands
+   Waarde: 1
+   Mode: Onbreekbaar
+
+2. Maximaal 5 Nederlandstalige songs in één uur
+   Regel: Maximaal taal per uur
+   Metadata veld: Taal
+   Waarde / kenmerk: Nederlands
+   Waarde: 5
+
+3. Maximaal 4 House-songs per uur
+   Regel: Maximaal genre per uur
+   Metadata veld: Genre
+   Waarde / kenmerk: House
+   Waarde: 4
+
+4. Geen twee songs met dezelfde mood achter elkaar
+   Regel: Maximaal dezelfde mood na elkaar
+   Metadata veld: Mood
+   Waarde: 1
+
+5. Maximaal 6 populaire songs per uur, populariteit vanaf 70
+   Regel: Maximaal populaire songs per uur
+   Waarde: 6
+   2e waarde: 70
+
+6. Alleen songs met populariteit minstens 35 in een specifieke programmaregel
+   Regel: Minimum populariteit
+   Waarde: 35
+   Scope: Programma
+   Scopewaarde: <naam uurtemplate/programmaprofiel>
+
+7. Energie binnen een daypart
+   Regel: Minimum energie / Maximum energie
+   Waarde: bv. 3 / 5
+   Scope: Daypart of Station
+   Uren/dagen: via de bestaande regelplanning
+
+8. Last.fm populariteitsdrempel
+   Regel: Minimum Last.fm listeners
+   Waarde: bv. 10000
+
+9. Beperk een Discogs-stijl
+   Regel: Maximaal Discogs-stijl per uur
+   Waarde / kenmerk: Euro House
+   Waarde: 3
+
+10. Volledig generiek
+    Regel: Metadatawaarde vereist / uitgesloten
+    Metadata veld: kies een veld
+    Waarde / kenmerk: de gewenste waarde
+
+    Of:
+    Regel: Maximum metadatawaarde per uur
+    Metadata veld: bv. Last.fm tags
+    Waarde / kenmerk: dance
+    Waarde: bv. 8
+
+SOFT VS HARD
+- Onbreekbaar: kandidaat wordt afgewezen wanneer de regel zou worden overtreden.
+- Breekbaar: kandidaat blijft mogelijk, maar krijgt een scorestraf.
+- Populariteit target en BPM target zijn vooral bedoeld als zachte flow-/doelregels.
+
+TAAL
+- Voorbeelden: Nederlands, Engels, Frans, Duits, Spaans, Italiaans, Portugees, Geen lyrics, Meertalig.
+- Meerdere talen mogen in het veld staan, gescheiden door komma, puntkomma, / of |.

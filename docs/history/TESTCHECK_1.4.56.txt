@@ -1,0 +1,33 @@
+ROTATION ONE 1.4.56 – TESTCHECK
+
+A. MULTI-STATION PLANNING
+1. Open een bestaand project met minstens twee concrete stations.
+2. Controleer per station dat andere uurtemplates/muziekblokken/regels actief zijn.
+3. Ga naar PLAYLISTS en kies een periode van twee dagen.
+4. Klik 'Plan meerdere stations…'.
+5. Selecteer twee stations en start.
+6. Controleer dat de progressbar station + datum + variant + uur vermeldt.
+7. Na afloop wissel je handmatig tussen beide stations.
+8. Controleer dat ieder station zijn eigen geplande playlists heeft en dat templates/regelingen niet zijn vermengd.
+9. Controleer dat bestaande geplande dagen buiten het gekozen datumbereik nog bestaan.
+10. Sla het .vmp op, heropen en controleer beide stationplanningen opnieuw.
+
+B. LOUDNESS NORMALIZATION
+1. SETTINGS > Performance-engine > R128 loudness-normalisatie:
+   doel = -16.0 LUFS, peaklimiet = -1.0 dBFS, max boost = 12 dB.
+2. Selecteer een song die duidelijk luider is dan -16 LUFS.
+3. Klik LUFS analyseren.
+4. Controleer DATABASE-kolommen LUFS, Correctie en Na norm.
+   Voorbeeld: gemeten -12.30 -> correctie ongeveer -3.70 dB -> na norm. ongeveer -16.00 LUFS.
+5. Controleer Metadata > Playoutcorrectie.
+6. Klik MMD / mAirList opslaan en open de .mmd als tekst.
+7. Controleer dat <Levels><Loudness>...</Loudness></Levels> en <Amplification>...</Amplification> aanwezig zijn.
+8. Test een stille song die positieve gain nodig heeft. Controleer dat de boost wordt begrensd wanneer de gemeten peak anders boven de ingestelde peaklimiet zou komen.
+9. Wijzig target naar -15.0 LUFS en klik 'Doel toepassen + MMD bijwerken'. Controleer dat Correctie en Na norm. voor reeds geanalyseerde songs veranderen.
+10. Sla project op, herstart Rotation One en controleer dat waarden behouden zijn.
+
+C. REGRESSIE
+- Plan één station via de gewone knop Plan periode: werking blijft gelijk.
+- Cuepoint-editor en MMD cuepunten blijven werken.
+- Rules & Separation blijven actief.
+- Random uit map, lijstplanner, TOTH, Tune of the Week en jingleplanning blijven stationgebonden.

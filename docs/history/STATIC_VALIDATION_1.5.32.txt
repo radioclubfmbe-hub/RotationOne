@@ -1,0 +1,20 @@
+Rotation One 1.5.32 static validation
+=====================================
+
+[PASS] RotationOne.csproj version is 1.5.32
+[PASS] RotationOne.Server/RotationOne.Server.csproj version is 1.5.32
+[PASS] RotationOne.ServerConsole/RotationOne.ServerConsole.csproj version is 1.5.32
+[PASS] API contract exposes SourceHourStartUtc
+[PASS] SourceHourStartUtc derives from logical hour cursor
+[PASS] Schedule hash includes SourceHourStartUtc
+[PASS] 1.5.31 original SourceMediaPath preservation remains
+[PASS] TPI resolver failure is caught per item
+[PASS] TPI keeps original path on playlist item
+[PASS] TPI 30-second fallback remains
+[PASS] Lexical delimiter balance: RotationOne.Server/PlayoutIntegration1520.cs
+[PASS] Lexical delimiter balance: Services/TpiImporter.cs
+[PASS] All 17 csproj/XAML files parse as XML
+[PASS] All 3 JSON files parse
+
+RESULT: 14/14 checks passed.
+NOTE: dotnet/Windows WPF SDK is not installed in this artifact container. Final Windows compile/runtime validation remains required with CONTROLEER_BUILD_EERST.cmd / MAAK_ALLE_EXE.cmd.

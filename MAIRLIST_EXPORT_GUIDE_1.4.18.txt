@@ -1,0 +1,52 @@
+ROTATION ONE 1.4.18 -> mAirList
+================================
+
+1. TPI / Mini Scheduler
+-----------------------
+Rotation One blijft per uur schrijven:
+  <export>\<station>\yyyymmddHH.tpi
+
+Gebruik in de mAirList Music Template:
+- Source: External scheduler
+- File format: TPI
+- File style: One file per hour (of jouw huidige werkende instelling)
+- Split block by: Automatic
+
+2. Echte advertisingblokken
+---------------------------
+Een TPI B-regel is een blokgrens en géén AdContainer.
+Zet daarom de echte Advertising-items in het mAirList Hour Template, bijvoorbeeld:
+
+  Start of Hour
+  Music block 1
+  Advertising block 1
+  Music block 2
+  Advertising block 2
+  Music block 3
+  End of Hour
+
+Koppel elk Advertising-item in mAirList aan het juiste blok uit Administration -> Advertising Setup.
+Rotation One schrijft de advertising-placeholder niet meer als Dummy. De B-regels zorgen dat de
+externe muziek voor/na de reclame in aparte blokken terechtkomt.
+
+3. Exacte Rotation One Mix Editor-punten
+----------------------------------------
+TPI kan technisch geen Cue In, Ramp, Start Next, Fade Out of Cue Out bevatten.
+Daarom schrijft Rotation One naast elk TPI-bestand:
+  yyyymmddHH.mlp
+
+En, wanneer er advertising-scheidingen zijn:
+  yyyymmddHH_B01.mlp
+  yyyymmddHH_B02.mlp
+  ...
+
+Deze MLP-bestanden bevatten de actuele playlist-level mixdata uit Rotation One, inclusief handmatig
+gewijzigde Mix Editor-markers en playlist-overrides. Gebruik de MLP wanneer de exacte Rotation One-mix
+in mAirList moet worden overgenomen. Wanneer mAirList uitsluitend het TPI-bestand importeert, gebruikt
+mAirList de cuepunten uit zijn eigen database-item en kan TPI de Rotation One-overrides niet doorgeven.
+
+4. Goedkeuring
+--------------
+Versies & Goedkeuring bevat nu een periodekeuze. 'Periode vastleggen + goedkeuren' maakt voor iedere
+geplande dag een verse goedgekeurde snapshot. Wijzig je daarna playlist of Mix Editor-punten, dan wordt
+de dag voor 'Alleen exporteren na goedkeuring' automatisch opnieuw ongeldig tot je opnieuw goedkeurt.

@@ -1,0 +1,11 @@
+Rotation One 1.4.60 – TESTCHECK
+
+1. Select station Christmas.
+2. In JINGLE PLANNING create/select a Christmas profile. Choose `Specifieke jingle`, add only items from `CLUB FM / jingles / Kerst`, but DO NOT click `Daypartprofiel opslaan`.
+3. Go directly to PLAYLISTS and click Plan uur.
+   EXPECTED: only the visible Christmas selection may be used; no Versuz/other-station jingle may appear from the rule-based pool.
+4. Repeat with `Willekeurig uit map` and the Christmas folder.
+   EXPECTED: every generated station-jingle item comes from exactly that folder.
+5. Under `Alle zenders`, inspect any old profile with Station=Alle. Switch back to Christmas and plan.
+   EXPECTED: the legacy global profile is not applied to Christmas until it is explicitly linked to Christmas.
+6. Verify Tune of the Week, TOTH, normal templates, song rules and station-specific jingle rest still behave normally.

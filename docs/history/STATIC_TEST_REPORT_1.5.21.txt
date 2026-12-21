@@ -1,0 +1,7 @@
+Rotation One 1.5.21 / Playout One 0.11.1 integration validation
+Date: 2026-08-21
+
+26/26 targeted static release checks PASS across both source trees.
+New in 1.5.21: station discovery/capabilities/playout-config API contract used by the Playout One New Station wizard.
+
+NOTE: this Linux artifact environment does not contain the .NET SDK, so a real Windows .NET/WPF build was not possible here. Use CONTROLEER_BUILD_EERST.cmd and MAAK_ALLE_EXE.cmd on Windows.

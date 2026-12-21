@@ -1,0 +1,36 @@
+ROTATION ONE 1.4.64 – TESTCHECK
+
+1. SPECIFIEK ITEM / LOKALE SONG
+- Voeg een audiofile rechtstreeks in Rotation One toe (negatieve Local-ID).
+- Kies die song in een uurtemplate als 'Specifiek item'.
+- Selecteer de template opnieuw: de song moet rechts zichtbaar geselecteerd blijven.
+- Plan het uur: het item moet met artiest/titel, duur en audiopad in de playlist staan.
+- Exporteer TPI: lokale song moet als F-regel met bestaand volledig audiopad worden geschreven.
+
+2. OUDE SPECIFIEKE ITEMREFERENTIES
+- Test een oud uurtemplate met kale positieve ID (bv. 123).
+- Test Item-ID 123.
+- Test negatieve lokale referentie Item-ID -1 / Local-ID -1.
+- Alle geldige referenties moeten dezelfde Song terugvinden.
+
+3. HOOK CACHE / UI RESPONSIEF
+- Gebruik Hookoverzicht vóór #10 met 10 hooks waarvan nog geen MP3 bestaat.
+- Klik Dag plannen.
+- Status moet 'hooks voorbereiden x/y' tonen; de WPF UI mag niet langdurig blokkeren.
+- Daarna moet de playlist het hookoverzicht uit de voorbereide MP3-cache samenstellen.
+- Tweede planning moet de bestaande cache hergebruiken en vrijwel geen hookrendering meer doen.
+
+4. CACHE INVALIDATIE
+- Wijzig Hook In of Hook Out van één song en plan opnieuw: alleen die hook moet opnieuw worden opgebouwd.
+- Wijzig maximale hookduur: betrokken hooks moeten opnieuw worden opgebouwd.
+- Vervang/wijzig het audiobestand: cache moet ongeldig worden.
+
+5. FADE
+- Luister naar een nieuwe hook-MP3: einde moet kort uitfaden in plaats van hard afkappen.
+- Auto Hook moet Hook In, Hook Fade en Hook Out aanmaken.
+- Verplaats Hook Fade handmatig en render opnieuw: fade moet vanaf de nieuwe marker starten.
+
+6. REGRESSIE
+- Commando/Wachttijd/Subplaylist zonder Song-ID moet geen plannerfout worden.
+- Nummerjingles en hookeffecten blijven tussen de hooks staan zoals in 1.4.63.
+- XAML laden en eventhandlers controleren.

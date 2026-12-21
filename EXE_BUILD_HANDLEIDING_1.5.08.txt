@@ -1,0 +1,21 @@
+ROTATION ONE 1.5.08 - EXE BUILD
+================================
+
+AANBEVOLEN:
+1. Pak de ZIP volledig uit naar een nieuwe, korte map, bv. C:\RotationOne1508\
+2. Sluit Visual Studio als die de solution nog open heeft.
+3. Dubbelklik MAAK_BEIDE_EXE.cmd.
+4. Wacht op: BEIDE EXE'S ZIJN GEMAAKT.
+
+OUTPUT:
+EXE_Publish\Client\RotationOne.exe
+EXE_Publish\Server\RotationOne.Server.exe
+
+Kopieer telkens de VOLLEDIGE Client- of Server-map.
+
+BUILD FIX 1.5.08:
+- RotationOne.Server wordt niet meer als broncode meegecompileerd in de WPF-client.
+- De dubbele ServerAudioPathMapping1506-conflict is daardoor weg.
+- De server-auth helper TryAreaEither is aangepast zodat CS1628 niet meer kan optreden.
+
+Als de CMD alsnog BUILD MISLUKT toont, kopieer het volledige foutblok en stuur het door.

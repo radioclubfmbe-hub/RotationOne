@@ -1,0 +1,16 @@
+Rotation One 1.4.80 – testcheck
+
+1. Build/publish op Windows uitvoeren.
+2. Exporteer één bestaande dag opnieuw.
+3. Controleer station-exportmap:
+   - yyyymmddhh.tpi bestaat per uur
+   - er wordt GEEN nieuwe yyyymmddhh.mlp gemaakt
+   - oude yyyymmddhh.mlp uit vorige versie wordt verwijderd
+   - oude <station>_yyyymmdd.mlp wordt verwijderd
+4. Controleer een nieuwe Rotation One-song/hook:
+   - MP3 aanwezig
+   - companion .mmd aanwezig vóór TPI-import
+   - TPI gebruikt F voor Rotation One-only audio
+5. Importeer uitsluitend de TPI via mAirList Mini Scheduler.
+6. Controleer Cue In, Start Next, Hook Fade/Cue Out en Amplification zonder MLP te laden.
+7. Positieve mAirListDB-items blijven via hun database-ID werken zoals voorheen.

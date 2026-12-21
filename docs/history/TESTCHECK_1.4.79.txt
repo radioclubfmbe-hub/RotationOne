@@ -1,0 +1,35 @@
+ROTATION ONE 1.4.79 – TESTCHECK
+
+1. Build
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Nieuwe Rotation One-song
+   - Kies een lokaal geïmporteerde song (negatieve/local ID).
+   - Wijzig Cue In / Start Next / Fade Out / Cue Out of metadata.
+   - Exporteer het uur opnieuw.
+   - Controleer dat <audio>.mmd net vóór de TPI is bijgewerkt.
+   - Controleer in de TPI rond de F-regel:
+       O  ImportTasks  MDD,Duration
+       F  <volledig pad>
+       O  ImportTasks  *
+   - Importeer alleen de TPI in mAirList.
+   - De actuele MMD-punten moeten zonder handmatige Re-read MMD verschijnen.
+
+3. Hook
+   - Gebruik een hook van 10 s met bijvoorbeeld Start Next 8.9 en Cue Out 10.0.
+   - Exporteer opnieuw.
+   - Importeer alleen de TPI.
+   - Controleer dat Start Next / Hook Fade / Cue Out uit de MMD worden gebruikt.
+
+4. Optionele MLP
+   - Open de gegenereerde .mlp in een teksteditor.
+   - Voor dezelfde hook moet Start Next exact gelijk zijn aan de companion MMD, niet meer 10 s.
+   - Cue Out, Hook Fade, amplification en levels moeten eveneens uit dezelfde MMD komen.
+   - Laad de MLP niet samen met de TPI voor de normale Mini Scheduler-workflow.
+
+5. Bestaande mAirListDB-song
+   - Positieve DB-ID blijft als TPI I-regel worden geëxporteerd.
+   - Verwacht niet dat een gewijzigde externe MMD automatisch het bestaande database-record vervangt.

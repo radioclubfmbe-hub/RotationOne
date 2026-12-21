@@ -1,0 +1,68 @@
+name: Build & Publish Rotation One Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versienummer (bijv. 1.5.48)'
+        required: true
+        default: '1.5.48'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Bepaal versie
+        id: ver
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            $v = "${{ inputs.version }}".TrimStart('v')
+          } else {
+            $v = "${{ github.ref_name }}".TrimStart('v')
+          }
+          echo "version=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Run unit tests
+        run: dotnet test RotationOne.Tests/RotationOne.Tests.csproj --configuration Release
+
+      - name: Publish Rotation One (win-x64)
+        run: dotnet publish RotationOne.csproj -c Release -r win-x64 --self-contained false -p:Version=${{ steps.ver.outputs.version }} -p:FileVersion=${{ steps.ver.outputs.version }} -p:AssemblyVersion=${{ steps.ver.outputs.version }} -o ./publish_out
+
+      - name: Maak zip en latest.json
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          $zipName = "RotationOne_$v.zip"
+          Compress-Archive -Path "./publish_out/*" -DestinationPath $zipName -Force
+          $hash = (Get-FileHash -Path $zipName -Algorithm SHA256).Hash
+          $manifest = @{
+            version = $v
+            downloadUrl = $zipName
+            sha256 = $hash
+            releaseNotes = "Rotation One $v"
+          } | ConvertTo-Json
+          Set-Content -Path "latest.json" -Value $manifest -Encoding UTF8
+
+      - name: Upload GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: Rotation One v${{ steps.ver.outputs.version }}
+          files: |
+            RotationOne_${{ steps.ver.outputs.version }}.zip
+            latest.json

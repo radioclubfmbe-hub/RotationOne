@@ -1,0 +1,12 @@
+ROTATION ONE 1.4.59 – JINGLE STATION BROWSER & SCROLL – TESTCHECK
+
+1. Open JINGLE PLANNING on a screen where the lower controls previously fell below the window.
+2. Verify a vertical scrollbar appears for the full Jingle Planning page and, when needed, a horizontal scrollbar appears at the bottom.
+3. Select a concrete station in the top Station selector.
+4. Click "Nieuw voor actief station". The new profile must show that station in the left profile list.
+5. Select another station in the top Station selector. The station-scoped profile list must refresh.
+6. Return to the first station and select the profile. Verify the banner says that the profile is linked to that station.
+7. Use "Koppel aan actief station" and save the profile. Reopen the project and verify the station link persists.
+8. Verify hour/music-template choices in Programma / uurtemplate follow the profile station.
+9. Plan two different stations and verify jingle minimum-rest/history on one station does not block the same imaging item on the other station.
+10. If an older global profile exists, verify it displays the explicit legacy/global warning instead of looking station-specific.

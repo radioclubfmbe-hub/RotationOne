@@ -1,0 +1,15 @@
+Rotation One 1.4.80 – Static Test Report
+
+PASS  MainWindow.xaml XML parse
+PASS  RotationOne.csproj XML parse
+PASS  Version 1.4.80
+PASS  Window title 1.4.80
+PASS  No MLP exporter calls/method
+PASS  Export code present
+PASS  Legacy MLP cleanup present
+PASS  Manifest TPI-only
+PASS  UI states no MLP
+PASS  No MLP creation path patterns; bad=[]
+PASS  C# brace count 274=274
+
+Result: ALL CHECKS PASSED

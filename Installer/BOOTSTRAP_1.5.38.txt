@@ -1,0 +1,12 @@
+﻿ROTATION ONE 1.5.38 – INSTALLATIE
+
+BESTAANDE ROTATION ONE-INSTALLATIE?
+Kies tijdens deze Setup als installatiemap de bestaande Rotation One-hoofdmap waarin de mappen Client en/of Server al staan. De installer overschrijft een bestaande Server\serverconfig.json niet.
+
+NIEUWE PC?
+Gebruik gewoon de voorgestelde installatiemap.
+
+ROTATION ONE 1.5.38
+Deze release voegt de ingebouwde Voice Track Recorder veilig en additief toe aan Rotation One. Bestaande planner-, server-, API-, export- en projectdata blijven behouden.
+
+Updates blijven via de bestaande Rotation One updatearchitectuur werken.

@@ -1,0 +1,18 @@
+STATIC TEST REPORT – Rotation One 1.4.90
+
+OK  XAML XML geldig
+OK  XAML handlers gevonden
+OK  ReplanPeriodErrors190 handler aanwezig
+OK  ReplanUnfilledPeriod190 handler aanwezig
+OK  AutoRepair uurpass aanwezig
+OK  Best-variant herstelpass aanwezig
+OK  Negatieve score expliciet geen blokkade
+OK  Analyse toont herstelbare selectiefouten
+OK  TOTW zero-duration fixed priority
+OK  TOTW same-start imaging guard
+OK  Versie csproj 1.4.90
+OK  SaveFormat 1.4.90
+
+XAML eventhandlers: 388 uniek; ontbrekend: 0
+
+Opmerking: in deze container is geen Windows/.NET 8 SDK aanwezig; een echte WPF dotnet build/publish kan hier niet worden uitgevoerd. De release is statisch gecontroleerd op XAML-geldigheid, handlerkoppelingen en de nieuwe codepaden.

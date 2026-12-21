@@ -1,0 +1,12 @@
+ROTATION ONE 1.4.58 – JINGLE FOLDER BROWSER – TESTCHECK
+
+1. Open JINGLE PLANNING.
+2. Maak/selecteer een daypartprofiel.
+3. Controleer dat onder 'Direct uit bibliotheekmap' dezelfde mapboom zichtbaar is als bij LIJSTEN/DATABASE.
+4. Selecteer bv. CLUB FM / jingles / Kerst.
+5. Rechts moeten alleen Jingle/Sweeper/Promo/Imaging-items uit die map verschijnen.
+6. Selecteer meerdere items en klik 'Selectie toevoegen'. Ze moeten onder 'Geselecteerde jingles voor dit daypart' verschijnen.
+7. Klik 'Hele map toevoegen'. Alle actieve imaging-items uit die map moeten worden toegevoegd zonder dubbels.
+8. Klik 'Gebruik map willekeurig'. Selectie moet naar 'Willekeurig uit map' gaan en de map moet als Map-ID bron worden ingesteld.
+9. Klik 'Daypartprofiel opslaan', sla het project op, sluit en open opnieuw. De bron/keuzes moeten behouden blijven.
+10. Plan een uur waarop het profiel geldt en controleer minimumrust/max-per-uur/itemregels zoals voordien.

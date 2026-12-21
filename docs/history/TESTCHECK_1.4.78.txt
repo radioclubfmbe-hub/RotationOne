@@ -1,0 +1,26 @@
+ROTATION ONE 1.4.78 – TESTCHECK
+
+1. Build:
+   cd /d C:\RotationOne
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Open Rotation One and export an existing hour with hooks again. The playlist itself does not have to be replanned.
+
+3. Open one generated hook MMD and verify:
+   <Type>Music</Type>
+   StartNext exists
+   HookFade exists
+   HookOut exists
+   CueOut exists
+
+4. Open the exported TPI and verify the hook F-line ends with item type Music, not Jingle.
+
+5. Remove the old hour/items from mAirList and re-import the new TPI.
+
+6. Open the hook item properties in mAirList. It should now be Music.
+
+7. Open Mix Editor and compare Start Next/Cue Out behavior.
+
+8. Confirm number jingles/effects remain Jingle; ONLY hookclips are forced to Music.

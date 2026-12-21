@@ -1,0 +1,22 @@
+<Window x:Class="VersuzMusicPlanner.SongPlaysWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Draaibeurten" Width="980" Height="650" WindowStartupLocation="CenterOwner"
+        Background="#08111F" Foreground="White">
+    <Grid Margin="18">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <TextBlock x:Name="SongTitleText" FontSize="24" FontWeight="SemiBold"/>
+        <TextBlock x:Name="SummaryText" Grid.Row="1" Margin="0,8,0,12" Foreground="#9FB0C8" TextWrapping="Wrap"/>
+        <DataGrid x:Name="PlaysGrid" Grid.Row="2" AutoGenerateColumns="False" IsReadOnly="True" HeadersVisibility="Column"
+                  EnableRowVirtualization="True" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling"
+                  Background="#0B1628" Foreground="White" BorderBrush="#2E405E" RowBackground="#0B1628" AlternatingRowBackground="#101E33">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Datum en tijd" Binding="{Binding WhenText}" Width="155"/>
+                <DataGridTextColumn Header="Soort" Binding="{Binding KindText}" Width="105"/>
+                <DataGridTextColumn Header="Station" Binding="{Binding Station}" Width="160"/>
+                <DataGridTextColumn Header="Bron / playlist" Binding="{Binding Source}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Grid.Row="3" Content="Sluiten" Width="110" HorizontalAlignment="Right" Margin="0,12,0,0" Click="Close_Click"/>
+    </Grid>
+</Window>

@@ -1,0 +1,46 @@
+ROTATION ONE 1.4.7 - MAIRLIST TEMPLATEASSIGNMENTS XML
+=====================================================
+
+Waar:
+Templates -> Toewijzingsrooster -> Importeer mAirList XML
+
+Werking:
+1. Kies eerst het station waarop het rooster moet worden toegepast.
+2. Klik 'Importeer mAirList XML'.
+3. Selecteer een XML-bestand met root <TemplateAssignments>.
+4. Kies:
+   JA  = vervang de uurtemplate-kolom van de volledige week voor dit station.
+   NEE = samenvoegen; alleen uren die in XML staan worden aangepast.
+   ANNULEREN = niets wijzigen.
+
+Ondersteund formaat:
+<?xml version="1.0" encoding="UTF-8"?>
+<TemplateAssignments>
+  <TemplateAssignment Template="67" Hour="0" Day="1"/>
+  <TemplateAssignment Template="86" Hour="6" Day="1"/>
+</TemplateAssignments>
+
+Dagnummering:
+1 = maandag
+2 = dinsdag
+3 = woensdag
+4 = donderdag
+5 = vrijdag
+6 = zaterdag
+7 = zondag
+
+Hour is 0 t/m 23.
+Template is de originele mAirList playlisttemplate-ID.
+
+Belangrijk:
+- XML bevat geen station. Rotation One gebruikt het station dat in het toewijzingsrooster geselecteerd is.
+- De templatebibliotheek is gedeeld, dus een template mag oorspronkelijk van een andere zender komen.
+- Playlists blijven strikt per station gescheiden.
+- Alleen PlaylistTemplate wordt door dit XML-formaat aangepast.
+- MusicTemplate, TransitionTemplate, BoundaryMinute en ForceNextHour blijven behouden.
+- Ontbrekende template-ID's worden NIET stil vervangen; ze verschijnen in het importverslag.
+- Klik na controle op Opslaan om het rooster in het Rotation One-project te bewaren.
+
+Extra:
+Met 'Exporteer XML' kan het huidige rooster terug naar hetzelfde mAirList-formaat worden geschreven,
+voor zover de gebruikte templates een originele positieve mAirList-ID hebben.

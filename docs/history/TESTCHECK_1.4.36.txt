@@ -1,0 +1,13 @@
+﻿Rotation One 1.4.36 – Random Folder Compile Fix
+
+1. Run:
+   cd /d C:\RotationOne
+   dotnet clean
+   dotnet restore
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+2. Expected: CS1628 at MainWindow.xaml.cs around AddRandomFolderItem is gone.
+3. Open TEMPLATES > Uurtemplates.
+4. Add `Random uit map`, select a folder, apply and generate a playlist.
+5. Confirm the selected track comes from that folder and rule violations are not introduced.
+6. Confirm an optional random-folder item is skipped if no valid song fits before the next anchor.

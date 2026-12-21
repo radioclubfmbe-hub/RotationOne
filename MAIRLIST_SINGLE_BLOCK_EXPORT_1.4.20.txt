@@ -1,0 +1,16 @@
+Rotation One 1.4.20 - mAirList Mini Scheduler
+
+Gebruik in mAirList één Music Block voor het volledige uur.
+De externe bron blijft de gewone stationmap, bijvoorbeeld:
+  C:\RotationOne\export\hits\
+
+Bestandsnaam per uur:
+  %Y%M%D%h.tpi
+
+Rotation One houdt alle items in TPI Block 1.
+Als een regel in Rotation One Type = Advertising heeft, wordt die op dezelfde positie als een File-item met mAirList Item Type = Advertising opgenomen.
+
+Rotation One maakt hiervoor automatisch één gedeeld, praktisch 0 seconden lang audiobestand:
+  C:\RotationOne\export\songs\RotationOne_Advertising_Placeholder.wav
+
+Er is GEEN aparte advertising-importmap nodig voor deze workflow.

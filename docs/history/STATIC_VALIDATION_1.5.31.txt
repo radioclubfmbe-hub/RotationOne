@@ -1,0 +1,11 @@
+Rotation One 1.5.31 static validation
+PASS Rotation API contract exposes SourceMediaPath
+PASS Rotation API separates source and server path
+PASS Rotation source path uses old direct-VMP priority
+PASS Rotation schedule revision includes source path
+PASS Rotation 1.5.30 schedule cache retained
+PASS Rotation request cancellation retained
+PASS Lexical brace/paren balance: PlayoutIntegration1520.cs
+PASS Lexical brace/paren balance: WebPlaylistStore1516.cs
+NOTE: .NET SDK is not installed in this execution container, so a real dotnet build could not be run here.
+Use the included Windows build scripts / Visual Studio build before replacing production binaries.

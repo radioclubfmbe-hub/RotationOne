@@ -1,0 +1,18 @@
+Rotation One 1.4.46 – testcheck artiestscheiding
+
+SPECIFIEKE REGRESSIE
+- Minimumafstand artiest = 120 min, Hard/Onbreekbaar.
+- Song A artist: Purple Disco Machine & The Magician
+- Song B artist: Purple Disco Machine
+- Plan Song B 4, 30, 60 of 119 minuten na Song A: MOET geblokkeerd worden.
+- Plan Song B >= 120 minuten later: mag opnieuw kandidaat zijn als alle andere regels toelaten.
+
+EXTRA
+- `Purple Disco Machine x Kungs` moet matchen met `Purple Disco Machine`.
+- `Purple Disco Machine feat. Eyelar` moet matchen met `Purple Disco Machine`.
+- Jingle/Sweeper/Imaging met gelijknamige artiest mag song-artiestseparation niet veroorzaken.
+- Maximum artiestplays per uur gebruikt dezelfde participantlogica.
+- Kandidaatanalyse moet de artiestblokkering tonen.
+
+BELANGRIJK
+De performance-optimalisaties van 1.4.39 blijven behouden: de artiestparticipantindex wordt eenmalig bij database-indexering opgebouwd.

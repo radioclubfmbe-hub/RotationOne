@@ -1,0 +1,22 @@
+ROTATION ONE v1.4.89 - STATIC TEST REPORT
+=========================================
+
+PASS  MainWindow.xaml parsed as valid XML.
+PASS  392 unique XAML event handlers found in MainWindow*.cs.
+PASS  Missing XAML event handlers: 0.
+PASS  RuleKind enum count: 120.
+PASS  Rule choice catalog count: 120.
+PASS  Every RuleKind appears in the active MainWindow source tree.
+PASS  New unfilled-analysis controls exist: UnfilledAnalyzeButton189, UnfilledCancelButton189, UnfilledProgress189.
+PASS  CancelUnfilledAnalysis189_Click is wired from XAML.
+PASS  Smart candidate rescue is called from GenerateBlockIntoHour.
+PASS  Candidate audit now combines ExplainHardRuleBlocks + PassesHardRules.
+PASS  Rule editor uses editable RuleKindChoice ComboBox instead of read-only rule type text.
+PASS  Protected TOTW routines remain present in the planner.
+PASS  Modified C# files passed structural delimiter balance check.
+
+NOT RUN
+-------
+Windows/WPF dotnet build/publish was not available in this container because no .NET SDK is installed.
+Run on the Windows machine:
+  dotnet publish -c Release -r win-x64 --self-contained true

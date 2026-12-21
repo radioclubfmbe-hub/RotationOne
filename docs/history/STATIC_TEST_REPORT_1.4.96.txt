@@ -1,0 +1,24 @@
+Rotation One 1.4.96 – STATIC TEST REPORT
+
+Statische controles: 12/12 PASS
+
+PASS: MainWindow.xaml is geldige XML
+PASS: XAML-handler RefreshPlaylistCoverage196_Click bestaat
+PASS: XAML-handler OpenPlaylistCoverageStation196_Click bestaat
+PASS: XAML-handler PlaylistCoverageGrid196_MouseDoubleClick bestaat
+PASS: Alleen uren met echte playlistitems tellen mee
+PASS: Actieve werkset telt onmiddellijk mee
+PASS: Per-station opgeslagen planning wordt gelezen
+PASS: Lege uren vóór eindpunt worden gecontroleerd
+PASS: Dubbelklik/open zender springt naar laatste datum
+PASS: Projectversie 1.4.96
+PASS: SaveFormatVersion 1.4.96
+PASS: Bestaande 1.4.95 load niet geblokkeerd
+
+Buildcontrole:
+NIET UITGEVOERD: in deze sandbox is geen .NET SDK/dotnet executable geïnstalleerd.
+De broncode is daarom gecontroleerd op XAML-XML, event-handlerkoppelingen, versies en de nieuwe dekkingslogica. Open/bouw de solution in Visual Studio op de normale Windows/.NET 8-omgeving voor de definitieve compilercheck.
+
+Scope:
+- Nieuwe playlistdekking UI + refreshlogica.
+- Geen schedulerregels, kandidaatselectie, templates, exportalgoritmen of audio-engine aangepast.

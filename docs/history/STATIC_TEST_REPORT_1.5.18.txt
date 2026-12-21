@@ -1,0 +1,85 @@
+Rotation One 1.5.18 STATIC BUILD CHECK
+Checks: 80 | PASS: 80 | FAIL: 0
+
+LET OP: dit is een statische broncontrole. In deze Linux-container is geen Windows/.NET WPF SDK aanwezig; de echte Roslyn/WPF compile blijft CONTROLEER_BUILD_EERST.cmd op Windows.
+
+PASS | bestand RotationOne.sln
+PASS | bestand RotationOne.csproj
+PASS | bestand MainWindow.xaml
+PASS | bestand MainWindow.xaml.cs
+PASS | bestand MainWindow.ExternalItems1504.cs
+PASS | bestand Models/ServerPlanningModels1516.cs
+PASS | bestand Services/RemoteClientService1505.cs
+PASS | bestand Services/ServerClientMode1516.cs
+PASS | bestand RotationOne.Server/RotationOne.Server.csproj
+PASS | bestand RotationOne.Server/Program.cs
+PASS | bestand RotationOne.Server/ServerPlanningQueue1516.cs
+PASS | bestand RotationOne.Server/WebPlaylistStore1516.cs
+PASS | bestand RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | bestand RotationOne.ServerConsole/MainWindow.xaml
+PASS | bestand RotationOne.ServerConsole/MainWindow.xaml.cs
+PASS | bestand MAAK_ALLE_EXE.cmd
+PASS | bestand CONTROLEER_BUILD_EERST.cmd
+PASS | bestand MAAK_SERVER_CLIENT_EXE.cmd
+PASS | bestand HANDLEIDING_SERVER_CLIENT_1.5.18.md
+PASS | bestand CHANGELOG_1.5.18.md
+PASS | ExternalItems importeert Services
+PASS | ExternalItems gebruikt RemoteClientService1505
+PASS | ExternalItems gebruikt ServerClientMode1516
+PASS | service-type namespace scan
+PASS | geen inheritance van sealed class
+PASS | client planning request niet sealed
+PASS | server planning request niet sealed
+PASS | XML SongPlaysWindow.xaml
+PASS | XML ServerMediaStorageWindow1506.xaml
+PASS | XML AuditTextWindow.xaml
+PASS | XML LocalProfileWindow1510.xaml
+PASS | XML UserEditorWindow.xaml
+PASS | XML MainWindow.xaml
+PASS | XML App.xaml
+PASS | XML LoginWindow.xaml
+PASS | XML HistoryAuditWindow.xaml
+PASS | XML BulkSongEditorWindow.xaml
+PASS | XML RotationOne.ServerConsole/UserManagementWindow.xaml
+PASS | XML RotationOne.ServerConsole/ProjectMappingAssistantWindow.xaml
+PASS | XML RotationOne.ServerConsole/MainWindow.xaml
+PASS | XML RotationOne.ServerConsole/App.xaml
+PASS | XML RotationOne.csproj
+PASS | XML RotationOne.Server/RotationOne.Server.csproj
+PASS | XML RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | alle XAML eventhandlers gevonden
+PASS | solution project RotationOne.csproj
+PASS | solution project RotationOne.Server\RotationOne.Server.csproj
+PASS | solution project RotationOne.ServerConsole\RotationOne.ServerConsole.csproj
+PASS | solution bevat 3 projecten | ['RotationOne.csproj', 'RotationOne.Server\\RotationOne.Server.csproj', 'RotationOne.ServerConsole\\RotationOne.ServerConsole.csproj']
+PASS | client exclude Server compile
+PASS | client exclude Console compile
+PASS | serverconfig uses Content Update
+PASS | serverconfig no duplicate Include
+PASS | JSON RotationOne.Server/serverconfig.json
+PASS | MAAK_ALLE bevat dotnet restore "RotationOne.sln"
+PASS | MAAK_ALLE bevat dotnet build "RotationOne.sln" -c Release
+PASS | MAAK_ALLE bevat EXE_Publish\Client\RotationOne.exe
+PASS | MAAK_ALLE bevat EXE_Publish\Server\RotationOne.Server.exe
+PASS | MAAK_ALLE bevat EXE_Publish\Server\ServerClient\RotationOne.ServerClient.exe
+PASS | MAAK_ALLE bevat EXE_Publish\Server\Console\RotationOne.ServerConsole.exe
+PASS | compilecontrole buildt solution
+PASS | runtime asset ThirdParty/BASS/x64/bass.dll
+PASS | runtime asset ThirdParty/BASS/x64/bassmix.dll
+PASS | runtime asset ThirdParty/BASS/x64/bass_fx.dll
+PASS | runtime asset Assets/RotationOne.ico
+PASS | geen dubbele HTTP method+route | []
+PASS | server route /api/planning/jobs
+PASS | server route /web/api/planning/jobs
+PASS | server route /web/api/playlists/hour
+PASS | server route /web/api/playlists/edit
+PASS | server route /web/api/library/search
+PASS | server queue gebruikt ServerClient worker
+PASS | external nieuws vaste mp3 hint
+PASS | versie 1.5.18 RotationOne.csproj
+PASS | versie 1.5.18 MainWindow.xaml
+PASS | versie 1.5.18 RotationOne.Server/RotationOne.Server.csproj
+PASS | versie 1.5.18 RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | versie 1.5.18 MAAK_ALLE_EXE.cmd
+PASS | geen actieve 1.5.17 labels
+PASS | geen verdachte dubbele top-level types | []

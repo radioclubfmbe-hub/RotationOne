@@ -1,0 +1,27 @@
+ROTATION ONE 1.4.5 - DATABASECACHE
+
+EERSTE KEER
+1. Open Database.
+2. Klik 'Databasebestand vervangen' of ga naar Settings.
+3. Kies de mAirList .mldb.
+4. Rotation One leest de grote database één keer en bewaart daarna een volledige lokale projectcache.
+
+NORMAAL GEBRUIK
+- Bij volgende starts wordt uitsluitend het .vmp-project/cachebestand geopend.
+- Wisselen van station leest de .mldb nooit opnieuw.
+- Planning, metadata, cuepunten, regels en lokale aanpassingen gebeuren vanaf dan in Rotation One.
+
+BEWUST VERNIEUWEN
+- Klik alleen op 'Database herladen' wanneer je een nieuwe mAirList-databaseversie wilt overnemen.
+- Met 'Databasebestand kiezen/vervangen' kun je naar een andere .mldb wijzen.
+
+WAT DE CACHE BEVAT
+- songs en jingles met mAirList-ID
+- alle mappen en mapkoppelingen
+- stations
+- geïmporteerde templates en toewijzingen
+- cuepunten en draaibeurten
+- Rotation One-metadata, regels en profielen
+
+CAPACITEIT
+Een bibliotheek van ongeveer 26.000 items is voor deze architectuur geen probleem. Het openen van de compacte projectcache is veel lichter dan het telkens analyseren van een .mldb van meer dan 1 GB.

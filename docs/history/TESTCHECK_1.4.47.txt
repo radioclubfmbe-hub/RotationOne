@@ -1,0 +1,14 @@
+Rotation One 1.4.47 – testcheck Universal Collaboration Separation
+
+Zet Minimumafstand artiest voor Muziek op bijvoorbeeld 120 minuten, Onbreekbaar.
+Test daarna minstens deze paren:
+
+1. Purple Disco Machine & The Magician -> Purple Disco Machine = MOET blokkeren.
+2. Calvin Harris feat. Ellie Goulding -> Ellie Goulding = MOET blokkeren.
+3. Tiësto x Ava Max -> Tiesto = MOET blokkeren (accent-normalisatie).
+4. A vs. B feat. C -> C = MOET blokkeren.
+5. DJ Goja, Jason Derulo & Melody -> Jason Derulo = MOET blokkeren.
+6. AC/DC -> losse artiest DC = MAG NIET alleen door de slash als collaboration worden gezien.
+7. Tyler, The Creator -> losse artiest Tyler = MAG NIET alleen door de komma als collaboration worden gezien.
+
+Controleer ook Random uit map, gewone muziekblokken en een volledige periodeplanning: alle drie gebruiken dezelfde centrale artiest-identiteit.

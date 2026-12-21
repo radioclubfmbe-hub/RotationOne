@@ -1,0 +1,22 @@
+Rotation One 1.5.39 – static validation
+
+Doel: installer/update uitbreiden zonder bestaande runtimefuncties te herschrijven.
+
+Gecontroleerd:
+- FULL Setup: DisableDirPage=no en DefaultDirName via bestaande-installatiedetectie.
+- Client Update: doelmappagina altijd zichtbaar en markercontrole vóór update.
+- Server Update: doelmappagina altijd zichtbaar en RotationOne.Server.exe-markercontrole.
+- Full Setup bevat optionele oude-settingsimport.
+- serverconfig wordt alleen uit oude bron geïmporteerd wanneer die werkelijk aanwezig is.
+- importscript kopieert alleen ontbrekende doelbestanden; bestaande doelbestanden blijven behouden.
+- importbron wordt niet gewijzigd.
+- migratielog wordt onder <installatiemap>\MigrationLogs geschreven.
+- lokale %LOCALAPPDATA%\VersuzMusicPlanner-profielen worden niet gewist/verplaatst.
+- serverupdate blijft serverconfig/data/project/database/licentie/key-bestanden uitsluiten.
+- releasebuilder controleert bootstrap/import/rollbackhelpers vóór Inno-compilatie.
+
+Runtimecode:
+- planner, mixeditor, API-keybeheer, projectmodel en VoiceTrack-module zijn niet inhoudelijk gewijzigd; alleen zichtbare/assembly versie-identificatie is 1.5.39.
+
+Beperking validatieomgeving:
+- geen Windows/Inno Setup/.NET SDK in deze container; echte Windows compile van .iss en dotnet publish moet op de build-pc gebeuren.

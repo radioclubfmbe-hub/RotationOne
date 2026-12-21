@@ -1,0 +1,40 @@
+Rotation One 1.5.35 static validation: 36/36 PASS
+
+NOTE: .NET SDK/Windows WPF build is not available in this Linux packaging environment; this is static/source validation only.
+
+[PASS] RotationOne.csproj version 1.5.35
+[PASS] RotationOne.Server/RotationOne.Server.csproj version 1.5.35
+[PASS] RotationOne.ServerConsole/RotationOne.ServerConsole.csproj version 1.5.35
+[PASS] Server/API version visible
+[PASS] Web TPI refresh endpoint
+[PASS] Native TPI refresh endpoint
+[PASS] TPI source uses server TrafficRoot Advert station
+[PASS] TPI audio uses central media resolver
+[PASS] Advertising period sync method exists
+[PASS] TPI playlist merge method exists
+[PASS] TPI missing sources preserve existing blocks
+[PASS] TPI web UI exposes source/status
+[PASS] Planning request carries PlaylistVersions
+[PASS] Queue carries PlaylistVersions
+[PASS] Worker applies per-job variants
+[PASS] Hour/Range loops variants
+[PASS] Web planning control exposes playlist versions
+[PASS] Project state exposes default playlist versions
+[PASS] Mix editor 1.5.35 present
+[PASS] IndexedDB audio cache present
+[PASS] WebAudio preview present
+[PASS] Waveforms A/B/overlay present
+[PASS] B drag controls Start Next
+[PASS] Sweepers are overlays with ducking
+[PASS] Mix save sends transition fields
+[PASS] Mix audio uses server endpoints
+[PASS] Server includes NAudio for TPI durations
+[PASS] Server links TPI shared sources
+[PASS] 1.5.35 changelog exists
+[PASS] README header 1.5.35
+[PASS] Main changelog header 1.5.35
+[PASS] XML parse 17 csproj/xaml files
+[PASS] JSON parse 2 non-manifest files
+[PASS] C# lexical delimiter balance 8 relevant files
+[PASS] Embedded web JavaScript node --check
+[PASS] No bin/obj/.vs build cache in source package

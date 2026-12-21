@@ -1,0 +1,57 @@
+STATIC VALIDATION – Rotation One 1.5.36
+================================================
+
+PASS  Alle XAML parseert als geldige XML — 15 bestanden
+PASS  Geen dubbele x:Name in XAML — 15 bestanden
+PASS  Alle XAML eventhandlers bestaan in C# partial sources — 474 unieke handlers; ontbrekend: 0
+PASS  Verplichte updatecheck gebeurt vóór edit-lock
+PASS  Ook geblokkeerde loginclient stuurt heartbeat
+PASS  Verplichte update kan niet via sluitkruis worden omzeild
+PASS  Open updatevenster volgt gewijzigde/ingetrokken release
+PASS  Geen dubbele updatepopup bij realtime herpublicatie
+PASS  SHA256 wordt lokaal geverifieerd
+PASS  Clienttype wordt aan installer meegegeven
+PASS  SignalR + HTTP fallback aanwezig
+PASS  RotationOne.csproj versie 1.5.36
+PASS  RotationOne.Server/RotationOne.Server.csproj versie 1.5.36
+PASS  RotationOne.ServerConsole/RotationOne.ServerConsole.csproj versie 1.5.36
+PASS  MainWindow toont 1.5.36
+PASS  SignalR Client NuGet dependency aanwezig
+PASS  Route aanwezig: /hubs/updates
+PASS  Route aanwezig: /api/updates/current
+PASS  Route aanwezig: /api/updates/clients/heartbeat
+PASS  Route aanwezig: /api/updates/package/{version}
+PASS  Route aanwezig: /api/admin/updates/publish
+PASS  Route aanwezig: /api/admin/updates/disable
+PASS  Route aanwezig: /web/api/updates/status
+PASS  Route aanwezig: /web/api/updates/publish
+PASS  Route aanwezig: /web/api/updates/disable
+PASS  Web Updates-pagina + release intrekken aanwezig
+PASS  Compatibiliteitsgrens blijft apart van mandatory
+PASS  Server berekent SHA256 van updateupload
+PASS  Server kan foutieve actieve release intrekken
+PASS  Updatepakket is path-traversal beschermd
+PASS  Heartbeatlijst wordt na 24 uur gepruned
+PASS  FULL bootstrap bewaart bestaande serverconfig
+PASS  FULL Setup registreert ServerVersion
+PASS  Clientupdate raakt alleen Client en ServerClient
+PASS  Client/server rollbackbackups zijn gescheiden
+PASS  Rollbacktools worden meegeïnstalleerd
+PASS  Serverconfig/database/project/licenties zijn uitgesloten van serverbackup
+PASS  Releasebuilder bouwt FULL + Client Update + Server Update
+PASS  Releasebuilder zoekt vorige release automatisch
+PASS  Releasebuilder maakt SHA256 checksums
+PASS  Optionele Authenticode signing ingebouwd
+PASS  Releasebuilder blijft Windows PowerShell 5.1-compatibel
+PASS  Delimiters gebalanceerd: RotationOne.Server/UpdateDistribution1536.cs
+PASS  Delimiters gebalanceerd: Services/ClientUpdateService1536.cs
+PASS  Delimiters gebalanceerd: UpdateWindow1536.xaml.cs
+PASS  Delimiters gebalanceerd: LoginWindow.xaml.cs
+PASS  Delimiters gebalanceerd: App.xaml.cs
+PASS  Delimiters gebalanceerd: RotationOne.Server/Program.cs
+
+Totaal: 48 PASS / 0 FAIL
+
+Niet uitvoerbaar in deze Linux artifactomgeving: echte Windows/.NET 8 WPF compilerbuild en Inno Setup compile.
+Voer op Windows voor productie uit: MAAK_RELEASE_SETUP.cmd 1.5.36
+Die builder voert dotnet restore + build + self-contained publish uit en stopt bij een compiler- of installerfout.

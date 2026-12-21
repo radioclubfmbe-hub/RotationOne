@@ -1,0 +1,70 @@
+<Window x:Class="RotationOne.ServerConsole.ProjectMappingAssistantWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Rotation One - Projectmappen automatisch herkennen" Width="1180" Height="820"
+        WindowStartupLocation="CenterOwner" Background="#08111F" Foreground="White">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="190"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="PROJECTMAPPEN AUTOMATISCH HERKENNEN" FontSize="22" FontWeight="Bold"/>
+            <TextBlock Text="Rotation One leest het centrale .vmp zelf. Eén bronroot geldt automatisch voor ALLE onderliggende mappen en bestanden; je hoeft dus niet elke categorie, artiestmap of submap apart te koppelen." Foreground="#A9C8E8" TextWrapping="Wrap" Margin="0,5,0,10"/>
+            <DockPanel>
+                <Button DockPanel.Dock="Right" Content="Project analyseren" Click="Analyze_Click" Padding="14,7" Margin="8,0,0,0"/>
+                <TextBox x:Name="ProjectPathText" IsReadOnly="True"/>
+            </DockPanel>
+        </StackPanel>
+
+        <Border Grid.Row="1" Background="#10233A" BorderBrush="#2D5A86" BorderThickness="1" CornerRadius="8" Padding="10" Margin="0,12,0,10">
+            <TextBlock x:Name="SummaryText" Text="Klik op Project analyseren." TextWrapping="Wrap"/>
+        </Border>
+
+        <Grid Grid.Row="2">
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+            <DockPanel Grid.Row="0" Margin="0,0,0,6">
+                <WrapPanel DockPanel.Dock="Right">
+                    <Button Content="Servermap kiezen voor geselecteerde" Click="ChooseServerFolder_Click" Margin="4" Padding="10,5"/>
+                    <Button Content="Automatisch matchen op mapnaam" Click="AutoMatch_Click" Margin="4" Padding="10,5"/>
+                    <Button Content="Mappings opslaan" Click="SaveMappings_Click" Margin="4" Padding="10,5"/>
+                </WrapPanel>
+                <TextBlock Text="ALGEMENE / BRONMAPPEN → FYSIEKE SERVERMAP" FontWeight="Bold" FontSize="15" VerticalAlignment="Center" Foreground="#8FE8B1"/>
+            </DockPanel>
+            <DataGrid x:Name="MappingsGrid" Grid.Row="1" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="False"
+                      SelectionMode="Single" Background="#0C1828" Foreground="White" RowBackground="#0C1828" AlternatingRowBackground="#10233A"
+                      HeadersVisibility="Column" GridLinesVisibility="Horizontal">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Algemene / bronmap uit project" Binding="{Binding SourceRoot}" Width="2.2*" IsReadOnly="True"/>
+                    <DataGridTextColumn Header="Items" Binding="{Binding ItemCount}" Width="75" IsReadOnly="True"/>
+                    <DataGridTextColumn Header="Voorbeeld" Binding="{Binding Example}" Width="1.6*" IsReadOnly="True"/>
+                    <DataGridTextColumn Header="Toepassen op server" Binding="{Binding ServerRoot, UpdateSourceTrigger=PropertyChanged}" Width="2.2*"/>
+                    <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="1.3*" IsReadOnly="True"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Grid Grid.Row="3" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                <TextBlock Text="LOGISCHE mAirList / ROTATION ONE-MAPPEN" FontWeight="Bold" Foreground="#FFD782"/>
+                <TextBlock Text="Deze folders komen uit LocalFolders in het .vmp en worden automatisch als bibliotheekstructuur meegenomen. Hiervoor hoef je GEEN Windows-padmapping per folder te maken." Foreground="#D8C88B" TextWrapping="Wrap" FontSize="11" Margin="0,3,0,5"/>
+                <TextBox x:Name="LogicalFoldersText" IsReadOnly="True" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" Height="145"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1" Margin="8,0,0,0">
+                <TextBlock Text="HOE OVERERVING WERKT" FontWeight="Bold" Foreground="#9FD7FF"/>
+                <TextBlock Text="Voorbeeld: D:\Muziek → C:\RotationOne\Music. Dan gelden automatisch ook D:\Muziek\Hits, D:\Muziek\Hits\2026, D:\Muziek\Recurrent enz. Er zijn dus geen honderden losse koppelingen nodig." TextWrapping="Wrap" Margin="0,3,0,8"/>
+                <TextBlock Text="Als songs al een ServerFileName hebben, probeert de wizard de bronroot en serverroot automatisch uit FileName ↔ ServerFileName af te leiden." TextWrapping="Wrap" Foreground="#A9C8E8"/>
+            </StackPanel>
+        </Grid>
+
+        <DockPanel Grid.Row="4" Margin="0,12,0,0">
+            <Button DockPanel.Dock="Right" Content="Sluiten" Click="Close_Click" Padding="18,7"/>
+            <TextBlock x:Name="StatusText" Text="Klaar." VerticalAlignment="Center" TextWrapping="Wrap"/>
+        </DockPanel>
+    </Grid>
+</Window>

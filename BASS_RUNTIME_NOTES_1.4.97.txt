@@ -1,0 +1,26 @@
+Rotation One 1.4.97 - BASS runtime
+==================================
+
+De gebruiker hoeft de BASS-bestanden NIET handmatig te kopieren.
+
+Het project bevat alleen de benodigde x64 runtime-DLL's:
+- ThirdParty\BASS\x64\bass.dll
+- ThirdParty\BASS\x64\bassmix.dll
+- ThirdParty\BASS\x64\bass_fx.dll
+
+RotationOne.csproj kopieert deze drie bestanden bij Build en Publish automatisch
+naast RotationOne.exe. De oorspronkelijke ZIP-bestanden, voorbeelden, headers,
+helpbestanden en Bass.Net.dll zijn niet nodig om Rotation One te draaien.
+
+Audio-opbouw 1.4.97:
+- BASS: database audition / snelle playback / seek
+- BASSmix: realtime Mix Editor preview
+- BASS_FX: beat-verfijning voor automatische hooks
+- NAudio/WPF: bestaande functies en veilige fallback blijven aanwezig
+
+Architectuur: x64.
+
+Licentie-opmerking:
+BASS/BASSmix/BASS_FX zijn software van Un4seen Developments en vallen onder hun
+eigen licentievoorwaarden. Controleer die voorwaarden voor de manier waarop
+Rotation One wordt gebruikt of verspreid, in het bijzonder bij commercieel gebruik.

@@ -1,0 +1,38 @@
+ROTATION ONE 1.4.62 – CHART HOOKS BUILD FIX – TESTCHECK
+
+1. BUILD / PUBLISH
+   cd /d C:\RotationOne
+   dotnet clean
+   dotnet restore
+   dotnet build -c Release
+   dotnet publish -c Release -r win-x64 --self-contained true
+
+   Verwacht:
+   - geen CS0103 meer voor RankingLibrarySongsList
+   - Build succeeded
+   - 0 Error(s)
+   - bestaande nullable/unused-field warnings mogen voorlopig nog voorkomen
+
+2. HOOK-EFFECT SELECTEREN
+   - Open LIJSTEN.
+   - Selecteer/importeer een hitlijst.
+   - Kies bovenaan bij 'Direct uit bibliotheekmap' een map.
+   - Selecteer in de rechter songlijst een kort effect of jingle.
+   - Open 'Automatische hooks / overzicht'.
+   - Klik 'Gebruik geselecteerd bibliotheekitem als effect'.
+   - Controleer dat 'Effect tussen hooks' de gekozen artiest/titel toont.
+
+3. OPSLAAN / HEROPENEN
+   - Klik 'Hookinstellingen opslaan'.
+   - Sla het Rotation One-project op.
+   - Heropen het project en de lijst.
+   - Controleer dat het gekozen hook-effect behouden blijft.
+
+4. HOOKS
+   - Klik 'Auto hooks + MP3 voor hele lijst'.
+   - Controleer dat Hook In/Out worden gemaakt en hook-MP3's in de export\hooks-map terechtkomen.
+   - Controleer dat bestaande nummerjingles nog direct vóór hun lijsttrack blijven staan.
+
+5. VERSIE
+   - Venstertitel toont Rotation One 1.4.62.
+   - Gepubliceerde exe heeft file/product version 1.4.62.

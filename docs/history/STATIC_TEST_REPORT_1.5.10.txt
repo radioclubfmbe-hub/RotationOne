@@ -1,0 +1,70 @@
+Rotation One 1.5.10 static validation
+Total checks: 65
+PASS: 65
+FAIL: 0
+
+PASS | XML RotationOne.csproj
+PASS | XML RotationOne.Server/RotationOne.Server.csproj
+PASS | XML RotationOne.ServerConsole/RotationOne.ServerConsole.csproj
+PASS | XML MainWindow.xaml
+PASS | XML LoginWindow.xaml
+PASS | XML LocalProfileWindow1510.xaml
+PASS | XML RotationOne.ServerConsole/MainWindow.xaml
+PASS | XML RotationOne.ServerConsole/App.xaml
+PASS | serverconfig JSON
+PASS | config Port | 5500
+PASS | config WebPort | 5501
+PASS | config WebUiEnabled | True
+PASS | config ProjectPath | 'C:\\Users\\Administrator\\Desktop\\testttt22.vmp'
+PASS | config DataFolder | 'C:\\Rotation One\\ServerData'
+PASS | config BackupFolder | 'C:\\Rotation One\\ServerData\\Backups'
+PASS | config UploadAudioRoot | 'C:\\Rotation One\\Music\\Uploads'
+PASS | config TrafficRoot | 'C:\\Rotation One\\Traffic'
+PASS | config ExportRoot | 'C:\\Rotation One\\Export'
+PASS | config PlayoutPathRoot | 'C:\\Rotation One\\Export'
+PASS | config MaxUploadBytes | 2147483648
+PASS | config requested audio roots | ['C:\\RotationOne\\export\\songs', 'C:\\Rotation One\\Music\\Uploads']
+PASS | handlers MainWindow.xaml
+PASS | handlers LoginWindow.xaml
+PASS | handlers LocalProfileWindow1510.xaml
+PASS | handlers ServerMediaStorageWindow1506.xaml
+PASS | handlers RotationOne.ServerConsole/MainWindow.xaml
+PASS | brace RotationOne.Server/Program.cs | 0
+PASS | brace Services/RemoteClientService1505.cs | 0
+PASS | brace Services/LocalProfileService1510.cs | 0
+PASS | brace LocalProfileWindow1510.xaml.cs | 0
+PASS | brace MainWindow.LocalProfile1510.cs | 0
+PASS | brace MainWindow.Remote1505.cs | 0
+PASS | brace MainWindow.RemoteOperations1507.cs | 0
+PASS | brace MainWindow.Settings175.cs | 0
+PASS | brace RotationOne.ServerConsole/MainWindow.xaml.cs | 0
+PASS | dual ports in server
+PASS | web environment login
+PASS | web environment status
+PASS | web api isolated from API port
+PASS | API isolated from web port
+PASS | response compression
+PASS | revision hash cache server
+PASS | revision cache client
+PASS | automatic decompression
+PASS | local profile service
+PASS | profile-specific remote cache
+PASS | workspace settings local profile
+PASS | playout root in storage info
+PASS | playout mappings in storage info
+PASS | client maps server to playout
+PASS | remote export uses mapping
+PASS | remote export does not save staging as project ExportFolder
+PASS | export root automatically allowed
+PASS | server console edits AudioPathMappings
+PASS | server console edits PlayoutPathMappings
+PASS | server console controls web port
+PASS | server console in solution
+PASS | combined build publishes console
+PASS | dynamic firewall reads both ports
+PASS | setup migrates web config
+PASS | main project excludes server console
+PASS | version client 1.5.10
+PASS | version server 1.5.10
+PASS | version console 1.5.10
+PASS | no stale 1.5.09 in active source

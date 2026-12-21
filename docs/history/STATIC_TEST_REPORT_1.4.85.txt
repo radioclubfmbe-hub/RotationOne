@@ -1,0 +1,20 @@
+[OK] MainWindow.xaml XML geldig
+[OK] Geen dubbele x:Name
+[OK] Alle XAML eventhandlers bestaan
+[OK] Regel editor aanwezig
+[OK] Menselijke instellingkolom
+[OK] Technische waarde-kolommen verborgen
+[OK] Alle-regels audit
+[OK] Dag-audit met redenen
+[OK] Future title-history fix
+[OK] ActiveRules snapshot fix
+[OK] Sliding day-offset hard case
+[OK] Sliding day-offset support flag
+[OK] Subgroep uitleg
+[OK] Versie 1.4.85
+[OK] MainWindow.RuleUx185.cs braces
+[OK] MainWindow.RuleStations170.cs braces
+[OK] MainWindow.xaml.cs braces
+[OK] Models/SchedulerRule.cs braces
+
+TOTAL 18/18 geslaagd.

@@ -1,0 +1,22 @@
+Rotation One 1.4.49 – Maximum Period Planning
+
+DOEL
+Controleer specifiek het probleem waarbij dag 1 ongeveer enkele seconden per uur kostte en dag 2 plots ongeveer 70+ seconden per uur.
+
+TEST
+1. Gebruik exact hetzelfde project, station, weekbereik en hetzelfde aantal playlistvarianten als waarmee 1.4.48 traag werd.
+2. Start PLAYLISTS > Plan periode.
+3. Noteer in de statusregel de tijd van dag 1 uur 00:00, dag 1 uur 23:00, dag 2 uur 00:00 en dag 2 uur 01:00.
+4. Controleer Taakbeheer: tijdens zware kandidaatberekening moet Rotation One meerdere/all logische CPU-kernen benutten.
+5. Controleer daarna inhoudelijk minstens:
+   - Minimumafstand artiest met samenwerkingen;
+   - Minimum song/titel-rust;
+   - same-hour bescherming;
+   - metadataregels (taal/genre/mood/energy/BPM indien actief);
+   - Random uit map;
+   - uurtemplate/muziekblok-toewijzing;
+   - advertising placeholders/bloknummers.
+6. Dag 2 hoort niet meer door de reeds geplande dag 1 een orde grootte trager te worden.
+
+BELANGRIJK
+1.4.49 schakelt GEEN regels uit. De versnelling komt uit indexering, caches en parallelle uitvoering.

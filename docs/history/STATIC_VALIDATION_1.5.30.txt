@@ -1,0 +1,8 @@
+Rotation One 1.5.30 static validation
+- Brace balance checked on modified C# files.
+- API schedule route passes RequestAborted.
+- Bulk schedule reader indexes songs once and walks requested station range once.
+- TPI remote path mapping is split into physical ExportRoot and PlayoutPathRoot phases.
+- Remote export verifies server-side path + file length before success.
+- Shutdown detaches CompositionTarget.Rendering and stops timers before WPF close.
+NOTE: .NET SDK is not installed in this execution container, so a real dotnet build could not be run here. Use included build scripts on the Windows/.NET build machine.

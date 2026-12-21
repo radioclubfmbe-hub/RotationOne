@@ -1,0 +1,34 @@
+Rotation One 1.4.84 – STATIC TEST REPORT
+
+PASS  MainWindow.xaml is well-formed XML.
+PASS  App.xaml is well-formed XML.
+PASS  No duplicate x:Name values in MainWindow.xaml.
+PASS  All XAML event handler names resolve to a method in the C# source set.
+PASS  Project Version/FileVersion/AssemblyVersion set to 1.4.84.
+PASS  Window title set to 1.4.84 – UI Cleanup + Fouten & Feedback.
+PASS  Save format version set to 1.4.84.
+PASS  Advanced planning Rotation One version marker set to 1.4.84.
+PASS  MMD RotationOneVersion marker set to 1.4.84.
+PASS  DatePickerTextBox receives explicit dark background/foreground/border styling.
+PASS  Calendar popup receives explicit dark CalendarItem, CalendarButton and CalendarDayButton styles.
+PASS  MainTabs no longer renders the original automatic WrapPanel tab strip.
+PASS  New grouped navigation is split into four named functional groups.
+PASS  Main navigation maps every visible main workspace to the existing TabItem instance.
+PASS  Navigation visibility follows existing user permissions.
+PASS  Fouten & feedback remains available to every logged-in user.
+PASS  UserIssueReport model added with user, station, module, severity, description, repro steps, expected/actual, attachment, status and follow-up fields.
+PASS  Issue reports are serialized inside the .vmp SaveModel.
+PASS  Older projects without IssueReports are safely initialized with an empty list.
+PASS  Issue reports are restored after project load.
+PASS  Global project save commits an open issue editor before serialization.
+PASS  Issue list supports status filtering and text search.
+PASS  Issue status shortcuts: Bekeken / In behandeling / Opgelost.
+PASS  Issue details can be copied to clipboard for debugging/support.
+PASS  New issue reports capture Rotation One version and machine name.
+PASS  Season Planning reduced from 1380px to 1180px minimum content width and disables unnecessary horizontal scrolling.
+PASS  Top-level duplicate Database quick button removed; Database remains available in the grouped navigation.
+
+NOTE: A real WPF compile cannot be executed in this container because the .NET SDK is not installed. Build must be verified on Windows with:
+  dotnet restore
+  dotnet build -c Release
+  dotnet publish -c Release -r win-x64 --self-contained true

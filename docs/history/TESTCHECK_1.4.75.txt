@@ -1,0 +1,44 @@
+ROTATION ONE 1.4.75 – MANUELE TESTCHECK WINDOWS
+
+BUILD
+1. cd /d C:\RotationOne
+2. dotnet restore
+3. dotnet build -c Release
+4. Verwacht: Build succeeded / 0 errors.
+5. dotnet publish -c Release -r win-x64 --self-contained true
+
+ALGEMENE HOOKS
+6. Settings → Algemene hook segue & playout: fade + Start Next lead wijzigen en toepassen.
+7. Bestaande hook-MMD vernieuwen. In mAirList Mix Editor moet Start Next vóór Hook Fade/Cue Out liggen; Fade Out fallback is optioneel dezelfde vroege segue.
+8. Alleen Start Next wijzigen: hook-MP3 hoeft niet opnieuw gerenderd te worden.
+9. ID3 artiest/titel van de bronsong wijzigen: hookcache mag hierdoor niet onnodig opnieuw renderen.
+
+MAIRLIST SONG MMD + ID3 WRITEBACK
+10. Kies een song die rechtstreeks uit mAirListDB komt en waarvan het originele MP3-pad op deze pc/server bereikbaar is.
+11. Settings → Automatische MMD + ID3 synchronisatie: alle vier opties aanzetten.
+12. Wijzig artiest/titel/genre/jaar/BPM in Rotation One en wacht ±1 seconde.
+13. Controleer naast het ORIGINELE MP3-bestand: <bestand>.mp3.mmd is bijgewerkt.
+14. Controleer met een tag-editor/Explorer dat standaard MP3-ID3 title/artist/genre/year/BPM zijn bijgewerkt.
+15. Open dezelfde song via mAirListDB. Omdat het database-record voorrang kan hebben, gebruik Synchronize/Re-read metadata om het DB-record opnieuw uit MMD/file-tag te vullen.
+16. Bewerk artiest/titel direct in de grote DatabaseSongsGrid: ook dat moet de automatische sync triggeren.
+17. Test een lokale Rotation One-MP3: MMD + ID3 moeten eveneens automatisch volgen.
+18. Laat een MP3 tijdelijk door een ander programma locken, wijzig metadata en sluit het andere programma: Rotation One probeert locked ID3 maximaal 12 keer opnieuw.
+19. Klik Database → MMD + ID3 opslaan: geselecteerde song(s) worden meteen handmatig gesynchroniseerd.
+20. Klik Settings → Alle songs: MMD + ID3 nu synchroniseren voor een volledige batch.
+
+UNIVERSELE PANELEN / TWEEDE SCHERM
+21. Database openen: de drie grote kaarten/kolommen hebben een kleine ⛶-knop zodra zichtbaar.
+22. Klik ⛶ op de middelste databasekaart: alleen die kaart opent in een apart venster; bron toont placeholder; sluiten zet hem terug.
+23. Rechtermuisklik DatabaseSongsGrid → Maximaliseer in apart venster.
+24. Playlists → rechtermuisklik op PlaylistGrid: playlist alleen losmaken/maximaliseren en terugplaatsen.
+25. Mix Editor → rechtermuisklik MixTimelineScroller: tijdlijn alleen op ander scherm.
+26. Mix Editor → rechtermuisklik MixMarkersGrid: mixpunten/cuepunten alleen op ander scherm.
+27. Test RulesGrid, HourElementsGrid, MusicPositionsGrid, ReportsGrid en TrafficGrid op dezelfde manier.
+28. Wissel naar tabs die nog niet eerder geopend waren: zodra zichtbaar krijgen kaarten/contextmenus automatisch de popout-mogelijkheid.
+29. Sleep los venster naar tweede monitor en maximaliseer daar.
+30. Sluit los venster: oorspronkelijke Grid.Row/Grid.Column/Margin/Size/Alignment zijn hersteld.
+31. Settings → Losgemaakte panelen standaard maximaliseren uitzetten: volgende losse venster opent niet geforceerd gemaximaliseerd.
+32. Bestaande speciale Mix Production-maximalisatie blijft werken naast de nieuwe losse subpanelen.
+
+PROJECT
+33. Project opslaan en heropenen: globale hook-, metadata-sync- en workspace-instellingen blijven bewaard.
