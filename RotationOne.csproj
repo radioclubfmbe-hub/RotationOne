@@ -8,9 +8,9 @@
     <Nullable>enable</Nullable>
     <AssemblyName>RotationOne</AssemblyName>
     <RootNamespace>VersuzMusicPlanner</RootNamespace>
-    <Version>1.5.49</Version>
-    <FileVersion>1.5.49</FileVersion>
-    <AssemblyVersion>1.5.49</AssemblyVersion>
+    <Version>1.5.50</Version>
+    <FileVersion>1.5.50</FileVersion>
+    <AssemblyVersion>1.5.50</AssemblyVersion>
     <Product>Rotation One</Product>
     <Description>Professional Radio Scheduling</Description>
     <Company>Rotation One</Company>

@@ -13,6 +13,7 @@ sealed class WebPlaylistStore1516
     // 1.5.34: alle centrale .vmp-mutaties delen één korte gate. Een planningjob houdt
     // deze alleen vast bij snapshot/publish, nooit tijdens het eigenlijke plannen.
     public SemaphoreSlim MutationGate1534 { get; } = new(1, 1);
+    static readonly JsonSerializerOptions CaseInsensitiveJsonOptions = new() { PropertyNameCaseInsensitive = true };
     readonly JsonSerializerOptions _json = new() { WriteIndented = false };
     readonly string _hourNotesPath;
     readonly string _historyPath;
@@ -121,7 +122,7 @@ sealed class WebPlaylistStore1516
             // System.Text.Json valideert/doorloopt het bestand maar slaat alle onbekende zware
             // secties over. Daardoor blijft de online stationkiezer werken bij 200-300+ MB VMP.
             using var input = new FileStream(_projectPath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite, 1024 * 256, FileOptions.SequentialScan);
-            var index = JsonSerializer.Deserialize<StationDiscoveryProject1528>(input, new JsonSerializerOptions { PropertyNameCaseInsensitive = true })
+            var index = JsonSerializer.Deserialize<StationDiscoveryProject1528>(input, CaseInsensitiveJsonOptions)
                         ?? new StationDiscoveryProject1528();
             var result = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (var station in index.Stations ?? [])
@@ -1124,10 +1125,8 @@ sealed class WebPlaylistStore1516
         if (!File.Exists(_projectPath)) throw new FileNotFoundException("Centraal Rotation One-project niet gevonden.", _projectPath);
         using var input = new FileStream(_projectPath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete,
             1024 * 256, FileOptions.SequentialScan);
-        var projection = JsonSerializer.Deserialize<PlanningOnlyProject1542>(input, new JsonSerializerOptions
-        {
-            PropertyNameCaseInsensitive = true
-        }) ?? new PlanningOnlyProject1542();
+        var projection = JsonSerializer.Deserialize<PlanningOnlyProject1542>(input, CaseInsensitiveJsonOptions)
+            ?? new PlanningOnlyProject1542();
         return new JsonObject
         {
             ["PlannedPlaylists"] = projection.PlannedPlaylists ?? new JsonArray()

@@ -22,6 +22,18 @@ public sealed class MldbImportResult
 
 public static class MldbInspector
 {
+    private static readonly Regex BlockIndexHintRegex = new(
+        @"(?:sub\s*playlist|subplaylist|music\s*block|musicblock|block|playlist|items?)[^0-9]*([0-4])",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex WrapperElementRegex = new(
+        @"^(DBTemplateItem|TemplateItem|MusicTemplateItem|DBMusicTemplateItem|PlaylistTemplateItem)$",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex SemanticElementRegex = new(
+        @"Random|Advertising|Commercial|Dummy|StartOfHour|EndOfHour|MusicBlock|Command|News|Folder|Category|SpecificItem|ItemReference",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex SemanticAttrRegex = new(
+        @"^(Type|Class|FolderID|FolderId|ItemID|ItemId|TemplateID|TemplateId|MusicTemplateID|MusicBlockIndex)$",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
     public static MldbImportResult InspectReadOnly(string path)
     {
         var result = new MldbImportResult();
@@ -687,7 +699,7 @@ public static class MldbInspector
                 {
                     var text = current.Name.LocalName + " " +
                                string.Join(" ", current.Attributes().Select(a => a.Name.LocalName + "=" + a.Value));
-                    var match = Regex.Match(text, @"(?:sub\s*playlist|subplaylist|music\s*block|musicblock|block|playlist|items?)[^0-9]*([0-4])", RegexOptions.IgnoreCase);
+                    var match = BlockIndexHintRegex.Match(text);
                     if (match.Success && int.TryParse(match.Groups[1].Value, out var n))
                         return n == 0 ? 1 : Math.Clamp(n, 1, 4);
 
@@ -697,18 +709,14 @@ public static class MldbInspector
                 return 1;
             }
 
-            bool IsWrapper(XElement e) => Regex.IsMatch(e.Name.LocalName,
-                @"^(DBTemplateItem|TemplateItem|MusicTemplateItem|DBMusicTemplateItem|PlaylistTemplateItem)$",
-                RegexOptions.IgnoreCase);
+            bool IsWrapper(XElement e) => WrapperElementRegex.IsMatch(e.Name.LocalName);
 
             bool IsSemantic(XElement e)
             {
                 var n = e.Name.LocalName;
-                if (Regex.IsMatch(n, @"Random|Advertising|Commercial|Dummy|StartOfHour|EndOfHour|MusicBlock|Command|News|Folder|Category|SpecificItem|ItemReference", RegexOptions.IgnoreCase))
+                if (SemanticElementRegex.IsMatch(n))
                     return true;
-                return e.Attributes().Any(a => Regex.IsMatch(a.Name.LocalName,
-                    @"^(Type|Class|FolderID|FolderId|ItemID|ItemId|TemplateID|TemplateId|MusicTemplateID|MusicBlockIndex)$",
-                    RegexOptions.IgnoreCase));
+                return e.Attributes().Any(a => SemanticAttrRegex.IsMatch(a.Name.LocalName));
             }
 
             // Prefer the outer mAirList item wrapper. The old importer kept the deepest child,

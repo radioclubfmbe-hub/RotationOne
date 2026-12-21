@@ -40,6 +40,9 @@ jobs:
       - name: Run unit tests
         run: dotnet test RotationOne.Tests/RotationOne.Tests.csproj --configuration Release
 
+      - name: Build RotationOne.Server
+        run: dotnet build RotationOne.Server/RotationOne.Server.csproj --configuration Release
+
       - name: Publish Rotation One (win-x64)
         run: dotnet publish RotationOne.csproj -c Release -r win-x64 --self-contained false -p:Version=${{ steps.ver.outputs.version }} -p:FileVersion=${{ steps.ver.outputs.version }} -p:AssemblyVersion=${{ steps.ver.outputs.version }} -o ./publish_out
 

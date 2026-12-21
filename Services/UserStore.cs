@@ -7,6 +7,7 @@ namespace VersuzMusicPlanner.Services;
 
 public sealed class UserStore
 {
+    static readonly JsonSerializerOptions SaveJsonOptions = new() { WriteIndented = true };
     readonly string _filePath;
     public UserStore(string? filePath = null)
     {
@@ -43,7 +44,7 @@ public sealed class UserStore
 
     public void Save(IEnumerable<UserAccount> users)
     {
-        var json = JsonSerializer.Serialize(users, new JsonSerializerOptions { WriteIndented = true });
+        var json = JsonSerializer.Serialize(users, SaveJsonOptions);
         var tmpPath = _filePath + $".tmp.{Guid.NewGuid():N}";
         try
         {

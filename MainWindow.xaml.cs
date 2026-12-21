@@ -1286,27 +1286,16 @@ public partial class MainWindow : Window
 
         if (query.Length > 0)
         {
+            var terms = query.Split(' ', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
             data = data.Where(song =>
-                song.Artist.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Title.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Category.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.AllFolders.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.FileName.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.ItemType.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.CombinedGenres.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Language.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Mood.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.EffectiveEra.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Year.ToString().Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.SpotifyReleaseDate.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.Bpm.ToString().Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.SpotifyCamelotKey.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.SpotifyMusicalKey.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.SpotifyAlbum.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.DiscogsLabel.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.DiscogsCountry.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.LastFmTags.Contains(query, StringComparison.OrdinalIgnoreCase) ||
-                song.SoundCode.Contains(query, StringComparison.OrdinalIgnoreCase));
+            {
+                foreach (var term in terms)
+                {
+                    if (!MatchesDatabaseSearchTerm(song, term))
+                        return false;
+                }
+                return true;
+            });
         }
 
         if (folder == "*" && query.Length == 0)
@@ -14520,6 +14509,41 @@ public partial class MainWindow : Window
         SaveProjectToPath(dlg.FileName, true);
     }
 
+    static readonly JsonSerializerOptions CompactSaveJsonOptions = new() { WriteIndented = false };
+
+    static bool MatchesDatabaseSearchTerm(Song song, string term)
+    {
+        if (song.Artist.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.Title.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.Category.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.AllFolders.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.FileName.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.ItemType.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.CombinedGenres.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.Language.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.Mood.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.EffectiveEra.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.SpotifyReleaseDate.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.SpotifyCamelotKey.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.SpotifyMusicalKey.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.SpotifyAlbum.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.DiscogsLabel.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.DiscogsCountry.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.LastFmTags.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+            song.SoundCode.Contains(term, StringComparison.OrdinalIgnoreCase))
+        {
+            return true;
+        }
+
+        if (int.TryParse(term, out var num))
+        {
+            if (song.Year == num || song.Bpm == num)
+                return true;
+        }
+
+        return false;
+    }
+
     void SaveProjectToPath(string path, bool showStatus)
     {
         if (RemoteClientService1505.IsReadOnly)
@@ -14630,7 +14654,7 @@ public partial class MainWindow : Window
         // honderden MB kon de client daardoor richting meerdere GB working set gaan.
         using (var output = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None, 1024 * 256, FileOptions.SequentialScan))
         {
-            JsonSerializer.Serialize(output, m, new JsonSerializerOptions { WriteIndented = false });
+            JsonSerializer.Serialize(output, m, CompactSaveJsonOptions);
             output.Flush(true);
         }
 
