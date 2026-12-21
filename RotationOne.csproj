@@ -17,11 +17,11 @@
     <ApplicationIcon>Assets\RotationOne.ico</ApplicationIcon>
     <PlatformTarget>x64</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
-    <DefaultItemExcludes>$(DefaultItemExcludes);RotationOne.Server\**;RotationOne.ServerConsole\**</DefaultItemExcludes>
+    <DefaultItemExcludes>$(DefaultItemExcludes);RotationOne.Server\**;RotationOne.ServerConsole\**;RotationOne.Tests\**;publish_out\**</DefaultItemExcludes>
   </PropertyGroup>
   <!-- v1.5.32: RotationOne.Server is a separate project.
        SDK-style projects include **/*.cs recursively by default, so explicitly
-       exclude the nested server project from the WPF client compilation. -->
+       exclude the nested server/test projects from the WPF client compilation. -->
   <ItemGroup>
     <Compile Remove="RotationOne.Server\**\*.cs" />
     <EmbeddedResource Remove="RotationOne.Server\**\*" />
@@ -35,6 +35,10 @@
     <Content Remove="RotationOne.ServerConsole\**\*" />
     <Page Remove="RotationOne.ServerConsole\**\*.xaml" />
     <ApplicationDefinition Remove="RotationOne.ServerConsole\**\*.xaml" />
+    <Compile Remove="RotationOne.Tests\**\*.cs" />
+    <EmbeddedResource Remove="RotationOne.Tests\**\*" />
+    <None Remove="RotationOne.Tests\**\*" />
+    <Content Remove="RotationOne.Tests\**\*" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
