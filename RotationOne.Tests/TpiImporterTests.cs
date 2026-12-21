@@ -47,12 +47,12 @@ public class TpiImporterTests : IDisposable
     public void Import_SupportsLegacyLatin1EncodedTpiFiles()
     {
         var tpiPath = Path.Combine(_tempDir, "legacy.tpi");
-        var line = "10:15:00\t0\tB\t2\n10:15:00\t0\tF\tcafe.mp3\tCafé Belge – Noël\t0\t0\n";
+        var line = "10:15:00\t0\tB\t2\n10:15:00\t0\tF\tcafe.mp3\tCafé Belge - Noël\t0\t0\n";
         File.WriteAllBytes(tpiPath, Encoding.Latin1.GetBytes(line));
 
         var items = TpiImporter.Import(tpiPath, new DateTime(2026, 12, 21));
 
         Assert.Single(items);
-        Assert.Equal("Café Belge – Noël", items[0].Title);
+        Assert.Equal("Café Belge - Noël", items[0].Title);
     }
 }
