@@ -333,6 +333,7 @@ public partial class MainWindow : Window
         Title = $"{AppVersion1544.ProductLabel} – Radio Scheduling";
         InitializeLocalProfile1510();
         InitializeFastSession1515();
+        InitializeQualityOfLife();
         ItemTypeEdit.ItemsSource = _libraryItemTypes;
         _databaseSearchTimer.Tick += (_, _) =>
         {

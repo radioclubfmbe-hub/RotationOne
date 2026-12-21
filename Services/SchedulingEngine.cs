@@ -60,7 +60,6 @@ public static class SchedulingEngine
         {
             var segmentStartItemCount = result.Items.Count;
             var backtrackedOnce = false;
-            HashSet<long>? excludedForRetry = null;
 
             while (cursor < anchor.Start.AddSeconds(-20))
             {
@@ -79,14 +78,13 @@ public static class SchedulingEngine
                     station,
                     requestedCategory,
                     rng,
-                    excludedForRetry);
-
-                excludedForRetry = null;
+                    null);
 
                 if (candidate is null)
                 {
                     // Bounded 1-step backtracking: if a substantial gap remains and we placed at least
-                    // one track in this segment, swap the last placed track for an alternative.
+                    // one track in this segment, try swapping the last placed track for an alternative.
+                    // If no alternative exists, restore the last track so we never lose a valid placement.
                     if (!backtrackedOnce &&
                         available > TimeSpan.FromSeconds(45) &&
                         result.Items.Count > segmentStartItemCount &&
@@ -95,20 +93,52 @@ public static class SchedulingEngine
                         backtrackedOnce = true;
                         var lastItem = result.Items[^1];
                         var lastSong = plannedSongs[^1];
+                        var prevCursor = cursor;
+                        var prevSlotIndex = slotIndex;
+
                         result.Items.RemoveAt(result.Items.Count - 1);
                         plannedSongs.RemoveAt(plannedSongs.Count - 1);
                         plannedIds.Remove(lastSong.Id);
                         cursor = lastItem.Start;
                         slotIndex = Math.Max(0, slotIndex - 1);
-                        excludedForRetry = new HashSet<long> { lastSong.Id };
-                        continue;
+
+                        var retryCategory = categorySlots.Count == 0
+                            ? null
+                            : categorySlots[slotIndex % categorySlots.Count].Value;
+                        var alternative = SelectBest(
+                            indexedSongs,
+                            plannedSongs,
+                            plannedIds,
+                            cursor,
+                            anchor.Start - cursor,
+                            enabledRules,
+                            station,
+                            retryCategory,
+                            rng,
+                            new HashSet<long> { lastSong.Id });
+
+                        if (alternative is not null)
+                        {
+                            candidate = alternative;
+                        }
+                        else
+                        {
+                            result.Items.Add(lastItem);
+                            plannedSongs.Add(lastSong);
+                            plannedIds.Add(lastSong.Id);
+                            cursor = prevCursor;
+                            slotIndex = prevSlotIndex;
+                        }
                     }
 
-                    if (indexedSongs.Any(x => x.Song.Duration <= available))
+                    if (candidate is null)
                     {
-                        result.Warnings.Add($"Geen song voldoet aan alle harde regels rond {cursor:HH:mm:ss}. Maak een regel zachter of vergroot de bibliotheek.");
+                        if (indexedSongs.Any(x => x.Song.Duration <= available))
+                        {
+                            result.Warnings.Add($"Geen song voldoet aan alle harde regels rond {cursor:HH:mm:ss}. Maak een regel zachter of vergroot de bibliotheek.");
+                        }
+                        break;
                     }
-                    break;
                 }
 
                 var item = new PlaylistItem
